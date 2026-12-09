@@ -52,7 +52,8 @@ two tips, keyed six-item Step A and four-item Step B exercises, actual-error
 marking/notes, standard tutor guides, and fixed range/accuracy/fluency feedback.
 Direct character roles and tutor-first dialogue; no compulsory monologues or
 alternate-character/personal-disclosure boilerplate. Listening scripts remain
-tutor-only. Reading missions supply fresh visible evidence. No images generated.
+tutor-only. Reading missions supply fresh visible evidence. Approved artwork is
+documented below.
 
 ## Guarded Memgraph Save
 
@@ -84,3 +85,17 @@ An extended strict TypeScript check including this content builder reports zero
 Level 4 Chapter 2 diagnostics. It still reports eight pre-existing diagnostics in Chapter
 1's `exhibition-arc.ts`, `lesson-6-listening.ts`, `lesson-7-reading.ts` and
 `new-beginning.ts`; the broader content type check is not fully clean.
+
+## Approved artwork
+
+All 72 owner-approved images were inserted on 2026-12-07: 24 watercolor story
+scenes and 48 realistic vocabulary photos. The selected PNGs and lossless WebP
+exports are in `images/`; asset hashes and immutable public URLs are recorded in
+[artwork-manifest.json](artwork-manifest.json). The writer changes only image
+references and `updatedAt`, preserving saved IDs, lesson text, publication
+states, learner fields, checkpoint records and course metadata.
+
+The guarded writer is `scripts/apply-level4-chapter2-artwork.ts`. Insertion and
+public-asset read-back verification are recorded in
+`output/level4-chapter2-artwork/final-verification.json`. Four preservation tests
+(583 assertions) and 33 read-only dashboard/tutor/student browser cases passed.

@@ -33,6 +33,13 @@ const base = process.env.STUDENT_TEST_URL || 'http://127.0.0.1:5176';
         await page.getByRole('button', { name: 'Try again', exact: true }).click();
       }
       await page.waitForFunction(() => document.querySelector('.tickets-balance-item strong')?.textContent === '5');
+      assert.equal(await page.locator('.monthly-plan').count(), 3);
+      assert.deepEqual(await page.locator('.monthly-plan-price strong').allTextContents(), ['₱3,840', '₱6,720', '₱12,000']);
+      assert.deepEqual(await page.locator('.monthly-plan-art strong').allTextContents(), ['8', '15', '30']);
+      for (const button of await page.locator('.monthly-plan button').all()) assert.ok(await button.isDisabled(), 'Proposed plans cannot use the one-off checkout');
+      assert.equal(purchases.length, 0);
+      assert.equal(await page.locator('.ticket-existing-packages').getAttribute('open'), null);
+      await page.locator('.ticket-existing-packages summary').click();
       assert.equal(await page.locator('.package-card').count(), 4);
       assert.deepEqual(await page.locator('.price-main strong').allTextContents(), ['$6', '$150', '$9', '$225']);
       assert.equal(await page.getByRole('link', { name: 'Book a Lesson', exact: true }).getAttribute('href'), '/browse-tutors');

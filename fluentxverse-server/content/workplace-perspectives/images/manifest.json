@@ -1,0 +1,24 @@
+{
+  "tool": "Built-in image_gen",
+  "usage": "Small circular portraits of fictional speakers.",
+  "images": [
+    {
+      "file": "mina.webp",
+      "origin": "Previously approved scene picture, reused as Mina's recurring portrait.",
+      "prompt": "Photorealistic editorial photograph of fictional office assistant Mina checking a work notification during dinner at home, warm evening light, no text or branding."
+    },
+    {
+      "file": "joel.webp",
+      "origin": "Previously approved scene picture, reused as Joel's recurring portrait.",
+      "prompt": "Photorealistic editorial photograph of fictional store supervisor Joel checking a delivery update at closing time, dark green polo, no text or branding."
+    },
+    {
+      "file": "hana.webp",
+      "prompt": "Create a single square photorealistic editorial head-and-shoulders portrait for an adult English lesson. Fictional Asian woman Hana in her early 30s, customer service assistant, plain pale blue work blouse, natural friendly expression, soft neutral office background. Centered face with room around head for a small round avatar crop. Natural skin and anatomy, soft daylight. No writing, text, brand logos or watermark."
+    },
+    {
+      "file": "luis.webp",
+      "prompt": "Create a single square photorealistic editorial head-and-shoulders portrait for an adult English lesson. Fictional Latino man Luis in his late 30s, team leader, plain light gray collared work shirt, natural friendly expression, soft neutral office background. Centered face with room around head for a small round avatar crop. Natural skin and anatomy, soft daylight. No writing, text, brand logos or watermark."
+    }
+  ]
+}

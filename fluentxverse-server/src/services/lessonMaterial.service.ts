@@ -6,6 +6,8 @@ import { getDriver } from '../db/memgraph';
 import neo4j from 'neo4j-driver';
 import { conversationalLessonErrors } from '../utils/conversationalLessonValidation';
 import { WORKPLACE_COMMUNICATION_COURSE, parseWorkplaceData, type WorkplaceCommunicationData } from '../../../shared/workplaceCommunication';
+import { WORKPLACE_PERSPECTIVES_COURSE, parsePerspectivesData, type WorkplacePerspectivesData } from '../../../shared/workplacePerspectives';
+import { WORKPLACE_CONNECTIONS_COURSE, parseConnectionsData, type WorkplaceConnectionsData } from '../../../shared/workplaceConnections';
 
 // ============================================================================
 // TYPES
@@ -263,6 +265,8 @@ export interface ExerciseSectionData {
 }
 
 export interface CreateLessonInput {
+  connectionsData?: WorkplaceConnectionsData;
+  perspectivesData?: WorkplacePerspectivesData;
   workplaceData?: WorkplaceCommunicationData;
   course: string;             // e.g., "conversational-skills"
   level: number;              // 1-10
@@ -280,6 +284,8 @@ export interface CreateLessonInput {
 export type LessonStatus = 'draft' | 'published';
 
 export interface LessonMaterial {
+  connectionsData?: WorkplaceConnectionsData;
+  perspectivesData?: WorkplacePerspectivesData;
   workplaceData?: WorkplaceCommunicationData;
   id: string;
   course: string;
@@ -340,6 +346,9 @@ export interface StoryData {
 }
 
 export interface UpdateHeaderInput {
+  connectionsData?: WorkplaceConnectionsData;
+  expectedUpdatedAt?: string;
+  perspectivesData?: WorkplacePerspectivesData;
   workplaceData?: WorkplaceCommunicationData;
   backgroundImage?: string;
   overlayColor?: string;
@@ -588,6 +597,8 @@ function transformLesson(record: any): LessonMaterial {
     discussionQuestionsData,
     beData,
     workplaceData: props.workplaceData ? parseWorkplaceData(props.workplaceData) : undefined,
+    perspectivesData: props.perspectivesData ? parsePerspectivesData(props.perspectivesData) : undefined,
+    connectionsData: props.connectionsData ? parseConnectionsData(props.connectionsData) : undefined,
     createdBy: props.createdBy,
     createdByName: props.createdByName || '',
     createdAt: props.createdAt,
@@ -696,6 +707,14 @@ export const lessonMaterialService = {
         throw new Error('Workplace Communication content requires its own course.');
       }
       const workplaceData = input.workplaceData ? parseWorkplaceData(input.workplaceData) : undefined;
+      if (input.perspectivesData && input.course !== WORKPLACE_PERSPECTIVES_COURSE) {
+        throw new Error('Workplace Perspectives content requires its own course.');
+      }
+      const perspectivesData = input.perspectivesData ? parsePerspectivesData(input.perspectivesData) : undefined;
+      if (input.connectionsData && input.course !== WORKPLACE_CONNECTIONS_COURSE) {
+        throw new Error('Workplace Connections content requires its own course.');
+      }
+      const connectionsData = input.connectionsData ? parseConnectionsData(input.connectionsData) : undefined;
 
       // Auto-resolve chapterName from CourseMetadata if not provided
       if (!input.chapterName) {
@@ -742,6 +761,8 @@ export const lessonMaterialService = {
           overlayColor: $overlayColor,
           status: $status,
           workplaceData: $workplaceData,
+          perspectivesData: $perspectivesData,
+          connectionsData: $connectionsData,
           createdBy: $createdBy,
           createdByName: $createdByName,
           createdAt: $createdAt,
@@ -763,6 +784,8 @@ export const lessonMaterialService = {
           overlayColor: '#0369a1cc',
           status: 'draft',
           workplaceData: workplaceData ? JSON.stringify(workplaceData) : null,
+          perspectivesData: perspectivesData ? JSON.stringify(perspectivesData) : null,
+          connectionsData: connectionsData ? JSON.stringify(connectionsData) : null,
           createdBy: input.createdBy,
           createdByName: input.createdByName || '',
           createdAt: now,
@@ -935,9 +958,27 @@ export const lessonMaterialService = {
         setClauses.push('l.workplaceData = $workplaceData');
         params.workplaceData = JSON.stringify(parseWorkplaceData(input.workplaceData));
       }
+      if (input.perspectivesData !== undefined) {
+        const lesson = await this.getById(id);
+        if (!lesson || lesson.course !== WORKPLACE_PERSPECTIVES_COURSE) {
+          throw new Error('Workplace Perspectives content requires its own course.');
+        }
+        setClauses.push('l.perspectivesData = $perspectivesData');
+        params.perspectivesData = JSON.stringify(parsePerspectivesData(input.perspectivesData));
+      }
+      if (input.connectionsData !== undefined) {
+        const lesson = await this.getById(id);
+        if (!lesson || lesson.course !== WORKPLACE_CONNECTIONS_COURSE) {
+          throw new Error('Workplace Connections content requires its own course.');
+        }
+        setClauses.push('l.connectionsData = $connectionsData');
+        params.connectionsData = JSON.stringify(parseConnectionsData(input.connectionsData));
+      }
+      if (input.expectedUpdatedAt !== undefined) params.expectedUpdatedAt = input.expectedUpdatedAt;
       
       const result = await session.run(
         `MATCH (l:LessonMaterial {id: $id})
+        ${input.expectedUpdatedAt !== undefined ? 'WHERE l.updatedAt = $expectedUpdatedAt' : ''}
         SET ${setClauses.join(', ')}
         RETURN l`,
         params
@@ -945,6 +986,9 @@ export const lessonMaterialService = {
       
       const record = result.records[0];
       if (!record) {
+        if (input.expectedUpdatedAt !== undefined) {
+          throw new Error('This lesson changed since you opened it. Reload it before saving.');
+        }
         throw new Error('Lesson not found');
       }
       

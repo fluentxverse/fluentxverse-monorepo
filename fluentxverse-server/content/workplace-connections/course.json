@@ -1,0 +1,19 @@
+{
+  "id": "workplace-connections",
+  "title": "Workplace Connections",
+  "version": 1,
+  "status": "draft",
+  "supportLanguage": "en",
+  "tutorGuidance": {
+    "moment": "Read the setting and both roles with the student. Ask the warm-up question briefly before entering the situation. The student may invent names, work details, and experiences. Establish that you are two people meeting in this setting.",
+    "targets": "Read the three targets. Check that the student understands what to do. Explain that they should respond to your ideas and ask questions too. Observe the targets during the conversation and refer to actual examples in feedback.",
+    "conversation": "Take the tutor role and begin with the first opening. Give a natural response to the student's answer and share a short detail of your own so the student has something to ask about. Follow relevant threads before choosing another prompt. The ten prompts are a bank of starting points, and finishing all ten is optional. Ask the follow-ups that fit the student's response. Save corrections for feedback unless meaning has broken down. For High Beginner, use short turns and simple follow-ups, giving a brief cue when needed. For Intermediate, invite clarification, tactful responses, and independent follow-up questions without supplying a full answer.",
+    "feedback": "Speak directly to the student about vocabulary, grammar, pronunciation, and response relevance. Use examples from their actual turns. Refer to the three conversation targets when explaining how their replies and follow-up questions helped the exchange. Mention a strength and a useful improvement. Invite one improved sentence or response. Describe only performance you observed."
+  },
+  "feedback": [
+    { "title": "Vocabulary", "description": "The words and expressions you used in the situation." },
+    { "title": "Grammar", "description": "How you formed sentences during the exchange." },
+    { "title": "Pronunciation", "description": "How clearly you pronounced your words and phrases." },
+    { "title": "Response relevance", "description": "How well your replies and follow-up questions connected with what the other person said." }
+  ]
+}

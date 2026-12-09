@@ -1,0 +1,242 @@
+[
+  {
+    "id": "wc-hb-01", "number": 1, "title": "Before a Training Session Begins", "theme": "Meeting People",
+    "goal": "I can get to know another training participant by sharing my learning interests and asking follow-up questions.",
+    "situation": "You arrive early for a short training session on organizing team tasks. Another participant sits beside you. You have a few minutes to talk before the trainer arrives.",
+    "studentRole": "An employee attending the training.", "tutorRole": "Hana, another participant from a different team.", "portrait": "hana",
+    "warmup": "What is something you would enjoy learning for work?",
+    "targets": ["Introduce your role and say what you hope to learn.", "Ask about the other participant's work or interests.", "Respond to a detail they share with a relevant follow-up question."],
+    "prompts": [
+      { "opening": "Hi, I'm Hana. Is this seat free?", "followups": ["What's your name?", "Which team are you from?"] },
+      { "opening": "Have you been to a session here before?", "followups": ["What was it about?", "What did you find useful?"] },
+      { "opening": "What made you choose this training?", "followups": ["Do you use a task list at work?", "What would you like to do more easily?"] },
+      { "opening": "I'm hoping to plan busy weeks better. How about you?", "followups": ["Which part of your week is busiest?", "What helps you keep track of things?"] },
+      { "opening": "What kind of work does your team do?", "followups": ["What do you usually help with?", "Do you work with many other teams?"] },
+      { "opening": "I brought a notebook because I forget new ideas quickly. What do you use?", "followups": ["Do you look at your notes later?", "Do you prefer paper or your phone?"] },
+      { "opening": "The trainer asked us to bring an example of a team task. Did you choose one?", "followups": ["What task did you choose?", "What would you like to improve about it?"] },
+      { "opening": "I learn best when I can try something myself. How do you like to learn?", "followups": ["Do you like working with a partner?", "What helps when a task is difficult?"] },
+      { "opening": "We have a break halfway through. Do you know where the refreshments are?", "followups": ["Would you like to find them together?", "What do you usually drink during a break?"] },
+      { "opening": "I'm glad we had a chance to talk. Would you like to work together if there's a pair activity?", "followups": ["What could we share from our different teams?", "Is there anything you'd like to ask me before we start?"] }
+    ]
+  },
+  {
+    "id": "wc-hb-02", "number": 2, "title": "Meeting a Coworker from Another Team", "theme": "Meeting People",
+    "goal": "I can introduce my work to a coworker from another team and find a connection between our roles.",
+    "situation": "Your team has sent you to collect some printed materials from another department. While the documents are being prepared, a coworker introduces himself.",
+    "studentRole": "An employee collecting materials for your team.", "tutorRole": "Luis, an employee in the other department.", "portrait": "luis",
+    "warmup": "What could you ask a coworker you have never met before?",
+    "targets": ["Explain your role using a simple example.", "Find out how the other person's team supports the company.", "Identify something your teams have in common and ask about it."],
+    "prompts": [
+      { "opening": "Hello, I'm Luis. Are you here to collect the printed guides?", "followups": ["Which team are they for?", "What will you use them for?"] },
+      { "opening": "I don't think we've spoken before. What do you do here?", "followups": ["What's one task you do often?", "Who do you usually work with?"] },
+      { "opening": "How long have you been with your team?", "followups": ["What did you learn first?", "What do you enjoy about it now?"] },
+      { "opening": "We prepare materials for several departments. Does your team use our guides often?", "followups": ["Which materials do you use?", "How do they help with your work?"] },
+      { "opening": "Our mornings are usually busy. When is your team busiest?", "followups": ["What happens at that time?", "How do you prepare for it?"] },
+      { "opening": "I'm checking a new guide today. Is your team working on anything new?", "followups": ["What is your part in it?", "When do you hope to finish?"] },
+      { "opening": "Do you usually come to this part of the building?", "followups": ["What brings you here?", "Is your department far from here?"] },
+      { "opening": "I sometimes have questions about how people use our materials. Who could I ask in your team?", "followups": ["Would you be comfortable passing on a question?", "How does your team prefer to receive messages?"] },
+      { "opening": "It sounds like both our teams spend time helping new staff. What do you help them with?", "followups": ["What do they ask about most?", "Have you found a useful way to explain it?"] },
+      { "opening": "The guides are nearly ready. Is there anything you'd like to know about our team?", "followups": ["Would you like me to show you who handles requests?", "Shall I let you know when the new guide is ready?"] }
+    ]
+  },
+  {
+    "id": "wc-hb-03", "number": 3, "title": "Waiting for an Online Session", "theme": "Meeting People",
+    "goal": "I can start a friendly online exchange, share a relevant detail, and ask another participant a question.",
+    "situation": "You join an online training room a few minutes early. One other participant is already there. The trainer has not joined yet.",
+    "studentRole": "A participant joining from your usual workplace.", "tutorRole": "Mina, another participant joining from a different office.", "portrait": "mina",
+    "warmup": "What do you usually do while waiting for an online session to start?",
+    "targets": ["Greet the other participant and check that you can hear each other.", "Share a little about your workday or reason for attending.", "Ask a follow-up question about something the other participant mentions."],
+    "prompts": [
+      { "opening": "Hi, I'm Mina. Can you hear me clearly?", "followups": ["Is my sound too quiet?", "How is the connection on your side?"] },
+      { "opening": "Are you joining from your office today?", "followups": ["Do you usually attend sessions there?", "Is it a quiet place to join?"] },
+      { "opening": "Have we met in another online session?", "followups": ["Which sessions have you attended?", "What was helpful about the last one?"] },
+      { "opening": "How has your day been so far?", "followups": ["Have you been busy this morning?", "Do you have much planned after this?"] },
+      { "opening": "Which part of today's training interests you most?", "followups": ["Will you use it in your work?", "Have you tried anything similar?"] },
+      { "opening": "I like the short activities in these sessions. What do you enjoy about online training?", "followups": ["Do you like small-group rooms?", "What helps you join the discussion?"] },
+      { "opening": "I have a cup of tea ready. Have you had time for a break?", "followups": ["What do you usually drink during a session?", "When is your next break?"] },
+      { "opening": "I'm still learning some of the meeting controls. Have you used this platform much?", "followups": ["Do you know how to raise your hand?", "Which feature do you use most?"] },
+      { "opening": "I might need to step away for a moment before we begin. Would you let the trainer know if they arrive?", "followups": ["Could you tell me if I miss an instruction?", "Would you like me to do the same for you later?"] },
+      { "opening": "I think the trainer is joining now. It was nice meeting you.", "followups": ["Would you like to share ideas if we're paired together?", "Is there anything else you'd like to ask before we start?"] }
+    ]
+  },
+  {
+    "id": "wc-hb-04", "number": 4, "title": "Catching Up After a Busy Week", "theme": "Everyday Connections",
+    "goal": "I can check in with a coworker, respond to their experience, and share a suitable update of my own.",
+    "situation": "You meet a coworker in the kitchen on Friday afternoon. You have both been working on different tasks and have not had time to catch up.",
+    "studentRole": "A coworker taking a short pause from work.", "tutorRole": "Joel, a coworker who has just finished a busy week.", "portrait": "joel",
+    "warmup": "What makes a week feel busy for you?",
+    "targets": ["Share one clear update about your week.", "Show interest in the coworker's experience.", "Ask a relevant question while respecting how much they want to share."],
+    "prompts": [
+      { "opening": "Good to see you. How has your week been?", "followups": ["What kept you busiest?", "Did anything go better than you expected?"] },
+      { "opening": "I've hardly left my desk this week. Have you managed to take regular breaks?", "followups": ["What helps you remember to stop?", "Where do you like to take a quick break?"] },
+      { "opening": "We finished our stock check this morning. Did you finish what you planned?", "followups": ["What still needs your attention?", "What are you pleased to have completed?"] },
+      { "opening": "I needed help with a few things this week. Did anyone help you with a task?", "followups": ["What did they help with?", "How did you thank them?"] },
+      { "opening": "I tried a new way to organize my notes. Have you learned anything useful lately?", "followups": ["How did you learn it?", "Would you use it again?"] },
+      { "opening": "I'm a little tired now. How are you feeling?", "followups": ["What helps after a long day?", "Would a short walk help you?"] },
+      { "opening": "Was there a good moment in your week?", "followups": ["What made it enjoyable?", "Did you share it with anyone?"] },
+      { "opening": "I'm hoping next week will be calmer. What is next week looking like for you?", "followups": ["Is there one thing you're preparing for?", "What could make it easier?"] },
+      { "opening": "I'm looking forward to a quiet evening. Do you have anything nice planned?", "followups": ["Do you prefer relaxing at home or going out?", "What do you enjoy about that?"] },
+      { "opening": "It's been good catching up. Shall we take a short break together next week?", "followups": ["Which day might work for you?", "Would you prefer a walk or a coffee?"] }
+    ]
+  },
+  {
+    "id": "wc-hb-05", "number": 5, "title": "Taking a Short Break Together", "theme": "Everyday Connections",
+    "goal": "I can keep a friendly break-time conversation going by sharing interests and asking related questions.",
+    "situation": "You and a coworker are taking a ten-minute break in a seating area near your workplace. You want to get to know each other a little better.",
+    "studentRole": "A coworker enjoying a short break.", "tutorRole": "Hana, a coworker you have spoken to only a few times.", "portrait": "hana",
+    "warmup": "What do you like talking about during a short break?",
+    "targets": ["Share an interest or a simple everyday experience.", "Respond to a detail the other person shares.", "Ask questions that let the other person choose how much to say."],
+    "prompts": [
+      { "opening": "Is it okay if I sit here for a few minutes?", "followups": ["Do you come to this area often?", "Is it usually this quiet?"] },
+      { "opening": "What do you usually do during a short break?", "followups": ["Does that help you feel refreshed?", "Do you prefer being outside or indoors?"] },
+      { "opening": "I took a nice walk yesterday evening. Do you enjoy walking?", "followups": ["What kind of places do you like?", "Do you usually walk alone or with someone?"] },
+      { "opening": "I'm looking for something light to read. Do you read much?", "followups": ["What kinds of things do you enjoy?", "What do you like about them?"] },
+      { "opening": "I tried making soup last night. Do you enjoy cooking?", "followups": ["What is something easy you like to make?", "Where did you learn to make it?"] },
+      { "opening": "Have you found a good place for lunch near here?", "followups": ["What do you usually order?", "Is it easy to get a seat?"] },
+      { "opening": "I listen to music on the way to work. What do you like listening to?", "followups": ["When do you usually listen?", "Does it help you relax?"] },
+      { "opening": "Is there an activity you'd like to try when you have more time?", "followups": ["What interests you about it?", "Could you try a short session first?"] },
+      { "opening": "I don't know much about that hobby you mentioned. What do you enjoy most about it?", "followups": ["How did you first try it?", "What would a beginner need to know?"] },
+      { "opening": "Our break is nearly over. Shall we head back together?", "followups": ["What are you working on next?", "Would you like to chat again another time?"] }
+    ]
+  },
+  {
+    "id": "wc-hb-06", "number": 6, "title": "Reconnecting After a Project", "theme": "Everyday Connections",
+    "goal": "I can catch up with a former project teammate and recognize their contribution in a friendly exchange.",
+    "situation": "You run into a coworker who worked with you on a recently completed project. You are waiting for the lift and have time for a brief conversation.",
+    "studentRole": "A member of the completed project team.", "tutorRole": "Luis, your former project teammate.", "portrait": "luis",
+    "warmup": "What makes a project teammate easy to work with?",
+    "targets": ["Mention a specific part of the shared project.", "Thank the coworker for something they contributed.", "Ask about their current work and respond with a related detail."],
+    "prompts": [
+      { "opening": "Hi! It's nice to see you again. How have you been since the project finished?", "followups": ["Have things been quieter for you?", "What are you working on now?"] },
+      { "opening": "I saw our finished guide on the shared drive yesterday. Have you had a look?", "followups": ["Which part do you remember working on?", "Are you happy with how it turned out?"] },
+      { "opening": "Thanks again for helping with the final checks. How did that part go for you?", "followups": ["Was anything difficult to check?", "What helped you finish it?"] },
+      { "opening": "What was your favorite part of working on that project?", "followups": ["What made it enjoyable?", "Would you like to do that kind of task again?"] },
+      { "opening": "I learned a lot from working with your team. Did you learn anything new?", "followups": ["Have you used it since then?", "Who helped you learn it?"] },
+      { "opening": "The last week was busy for everyone. What helped you get through it?", "followups": ["Did our short check-ins help?", "What could we make easier next time?"] },
+      { "opening": "Do you still hear from the other people on the project?", "followups": ["Have you worked with any of them again?", "Who would you like to thank?"] },
+      { "opening": "I'm starting a different task next week. Do you have anything new coming up?", "followups": ["What will your role be?", "Are you looking forward to it?"] },
+      { "opening": "Would you be interested in working together again sometime?", "followups": ["What kind of project would suit us?", "What did our teams do well together?"] },
+      { "opening": "My lift is here. It was good to catch up.", "followups": ["Would a coffee next week be nice?", "What's the easiest way to reach you at work?"] }
+    ]
+  },
+  {
+    "id": "wc-hb-07", "number": 7, "title": "Welcoming a Visitor in Reception", "theme": "Hosting and Visiting",
+    "goal": "I can welcome a visiting colleague, check their immediate needs, and make friendly conversation.",
+    "situation": "A colleague from another branch arrives early for a scheduled visit. You meet them in reception while their host finishes a meeting.",
+    "studentRole": "An employee helping welcome the visitor.", "tutorRole": "Mina, a visiting colleague from another branch.", "portrait": "mina",
+    "warmup": "What helps you feel comfortable when you arrive somewhere new?",
+    "targets": ["Introduce yourself and welcome the visitor.", "Check a practical need and offer suitable help.", "Ask about their visit and respond to what they tell you."],
+    "prompts": [
+      { "opening": "Hello, I'm Mina. I'm a little early for my visit.", "followups": ["Do you work with my host?", "What's your role here?"] },
+      { "opening": "This is my first time at this branch. Have you worked here long?", "followups": ["What do you like about the building?", "Is your team based nearby?"] },
+      { "opening": "The directions were helpful. Is this entrance usually busy?", "followups": ["When do most visitors arrive?", "Is there another entrance staff use?"] },
+      { "opening": "I've come to learn about your booking process. Do you use it in your work?", "followups": ["What part do you help with?", "Is there anything I should look out for?"] },
+      { "opening": "I have a few minutes before we start. Is there somewhere I can put my bag?", "followups": ["Would it be safe beside my chair here?", "Do visitors usually get a locker?"] },
+      { "opening": "I haven't had a drink since I left. Is there water nearby?", "followups": ["Could you point me in the right direction?", "Would you like to get a drink too?"] },
+      { "opening": "Your reception area is bright. What's your branch like on a normal day?", "followups": ["Do many customers visit?", "When is it busiest?"] },
+      { "opening": "I saw a display about a team project. Were you involved?", "followups": ["What was the project about?", "What did your team contribute?"] },
+      { "opening": "Do you know what we will do first during the visit?", "followups": ["Should I have anything ready?", "Who could I ask about the schedule?"] },
+      { "opening": "I think my host is free now. Thank you for keeping me company.", "followups": ["Will I see you again during the visit?", "Is there anything you'd like to ask about my branch?"] }
+    ]
+  },
+  {
+    "id": "wc-hb-08", "number": 8, "title": "Getting to Know an Overseas Colleague", "theme": "Hosting and Visiting",
+    "goal": "I can learn about an overseas colleague's workday and share my own experience without making assumptions.",
+    "situation": "A colleague from an overseas office joins your team for a short shared work session. Before the session starts, you chat in a small meeting area.",
+    "studentRole": "A member of the local team.", "tutorRole": "Joel, a colleague visiting from an overseas office.", "portrait": "joel",
+    "warmup": "What would you be curious to learn about another office?",
+    "targets": ["Ask about the colleague's own work experience.", "Share a similarity or difference from your workday.", "Check your understanding with a friendly follow-up."],
+    "prompts": [
+      { "opening": "It's good to meet you in person. What do you work on here?", "followups": ["Have our teams worked together before?", "Which part of your role do you enjoy?"] },
+      { "opening": "Our offices exchange a lot of messages. Who do you usually work with from my team?", "followups": ["What do you help each other with?", "Have you met them in person yet?"] },
+      { "opening": "I usually start at eight-thirty. What time does your day begin?", "followups": ["Do you start with a meeting?", "What do you usually do first?"] },
+      { "opening": "We often have lunch in a shared kitchen. What do people in your office usually do?", "followups": ["Do you eat together often?", "Do you bring lunch or go out?"] },
+      { "opening": "My desk is in a shared room. What is your workspace like?", "followups": ["Is it usually quiet?", "Is there a place for short meetings?"] },
+      { "opening": "I find our time difference a little confusing. Do you often work with other offices?", "followups": ["How do you check a good meeting time?", "What helps you avoid confusion?"] },
+      { "opening": "I keep a list of useful contacts. How do you find the right person in your office?", "followups": ["Is there a team directory?", "Who helps new employees?"] },
+      { "opening": "I'm hoping to learn a useful idea from your team today. What would you like to learn from us?", "followups": ["Is there a process you want to see?", "Who would you like to meet?"] },
+      { "opening": "Is there anything about my office you'd like me to explain?", "followups": ["Did you notice anything unfamiliar?", "Would an example help?"] },
+      { "opening": "The others are arriving. I'm glad we had this time to talk.", "followups": ["Could we compare notes after the session?", "What would you like to ask me then?"] }
+    ]
+  },
+  {
+    "id": "wc-hb-09", "number": 9, "title": "Taking a Visitor on a Lunch Break", "theme": "Hosting and Visiting",
+    "goal": "I can make a visitor comfortable during lunch by asking about preferences and keeping the exchange friendly.",
+    "situation": "You are having lunch with a colleague visiting your office. You have reached a small food court with several choices and a shared seating area.",
+    "studentRole": "A local colleague joining the visitor for lunch.", "tutorRole": "Hana, the visiting colleague.", "portrait": "hana",
+    "warmup": "What do you like to know before choosing a place for lunch?",
+    "targets": ["Ask about the visitor's food or seating preferences.", "Offer a choice and respond politely to their answer.", "Keep the conversation going with a suitable question about their visit."],
+    "prompts": [
+      { "opening": "There are a lot of choices here. Where do you usually get lunch?", "followups": ["Do you come here often?", "What's easy to order?"] },
+      { "opening": "I'd like something light today. What would you suggest?", "followups": ["Is soup available here?", "Do you know what's in that dish?"] },
+      { "opening": "I don't eat one of the ingredients in that meal. Could we look at another option?", "followups": ["Would the next stall have something different?", "Could we ask the staff about the ingredients?"] },
+      { "opening": "Would you prefer to sit inside or outside?", "followups": ["Is there a quiet table?", "Do we need to take our trays back later?"] },
+      { "opening": "This is a nice place to take a break. How is your morning going?", "followups": ["What have you been working on?", "Have you had time to pause?"] },
+      { "opening": "I've met several people from your team today. Do you work with them every day?", "followups": ["Which tasks do you share?", "Who have you worked with longest?"] },
+      { "opening": "What do you like about working in this area?", "followups": ["Is there somewhere good for a short walk?", "Have you always worked nearby?"] },
+      { "opening": "I have another session after lunch. How much time do we have?", "followups": ["How long does it take to walk back?", "Would you let me know when we should leave?"] },
+      { "opening": "I enjoyed hearing about your team. Is there anything you'd like to know about mine?", "followups": ["Would it help to explain our daily tasks?", "Have you worked with our branch before?"] },
+      { "opening": "Thanks for joining me. Shall we head back now?", "followups": ["Do you need to stop anywhere on the way?", "Would you like to join us again on your next visit?"] }
+    ]
+  },
+  {
+    "id": "wc-hb-10", "number": 10, "title": "Arriving at a Team Breakfast", "theme": "Social Moments",
+    "goal": "I can join a small group conversation, share a little about myself, and help include another person.",
+    "situation": "Your team is holding an optional breakfast before a learning session. You arrive at a table where some coworkers are already talking.",
+    "studentRole": "A team member joining the breakfast.", "tutorRole": "Luis, a coworker at the table.", "portrait": "luis",
+    "warmup": "What makes it easier to join a group that is already talking?",
+    "targets": ["Join the group politely and introduce yourself if needed.", "Respond to a shared topic with a suitable personal detail.", "Invite another person's opinion or experience into the conversation."],
+    "prompts": [
+      { "opening": "Morning! We have room here. Would you like to join us?", "followups": ["Have you met everyone at the table?", "What name would you like us to use?"] },
+      { "opening": "Have you had a chance to get something to eat?", "followups": ["Would you like me to point out the options?", "What do you usually have for breakfast?"] },
+      { "opening": "We were talking about our journeys here. How was yours this morning?", "followups": ["Was it your usual route?", "Did you have to leave earlier?"] },
+      { "opening": "Is this your first team breakfast?", "followups": ["Have you been to other team activities?", "What kind of activity do you enjoy?"] },
+      { "opening": "I like having a little time to chat before work starts. How about you?", "followups": ["What do you like talking about?", "Do you know people from the other teams here?"] },
+      { "opening": "We were just sharing easy breakfast ideas. Do you have a favorite?", "followups": ["Does it take long to make?", "Where did you first try it?"] },
+      { "opening": "I've done a lot of talking this morning. Is there anything you'd like to ask me?", "followups": ["Would you like to know how I joined the team?", "Is there something from our chat you'd like me to explain?"] },
+      { "opening": "Are you looking forward to today's learning session?", "followups": ["Which part interests you?", "Have you worked with the trainer before?"] },
+      { "opening": "I might get another drink. Would anyone else like one?", "followups": ["What would you like?", "Could you help me remember the orders?"] },
+      { "opening": "We should finish soon so people can get ready. Was it nice meeting the group?", "followups": ["Who would you like to speak with again?", "Would you come to another breakfast if you were free?"] }
+    ]
+  },
+  {
+    "id": "wc-hb-11", "number": 11, "title": "Celebrating a Small Team Success", "theme": "Social Moments",
+    "goal": "I can talk about a shared success, recognize others, and respond naturally to thanks.",
+    "situation": "Your team has finished updating a set of customer guides. During an afternoon break, coworkers gather for a small celebration.",
+    "studentRole": "A team member who helped with the guides.", "tutorRole": "Mina, another member of the project team.", "portrait": "mina",
+    "warmup": "What is a small achievement that a team could celebrate?",
+    "targets": ["Describe one part of the shared achievement.", "Recognize a specific contribution from someone else.", "Respond to thanks and ask about the other person's experience."],
+    "prompts": [
+      { "opening": "We finally finished the guides! How do you feel?", "followups": ["Which part are you happiest with?", "Was it a busy final week?"] },
+      { "opening": "Thank you for checking the examples. Was that part interesting?", "followups": ["Did any example need a big change?", "Who helped you with the checks?"] },
+      { "opening": "What part of the project did you enjoy most?", "followups": ["What made it enjoyable?", "Would you choose that kind of task again?"] },
+      { "opening": "I thought our short team updates were useful. What helped you?", "followups": ["Did someone explain a difficult step?", "Was there a tool you found helpful?"] },
+      { "opening": "I want to thank the people who helped quietly in the background. Who comes to mind?", "followups": ["What did that person do?", "Have you had a chance to thank them?"] },
+      { "opening": "Did you learn something new while we worked on the guides?", "followups": ["How did you learn it?", "Where else could you use it?"] },
+      { "opening": "The last checks were difficult for me. Was there a tricky part for you?", "followups": ["What helped you finish it?", "Would you do anything differently next time?"] },
+      { "opening": "How would you explain our success to someone from another team?", "followups": ["What changed for customers?", "What simple example would you give?"] },
+      { "opening": "I'm glad we took a few minutes to celebrate. What do you have planned after the project?", "followups": ["Are you returning to your usual tasks?", "Is there something new you'd like to try?"] },
+      { "opening": "Thanks again for being a helpful teammate.", "followups": ["Would you like to work together again?", "Is there anyone else we should include in our thank-you message?"] }
+    ]
+  },
+  {
+    "id": "wc-hb-12", "number": 12, "title": "Ending a Conversation at an Open Day", "theme": "Social Moments",
+    "goal": "I can close a professional conversation politely and make a suitable suggestion for keeping in touch.",
+    "situation": "You are attending an open day at a partner organization. You have been chatting with another guest, but a demonstration you want to see will begin shortly.",
+    "studentRole": "A guest who needs to leave the conversation soon.", "tutorRole": "Joel, another guest you met during the open day.", "portrait": "joel",
+    "warmup": "How do you usually show that a conversation is coming to an end?",
+    "targets": ["Acknowledge something interesting from the conversation.", "Explain politely that you need to leave.", "Suggest a suitable next contact or close warmly without making a promise."],
+    "prompts": [
+      { "opening": "I've enjoyed hearing about your team. What brought you to the open day?", "followups": ["Is there a demonstration you want to see?", "Have you visited this organization before?"] },
+      { "opening": "Which part of the day have you enjoyed most?", "followups": ["What was interesting about it?", "Did you learn anything you could use?"] },
+      { "opening": "You mentioned a useful idea earlier. Could you tell me a little more?", "followups": ["Where did the idea come from?", "Who might find it helpful?"] },
+      { "opening": "I'm thinking of visiting the display upstairs. What are you doing next?", "followups": ["What time does your next activity begin?", "Do you know where it is?"] },
+      { "opening": "I could keep chatting, but I think your demonstration starts soon.", "followups": ["Would you like directions?", "Do you have everything you need?"] },
+      { "opening": "Before you go, was there anything else you wanted to ask me?", "followups": ["Would a quick answer help?", "Would it be easier to talk another time?"] },
+      { "opening": "Would you like to stay in touch about that shared interest?", "followups": ["What work contact method would suit you?", "Would you prefer to contact me when you have time?"] },
+      { "opening": "I don't have a card with me. Is there another way we could connect?", "followups": ["Would the event's work directory help?", "Could we ask the organizer about the usual way to connect?"] },
+      { "opening": "No problem if you need to leave now. It was lovely meeting you.", "followups": ["Was there something from our chat you'd like to remember?", "Do you think we might meet at another event?"] },
+      { "opening": "Enjoy the demonstration! I hope the rest of your visit goes well.", "followups": ["Do you need to check the room before you go?", "Shall we say goodbye here so you have time to get there?"] }
+    ]
+  }
+]

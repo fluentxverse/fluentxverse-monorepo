@@ -25,6 +25,7 @@ import { Show } from 'solid-js';
 import { lessonPassApi } from '../api/lessonPasses.api';
 import type { PassMode } from '../shared/lessonPasses';
 import PrivatePassWallet from './PrivatePassWallet';
+import MonthlyLessonPlans from '../Components/MonthlyLessonPlans';
 function TicketArtwork(_props0: {
     tier: 'basic' | 'premium' | 'trial';
 }) {
@@ -532,6 +533,8 @@ function LegacyTicketsPage() {
               <a href="/browse-tutors" class="tickets-button"><CalendarDays size={16}/>Book a Lesson</a>
             </header>
 
+            <MonthlyLessonPlans/>
+
             <section class="tickets-balance-section" aria-label="Your ticket balance">
               <div class="tickets-balance-heading"><h2>Available tickets</h2><a class="tickets-link" href="/purchase-history"><History size={16}/>Purchase history<ArrowRight size={14}/></a></div>
               {balanceError() ? <div class="tickets-balance-error" role="alert"><CircleAlert size={18}/><span>{balanceError()}</span><button class="tickets-link" onClick={() => walletAddress() && fetchTicketBalance(walletAddress())}>Try again</button></div>
@@ -543,6 +546,8 @@ function LegacyTicketsPage() {
                 </div>}
             </section>
 
+            <details class="ticket-existing-packages">
+            <summary>Existing one-off ticket packages</summary>
             <section class="packages-section" aria-labelledby="ticket-packages-title">
               <div class="packages-header">
                 <img class="tickets-section-art" src="/assets/img/home-icons/pay-v1.webp" width={40} height={40} alt=""/>
@@ -563,6 +568,7 @@ function LegacyTicketsPage() {
                 </article>)}
               </div>
             </section>
+            </details>
           </div>
         </main>
 

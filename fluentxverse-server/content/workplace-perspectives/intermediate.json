@@ -1,0 +1,350 @@
+[
+  {
+    "id": "wp-int-01",
+    "number": 1,
+    "title": "Who Should Decide How a Team Works?",
+    "goal": "I can discuss who should make decisions about working practices and explain the limits of my preferred approach.",
+    "warmup": "Which team decisions benefit from input from everyone?",
+    "vocabulary": [
+      { "term": "consult", "pronunciation": "[kuhn-SUHLT]", "meaning": "Ask someone for their opinion or advice.", "example": "We consulted both shifts before changing the schedule." },
+      { "term": "consistent", "pronunciation": "[kuhn-SIS-tuhnt]", "meaning": "Following the same approach over time or across situations.", "example": "Customers need consistent information from every branch." },
+      { "term": "flexibility", "pronunciation": "[flek-suh-BIL-uh-tee]", "meaning": "The ability to adapt to different needs or situations.", "example": "Teams need some flexibility in planning their day." },
+      { "term": "accountable", "pronunciation": "[uh-KOWN-tuh-buhl]", "meaning": "Responsible for explaining decisions and results.", "example": "The manager is accountable for the final decision." },
+      { "term": "constraint", "pronunciation": "[kuhn-STRAYNT]", "meaning": "A limit that affects what can be done.", "example": "Opening hours are an important constraint." }
+    ],
+    "phrase": { "pattern": "I would give ___ a say, while keeping ___ responsible for ___.", "purpose": "Distinguish participation from final responsibility.", "example": "I would give staff a say, while keeping the manager responsible for customer coverage.", "practice": "Who should decide the times of a team's daily check-ins?" },
+    "reading": {
+      "intro": "A service company wants a consistent approach to daily check-ins across three branches. One branch opens early, another handles evening deliveries, and the third has a small team. Head office is considering a fixed check-in time for everyone.",
+      "question": "Why might one check-in time be difficult for all three branches?",
+      "answer": "The branches have different opening times, delivery schedules, and team sizes.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "Head office should consult employees before choosing a rule. The people doing the work understand local constraints. We could agree on what an update must include but give each branch flexibility over timing. Someone still needs to be accountable for making sure the update happens. Otherwise, local choice may become an excuse to skip it.", "question": "What would Mina standardize, and what would she leave flexible?", "answer": "She would standardize the information in updates and leave their timing flexible." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "A shared time makes it easier to compare information and move staff between branches. I would start with a common rule and allow exceptions where a branch explains the need. The process for requesting an exception should be quick. If it takes weeks, a consistent system could make the work harder instead of helping.", "question": "What condition does Joel place on the exception process?", "answer": "It should be quick so it does not make work harder." }
+      ]
+    },
+    "discussion": [
+      { "question": "Which parts of a team's working practices should employees decide?", "followups": ["Which decisions need a common rule across teams?", "Who should resolve a disagreement between staff and management?"] },
+      { "question": "Is it better to begin with a common rule or allow local teams to design their own?", "followups": ["What evidence would justify an exception?", "How could the organization avoid an unfair process?"] },
+      { "question": "How should employees be involved when a working practice is reviewed?", "followups": ["How could quieter team members contribute?", "What should managers explain if they reject a suggestion?"] }
+    ]
+  },
+  {
+    "id": "wp-int-02",
+    "number": 2,
+    "title": "When Should a Manager Step Back?",
+    "goal": "I can discuss how much guidance employees need and justify when a manager should step in.",
+    "warmup": "What kinds of tasks are easier when someone trusts you to choose the method?",
+    "vocabulary": [
+      { "term": "delegate", "pronunciation": "[DEL-uh-gayt]", "meaning": "Give someone responsibility for a task.", "example": "The supervisor delegated the stock check to a team member." },
+      { "term": "oversight", "pronunciation": "[OH-ver-syt]", "meaning": "Supervision to check that work is being done appropriately.", "example": "The project needs some oversight during its first week." },
+      { "term": "autonomy", "pronunciation": "[aw-TON-uh-mee]", "meaning": "Freedom to make decisions about your own work.", "example": "Experienced staff value autonomy." },
+      { "term": "step in", "pronunciation": "[step-IN]", "meaning": "Become involved to help or take action.", "example": "The manager stepped in when the delivery plan failed." },
+      { "term": "milestone", "pronunciation": "[MYL-stohn]", "meaning": "An important stage used to measure progress.", "example": "Finishing the first sample is our next milestone." }
+    ],
+    "phrase": { "pattern": "The level of support should depend on ___.", "purpose": "Explain what should determine the amount of guidance.", "example": "The level of support should depend on the task's risk and the employee's experience.", "practice": "How closely should a manager supervise someone's first project?" },
+    "reading": {
+      "intro": "A manager has delegated a project to an employee who knows the daily work well but has never led a project. They agree on the deadline, but they disagree about how often the manager should review progress.",
+      "question": "What experience does the employee have, and what is new to them?",
+      "answer": "They know the daily work well but have never led a project.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "Autonomy helps people take responsibility. The manager should agree on milestones and let the employee choose how to reach them. Asking for every small detail can slow decisions and suggest a lack of trust. However, the employee should know which problems need to be reported immediately, so independence does not mean hiding difficulties.", "question": "What should the employee report before a scheduled review?", "answer": "Problems that they have agreed need to be reported immediately." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "I would use more oversight at the beginning because leading a project requires skills beyond knowing the daily tasks. Short reviews can reveal problems before they become expensive. I would reduce the reviews as the employee gains confidence and meets milestones. The aim is to step in early when support is needed and step back when it is not.", "question": "When would Joel reduce the reviews?", "answer": "As the employee gains confidence and meets milestones." }
+      ]
+    },
+    "discussion": [
+      { "question": "How should a manager decide how much oversight to provide?", "followups": ["Should experience always be the main factor?", "How should the possible impact of a mistake affect the decision?"] },
+      { "question": "When can frequent progress checks become unhelpful?", "followups": ["How could an employee raise this concern?", "What information could replace an extra meeting?"] },
+      { "question": "What should a manager do when a delegated task begins to go wrong?", "followups": ["When should they offer guidance or take over?", "How could the employee keep learning from the task?"] }
+    ]
+  },
+  {
+    "id": "wp-int-03",
+    "number": 3,
+    "title": "Should Every Decision Need a Meeting?",
+    "goal": "I can evaluate when a meeting is useful and justify an alternative for other decisions.",
+    "warmup": "What makes you feel that a meeting was worth attending?",
+    "vocabulary": [
+      { "term": "agenda", "pronunciation": "[uh-JEN-duh]", "meaning": "A list of topics or purposes for a meeting.", "example": "The agenda explains which decision we need to make." },
+      { "term": "input", "pronunciation": "[IN-poot]", "meaning": "Ideas or information contributed to a decision.", "example": "We need input from the support team." },
+      { "term": "resolve", "pronunciation": "[rih-ZOLV]", "meaning": "Find a solution to a problem or disagreement.", "example": "A short call helped us resolve the confusion." },
+      { "term": "asynchronous", "pronunciation": "[ay-SING-kruh-nuhs]", "meaning": "Happening without everyone participating at the same time.", "example": "Written comments allow asynchronous discussion." },
+      { "term": "decision-maker", "pronunciation": "[dih-SIZH-uhn-may-ker]", "meaning": "The person responsible for choosing what to do.", "example": "The decision-maker will review the comments on Friday." }
+    ],
+    "phrase": { "pattern": "A meeting is worthwhile if ___; otherwise, ___.", "purpose": "State when a meeting would help and suggest another approach.", "example": "A meeting is worthwhile if we need to resolve a disagreement; otherwise, written comments may be enough.", "practice": "Would changing a shared form require a meeting?" },
+    "reading": {
+      "intro": "A project team holds a meeting whenever a decision is needed. Some choices involve several departments, while others concern small changes to a document. Employees want to reduce meeting time without losing useful input.",
+      "question": "What does the team want to reduce while keeping useful input?",
+      "answer": "The time spent in meetings.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "For a small decision, we could collect asynchronous comments in one document. People would have time to think before replying, and the decision-maker could explain the outcome there. We would need a clear deadline. Without one, a simple choice might stay open for days while everyone waits for someone else.", "question": "Why does Mina say a deadline is necessary?", "answer": "To prevent a simple decision from staying open for days." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "A focused meeting can resolve confusion faster than a long chain of comments. It is especially useful when one answer changes another person's plan. The agenda should name the decision and the people whose input matters. We should finish with a written outcome so colleagues who were absent know what changed.", "question": "What should be recorded after Joel's proposed meeting?", "answer": "The decision or outcome, so absent colleagues know what changed." }
+      ]
+    },
+    "discussion": [
+      { "question": "Which decisions need a live discussion, and which could be made through written comments?", "followups": ["How does urgency change your choice?", "What if the people involved work at different times?"] },
+      { "question": "Who should be invited to a decision-making meeting?", "followups": ["Should everyone affected attend?", "How could others contribute without joining?"] },
+      { "question": "How would you evaluate whether fewer meetings improved a team's work?", "followups": ["What signs might show decisions are becoming slower?", "What should the team record about decisions?"] }
+    ]
+  },
+  {
+    "id": "wp-int-04",
+    "number": 4,
+    "title": "How Should Teams Handle Interruptions?",
+    "goal": "I can compare ways to manage interruptions and explain a balanced approach.",
+    "warmup": "Which interruptions usually help your work, and which make it harder?",
+    "vocabulary": [
+      { "term": "disruption", "pronunciation": "[dis-RUP-shuhn]", "meaning": "Something that interrupts normal activity or progress.", "example": "Repeated alerts caused disruption during the review." },
+      { "term": "accessible", "pronunciation": "[ak-SES-uh-buhl]", "meaning": "Easy to reach or use.", "example": "A supervisor should be accessible when problems are urgent." },
+      { "term": "focus", "pronunciation": "[FOH-kuhs]", "meaning": "Give concentrated attention to something.", "example": "I need to focus on the final figures." },
+      { "term": "response time", "pronunciation": "[rih-SPONS-tym]", "meaning": "How long it takes to answer or act.", "example": "We agreed on a response time for routine questions." },
+      { "term": "exception", "pronunciation": "[ik-SEP-shuhn]", "meaning": "A situation treated differently from a general rule.", "example": "Urgent customer problems are an exception." }
+    ],
+    "phrase": { "pattern": "We need to balance ___ with ___.", "purpose": "Explain two needs that both matter.", "example": "We need to balance focused work with being accessible to customers.", "practice": "What should a team consider before turning off chat alerts?" },
+    "reading": {
+      "intro": "A support team often asks specialists for quick answers. The specialists say frequent interruptions make detailed checks difficult. Support staff say customers cannot always wait. The two groups are discussing a shared arrangement.",
+      "question": "What needs are the two groups trying to balance?",
+      "answer": "Time for detailed checks and quick answers for customers.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "Specialists could take turns being accessible for questions. The others could focus without disruption. Routine questions could wait until a planned check-in, with an agreed response time. We would need to rotate the duty fairly, because answering questions is real work and can take up much of someone's day.", "question": "Why does Mina want the question duty to rotate fairly?", "answer": "Answering questions takes work and can take much of a person's day." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "A rotating specialist might not know every topic. I would first give support staff a clearer guide for common problems. They should still be able to reach the right person for an exception. We also need to review which questions keep returning. Repeated interruptions may show that our process is unclear.", "question": "What might repeated questions reveal according to Joel?", "answer": "That the process is unclear." }
+      ]
+    },
+    "discussion": [
+      { "question": "Would a rotating contact person be a good way to manage interruptions?", "followups": ["What knowledge would that person need?", "How could their other work be adjusted?"] },
+      { "question": "Who should decide whether a question needs an immediate answer?", "followups": ["What examples would help define an exception?", "How could teams handle disagreement about urgency?"] },
+      { "question": "How could a team reduce repeated questions without discouraging people from asking for help?", "followups": ["What would make a shared guide useful?", "When should the guide be reviewed?"] }
+    ]
+  },
+  {
+    "id": "wp-int-05",
+    "number": 5,
+    "title": "Who Should Pay for Professional Development?",
+    "goal": "I can discuss responsibility for professional development and justify conditions for support.",
+    "warmup": "What makes a course useful to both an employee and an organization?",
+    "vocabulary": [
+      { "term": "development", "pronunciation": "[dih-VEL-uhp-muhnt]", "meaning": "Growth in knowledge, skills, or ability.", "example": "The company supports professional development." },
+      { "term": "relevant", "pronunciation": "[REL-uh-vuhnt]", "meaning": "Closely connected with the situation or purpose.", "example": "The course is relevant to our upcoming project." },
+      { "term": "fund", "pronunciation": "[fuhnd]", "meaning": "Provide money for something.", "example": "The company will fund the training." },
+      { "term": "transferable", "pronunciation": "[trans-FUR-uh-buhl]", "meaning": "Useful in more than one job or situation.", "example": "Presentation skills are transferable." },
+      { "term": "commitment", "pronunciation": "[kuh-MIT-muhnt]", "meaning": "A promise or sustained effort to do something.", "example": "The plan requires a weekly time commitment." }
+    ],
+    "phrase": { "pattern": "I would support funding it, provided that ___.", "purpose": "Explain a condition for financial support.", "example": "I would support funding it, provided that employees have time to apply the skill.", "practice": "Under what conditions should a company pay for a presentation course?" },
+    "reading": {
+      "intro": "An employee wants to take a presentation course. It would help with a project planned for next year and provide transferable skills. The company has a limited training budget and several other requests to consider.",
+      "question": "Why could the course benefit the employee beyond the current company?",
+      "answer": "It teaches transferable skills that could be used in other jobs or situations.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "The company should fund relevant development, even when the skill could help someone elsewhere. It benefits when employees improve. Access should also be fair for people who cannot study after hours. Paying the fee without providing learning time may make the opportunity difficult to use.", "question": "What support does Mina want in addition to payment?", "answer": "Time to learn, including access for people who cannot study after hours." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "I would ask how the course supports an agreed development goal. With a limited budget, we need a transparent way to compare requests. A short plan could explain the benefit and the time commitment. I would also consider cheaper options, while checking that they offer enough practice and useful feedback.", "question": "What would Joel ask a short plan to explain?", "answer": "The benefit of the course and the time commitment." }
+      ]
+    },
+    "discussion": [
+      { "question": "How should a company decide which development requests to fund?", "followups": ["Should immediate business needs always come first?", "How could the process be fair across different roles?"] },
+      { "question": "Should employees contribute their own time or money to a work-related course?", "followups": ["Would you distinguish required training from an optional course?", "How might personal circumstances affect access?"] },
+      { "question": "What should happen after a company-funded course?", "followups": ["How could the employee apply or share the skill?", "What evidence would show that the training helped?"] }
+    ]
+  },
+  {
+    "id": "wp-int-06",
+    "number": 6,
+    "title": "When Should Employees Challenge a Decision?",
+    "goal": "I can discuss how employees should challenge decisions and explain an appropriate response.",
+    "warmup": "What helps people question an idea respectfully?",
+    "vocabulary": [
+      { "term": "raise a concern", "pronunciation": "[rayz-uh-kuhn-SURN]", "meaning": "Tell someone about a possible problem.", "example": "A colleague raised a concern about the delivery plan." },
+      { "term": "evidence", "pronunciation": "[EV-uh-duhns]", "meaning": "Information supporting a belief or conclusion.", "example": "The team reviewed evidence from the trial." },
+      { "term": "assumption", "pronunciation": "[uh-SUHMP-shuhn]", "meaning": "Something accepted as true without being certain.", "example": "The schedule relies on an assumption about travel time." },
+      { "term": "reconsider", "pronunciation": "[ree-kuhn-SID-er]", "meaning": "Think about a decision again.", "example": "The manager agreed to reconsider the deadline." },
+      { "term": "constructive", "pronunciation": "[kuhn-STRUK-tiv]", "meaning": "Helpful in improving something or solving a problem.", "example": "A constructive suggestion includes a possible solution." }
+    ],
+    "phrase": { "pattern": "I understand the aim, but I would question ___.", "purpose": "Acknowledge a purpose while examining part of a decision.", "example": "I understand the aim, but I would question the assumption that every delivery takes the same time.", "practice": "How could an employee question a deadline they think is unrealistic?" },
+    "reading": {
+      "intro": "A team has accepted a new delivery target. An employee notices that the plan uses travel times from quiet days and leaves little room for busy periods. The first deliveries under the new target are due next week.",
+      "question": "What assumption might make the delivery target difficult?",
+      "answer": "The plan assumes that travel times from quiet days will be suitable during busy periods.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "Employees should raise a concern as soon as they see a weak assumption. They may have useful evidence that was missing from the original discussion. I would explain the likely effect and suggest a small trial. Managers should make it clear that a respectful challenge is welcome, even after a decision has been announced.", "question": "What does Mina suggest instead of immediately applying the target everywhere?", "answer": "A small trial." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "We need constructive challenges, but constant debate can also stop work. I would set a short review before the new target starts and ask for specific evidence. After that, we should follow the agreed plan unless a serious new problem appears. A review date gives everyone another chance to reconsider it.", "question": "When would Joel reopen the plan before its review date?", "answer": "If a serious new problem appears." }
+      ]
+    },
+    "discussion": [
+      { "question": "Should employees challenge a decision after it has been announced?", "followups": ["What would make the challenge constructive?", "Does new evidence matter more than an unchanged personal preference?"] },
+      { "question": "How should a manager respond when a junior employee raises a concern?", "followups": ["What should the manager explain if the decision stays the same?", "How could the response affect future questions?"] },
+      { "question": "When should a team stop debating and try a plan?", "followups": ["What conditions would make a trial reasonable?", "When would a problem require immediate action?"] }
+    ]
+  },
+  {
+    "id": "wp-int-07",
+    "number": 7,
+    "title": "What Makes a Workload Fair?",
+    "goal": "I can evaluate different ways of sharing work and explain what fairness should include.",
+    "warmup": "Can two people have the same number of tasks but different workloads?",
+    "vocabulary": [
+      { "term": "workload", "pronunciation": "[WURK-lohd]", "meaning": "The amount of work someone is expected to do.", "example": "The new project increased my workload." },
+      { "term": "capacity", "pronunciation": "[kuh-PAS-uh-tee]", "meaning": "The amount of work someone can reasonably handle.", "example": "Our team has limited capacity this week." },
+      { "term": "complexity", "pronunciation": "[kuhm-PLEK-suh-tee]", "meaning": "How complicated something is.", "example": "The cases vary in complexity." },
+      { "term": "redistribute", "pronunciation": "[ree-dih-STRIB-yoot]", "meaning": "Share something out again in a different way.", "example": "We redistributed tasks after a colleague went on leave." },
+      { "term": "invisible", "pronunciation": "[in-VIZ-uh-buhl]", "meaning": "Difficult to see or notice.", "example": "Helping others can become invisible work." }
+    ],
+    "phrase": { "pattern": "Equal ___ does not always mean equal ___.", "purpose": "Explain why a simple comparison may miss important differences.", "example": "Equal task numbers do not always mean equal workloads.", "practice": "What should a manager compare when dividing customer cases?" },
+    "reading": {
+      "intro": "A customer team gives each employee ten cases a day. Some cases take minutes, while others need long calls and research. One experienced employee also helps new coworkers, but that support does not appear in the daily case count.",
+      "question": "What work is missing from the daily case count?",
+      "answer": "The experienced employee's support for new coworkers.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "Equal numbers can hide differences in complexity. The manager should consider time, difficulty, and invisible work when checking capacity. Otherwise, helpful employees may appear less productive. We could review a few typical days together before deciding how to redistribute tasks.", "question": "What three factors does Mina want considered?", "answer": "Time, difficulty, and invisible work." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "A simple starting point makes assignments easier to understand. Detailed scoring for every case could take too much time. I would begin with an equal share, then let employees flag unusually demanding work. The manager should adjust assignments and track repeated differences so the same person is not always overloaded.", "question": "How would Joel respond to unusually demanding work?", "answer": "Employees could flag it, and the manager would adjust assignments and track repeated differences." }
+      ]
+    },
+    "discussion": [
+      { "question": "What should fairness mean when a team divides its work?", "followups": ["How should task complexity be considered?", "Should helping others reduce someone's other assignments?"] },
+      { "question": "How can managers identify an unfair workload without measuring every minute?", "followups": ["What information could employees provide?", "What patterns would deserve closer review?"] },
+      { "question": "Should an experienced employee receive more difficult work?", "followups": ["What support or recognition should accompany it?", "How could other employees develop the same skills?"] }
+    ]
+  },
+  {
+    "id": "wp-int-08",
+    "number": 8,
+    "title": "Should Workplace Social Events Be Optional?",
+    "goal": "I can discuss participation in workplace social events and explain how to make participation fair.",
+    "warmup": "What makes a group event welcoming?",
+    "vocabulary": [
+      { "term": "participation", "pronunciation": "[par-tis-uh-PAY-shuhn]", "meaning": "Taking part in an activity.", "example": "Participation increased when the event moved to lunchtime." },
+      { "term": "inclusive", "pronunciation": "[in-KLOO-siv]", "meaning": "Designed to welcome people with different needs and backgrounds.", "example": "An inclusive plan offers different ways to take part." },
+      { "term": "obligation", "pronunciation": "[ob-lih-GAY-shuhn]", "meaning": "Something someone feels or is required to do.", "example": "An invitation can feel like an obligation." },
+      { "term": "opt out", "pronunciation": "[opt-OWT]", "meaning": "Choose not to participate.", "example": "Employees can opt out of the outing." },
+      { "term": "informal", "pronunciation": "[in-FOR-muhl]", "meaning": "Relaxed and outside an official process.", "example": "They shared useful ideas during an informal chat." }
+    ],
+    "phrase": { "pattern": "It is only optional if ___.", "purpose": "Explain what makes a choice meaningful.", "example": "It is only optional if employees can decline without losing access to important information.", "practice": "What would make an optional team dinner feel compulsory?" },
+    "reading": {
+      "intro": "A company holds an optional monthly dinner after work. Managers say the event builds relationships. Some employees cannot attend, and they notice that new project ideas are sometimes discussed over dinner before the whole team hears about them.",
+      "question": "What concern do employees who cannot attend have?",
+      "answer": "Project ideas are discussed at dinner before they are shared with the whole team.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "People should be able to opt out without missing opportunities. If important information is only shared informally at dinner, the invitation becomes an obligation. Managers should move project discussions back to work channels. An inclusive team could also offer short activities during paid hours.", "question": "Where does Mina want project discussions to happen?", "answer": "In work channels where the whole team can access them." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "Informal conversations can build trust, and employees should be free to meet after work. We cannot control every topic people discuss. However, participation should never determine access to a project. If an idea starts at dinner, the team should share it openly and invite input before making a decision.", "question": "What should happen before a decision is made about an idea from dinner?", "answer": "The idea should be shared openly and the team invited to contribute." }
+      ]
+    },
+    "discussion": [
+      { "question": "Can an event be officially optional but still feel required?", "followups": ["What behavior from a manager might create pressure?", "What would make declining easier?"] },
+      { "question": "How should a company handle work ideas discussed at social events?", "followups": ["When should those ideas be shared with the team?", "How can people who were absent have equal input?"] },
+      { "question": "What would an inclusive approach to team social activities look like?", "followups": ["Would one kind of event suit everyone?", "How could organizers evaluate participation without pressuring individuals?"] }
+    ]
+  },
+  {
+    "id": "wp-int-09",
+    "number": 9,
+    "title": "How Much Employee Monitoring Is Reasonable?",
+    "goal": "I can evaluate a workplace monitoring proposal and explain conditions that would make it acceptable.",
+    "warmup": "What information helps a team understand whether its work is going well?",
+    "vocabulary": [
+      { "term": "monitor", "pronunciation": "[MON-uh-ter]", "meaning": "Observe or check an activity over time.", "example": "The team monitors how quickly it answers requests." },
+      { "term": "privacy", "pronunciation": "[PRY-vuh-see]", "meaning": "Control over access to personal information or activities.", "example": "The proposal raises questions about employee privacy." },
+      { "term": "proportionate", "pronunciation": "[pruh-POR-shuh-nuht]", "meaning": "Appropriate in amount or extent for a purpose.", "example": "The checks should be proportionate to the problem." },
+      { "term": "transparent", "pronunciation": "[trans-PAIR-uhnt]", "meaning": "Open and clear about how something works.", "example": "The company should be transparent about what it records." },
+      { "term": "misleading", "pronunciation": "[mis-LEE-ding]", "meaning": "Likely to give someone a wrong impression.", "example": "The number of messages alone can be misleading." }
+    ],
+    "phrase": { "pattern": "Before introducing it, I would want to know ___.", "purpose": "Identify information needed to evaluate a proposal.", "example": "Before introducing it, I would want to know who can see the information and how it will be used.", "practice": "What would you ask about a system that records time spent in work applications?" },
+    "reading": {
+      "intro": "A fictional company is considering software that records time spent in different work applications. Managers hope to understand delays. Employees point out that planning, phone calls, and helping coworkers may happen outside the applications.",
+      "question": "What work might the software fail to capture?",
+      "answer": "Planning, phone calls, and helping coworkers outside the applications.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "Application time could be misleading if it becomes a measure of effort. I would first ask what problem we are trying to solve and whether less detailed information would be enough. Privacy matters even when the purpose is reasonable. Employees should understand what is recorded and have a way to correct an inaccurate impression.", "question": "What does Mina want employees to be able to correct?", "answer": "An inaccurate impression created by the recorded information." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "Some monitoring could show where a slow system wastes time. It should be transparent and proportionate to that purpose. I would try a limited review, include employees in interpreting the results, and avoid ranking people by application time. If the information does not help improve the process, we should reconsider collecting it.", "question": "How does Joel want employees involved?", "answer": "In interpreting the results of the limited review." }
+      ]
+    },
+    "discussion": [
+      { "question": "What would make a monitoring proposal reasonable or unreasonable?", "followups": ["What should its purpose be?", "Could less detailed information answer the same question?"] },
+      { "question": "Should monitoring data be used to compare employees?", "followups": ["What kinds of work could the data miss?", "How should an employee challenge a misleading conclusion?"] },
+      { "question": "How should a company review whether monitoring is useful?", "followups": ["Who should help interpret the results?", "What findings would justify changing or stopping the system?"] }
+    ]
+  },
+  {
+    "id": "wp-int-10",
+    "number": 10,
+    "title": "Should Individual Results or Teamwork Matter More?",
+    "goal": "I can compare individual and team contributions and justify how they should be recognized.",
+    "warmup": "What useful contribution might be missing from a simple results chart?",
+    "vocabulary": [
+      { "term": "contribution", "pronunciation": "[kon-trih-BYOO-shuhn]", "meaning": "Something someone does to help achieve a result.", "example": "Her coaching made an important contribution." },
+      { "term": "incentive", "pronunciation": "[in-SEN-tiv]", "meaning": "Something that encourages a particular action.", "example": "The award creates an incentive to share knowledge." },
+      { "term": "collaboration", "pronunciation": "[kuh-lab-uh-RAY-shuhn]", "meaning": "Working together to achieve something.", "example": "The project depends on collaboration between teams." },
+      { "term": "measurable", "pronunciation": "[MEZH-er-uh-buhl]", "meaning": "Able to be assessed using numbers or clear criteria.", "example": "Completed orders are a measurable result." },
+      { "term": "overlook", "pronunciation": "[oh-ver-LOOK]", "meaning": "Fail to notice or consider something.", "example": "The review overlooked her support for new staff." }
+    ],
+    "phrase": { "pattern": "I would recognize ___ as well as ___.", "purpose": "Explain more than one kind of contribution that deserves attention.", "example": "I would recognize reliable results as well as the support that helped others achieve them.", "practice": "What should an employee award take into account?" },
+    "reading": {
+      "intro": "A service team gives a monthly award to the employee who completes the most requests. One employee often wins, while another spends time coaching colleagues and checking difficult cases. The team is reviewing what the award should recognize.",
+      "question": "What contributions might the current award miss?",
+      "answer": "Coaching colleagues and checking difficult cases.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "The current incentive may discourage collaboration. If helping a coworker reduces your request count, you may stop offering help. I would recognize contributions to the whole team's results. We should use specific examples, though, because a vague teamwork award could become a popularity contest.", "question": "Why does Mina want specific examples for a teamwork award?", "answer": "To prevent the award from becoming a popularity contest." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "Measurable individual results make expectations clear and can reveal strong performance. We should not overlook that. However, the count should include quality, and employees need a way to record coaching or difficult work. A balanced review could consider individual results and examples of support without treating every contribution as a number.", "question": "What does Joel want considered alongside the request count?", "answer": "Quality and examples of coaching, difficult work, or support." }
+      ]
+    },
+    "discussion": [
+      { "question": "Should individual results or teamwork receive more recognition?", "followups": ["Would your answer change for different kinds of jobs?", "What evidence would show a valuable team contribution?"] },
+      { "question": "How can a reward system change the way people work?", "followups": ["Could a useful target have an unwanted effect?", "How would you notice employees choosing easier tasks to improve their count?"] },
+      { "question": "What would a fair employee recognition process include?", "followups": ["Who should provide evidence?", "How could managers recognize quieter contributions?"] }
+    ]
+  },
+  {
+    "id": "wp-int-11",
+    "number": 11,
+    "title": "When Should a Company Tell Customers About a Mistake?",
+    "goal": "I can discuss when and how to communicate a service mistake and justify the information customers need.",
+    "warmup": "What information would help you when a service provider makes a mistake?",
+    "vocabulary": [
+      { "term": "notify", "pronunciation": "[NOH-tuh-fy]", "meaning": "Formally or clearly tell someone about something.", "example": "We notified customers about the wrong opening time." },
+      { "term": "verify", "pronunciation": "[VAIR-uh-fy]", "meaning": "Check that information is correct.", "example": "The team verified which orders were affected." },
+      { "term": "impact", "pronunciation": "[IM-pakt]", "meaning": "The effect of something.", "example": "The mistake had an impact on delivery times." },
+      { "term": "remedy", "pronunciation": "[REM-uh-dee]", "meaning": "An action that fixes or reduces a problem.", "example": "The team offered a practical remedy for the delay." },
+      { "term": "uncertainty", "pronunciation": "[uhn-SUR-tuhn-tee]", "meaning": "A situation in which something is not yet known.", "example": "The update explained the remaining uncertainty." }
+    ],
+    "phrase": { "pattern": "We should explain what we know, what ___, and when ___.", "purpose": "Organize an update when some information is still uncertain.", "example": "We should explain what we know, what we are checking, and when customers will hear from us again.", "practice": "What should a store say if it has found an error but is still checking the affected orders?" },
+    "reading": {
+      "intro": "A fictional store discovers that an order email listed the wrong collection time. Some customers may arrive before their orders are ready. Staff are checking which emails contained the error and how quickly the orders can be prepared.",
+      "question": "What are staff still checking?",
+      "answer": "Which emails had the wrong time and how quickly the orders can be prepared.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "We should notify likely affected customers quickly so they can adjust their plans. The update can explain the uncertainty and promise a specific follow-up time. Waiting for every detail may increase the impact if customers travel unnecessarily. We should avoid giving a replacement time until we can support it.", "question": "Why does Mina think waiting could increase the impact?", "answer": "Customers might travel unnecessarily before receiving the correction." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "I would first verify the affected orders and identify a realistic remedy. An unclear message could confuse customers whose collection times are correct. But checking should have a short deadline. If we cannot finish before people need to act, we should send an initial update that clearly states who might be affected.", "question": "When would Joel send an initial update before all checks are finished?", "answer": "If the checks cannot finish before customers need to act." }
+      ]
+    },
+    "discussion": [
+      { "question": "How much should a company verify before notifying customers about a mistake?", "followups": ["How does urgency affect the decision?", "What risks come from waiting or communicating too broadly?"] },
+      { "question": "What should an update include when the full impact is uncertain?", "followups": ["What can the company say about its next steps?", "How can it avoid making a promise it cannot keep?"] },
+      { "question": "What makes a response helpful after a service mistake?", "followups": ["What remedy would be practical in this example?", "How should the company follow up after correcting the error?"] }
+    ]
+  },
+  {
+    "id": "wp-int-12",
+    "number": 12,
+    "title": "How Should Teams Balance Speed and Quality?",
+    "goal": "I can evaluate a proposal to speed up work and justify safeguards for quality.",
+    "warmup": "When does an extra check save time overall?",
+    "vocabulary": [
+      { "term": "trade-off", "pronunciation": "[TRAYD-awf]", "meaning": "A choice involving a gain in one area and a loss in another.", "example": "The proposal involves a trade-off between speed and checking time." },
+      { "term": "rework", "pronunciation": "[REE-wurk]", "meaning": "Work that must be done again because of a problem.", "example": "A rushed check led to rework." },
+      { "term": "safeguard", "pronunciation": "[SAYF-gard]", "meaning": "A measure that reduces the chance or impact of a problem.", "example": "A final address check is an important safeguard." },
+      { "term": "bottleneck", "pronunciation": "[BOT-uhl-nek]", "meaning": "A stage that limits the speed of the whole process.", "example": "Waiting for approval became a bottleneck." },
+      { "term": "pilot", "pronunciation": "[PY-luht]", "meaning": "A small trial used to evaluate an idea.", "example": "The team will run a pilot before changing every order." }
+    ],
+    "phrase": { "pattern": "I would try ___, but keep ___ as a safeguard.", "purpose": "Propose a change while protecting an important requirement.", "example": "I would try a shorter checklist, but keep the final address check as a safeguard.", "practice": "How could a team test a faster process without removing every check?" },
+    "reading": {
+      "intro": "A small warehouse checks each order twice before dispatch. The second check has become a bottleneck during busy periods. A manager proposes removing it for all orders. Staff want faster dispatch but worry about errors and rework.",
+      "question": "What change has the manager proposed?",
+      "answer": "Removing the second check for all orders.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "The trade-off depends on which errors the second check catches. Before removing it, I would review recent mistakes. A faster dispatch time means little if customers receive the wrong items and we spend hours on rework. We might reduce duplicate checking while keeping a safeguard for costly errors.", "question": "What information would Mina review before changing the checks?", "answer": "Recent mistakes and the errors caught by the second check." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "We should run a pilot with simple, low-risk orders. Compare dispatch times, error rates, and time spent correcting problems. Complex orders could keep the second check during the trial. We would also agree in advance which results would make us stop, adjust, or expand the pilot.", "question": "What three things would Joel compare during the pilot?", "answer": "Dispatch times, error rates, and time spent correcting problems." }
+      ]
+    },
+    "discussion": [
+      { "question": "How should a team decide which checks are essential?", "followups": ["What errors would have the greatest impact?", "Could checking the same thing twice still be useful?"] },
+      { "question": "Would a pilot be enough to evaluate this proposal?", "followups": ["What kinds of orders should it include?", "What results would make you stop or expand it?"] },
+      { "question": "What should a manager do when a speed target appears to reduce quality?", "followups": ["Which measures would reveal the problem?", "How could staff contribute to a better process?"] }
+    ]
+  }
+]

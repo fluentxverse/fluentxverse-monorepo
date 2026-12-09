@@ -4,6 +4,8 @@
  */
 import apiClient from './apiClient';
 import type { WorkplaceCommunicationData } from '../../../shared/workplaceCommunication';
+import type { WorkplacePerspectivesData } from '../../../shared/workplacePerspectives';
+import type { WorkplaceConnectionsData } from '../../../shared/workplaceConnections';
 
 // ============================================================================
 // TYPES
@@ -345,6 +347,8 @@ export interface ExerciseSectionData {
 }
 
 export interface CreateLessonInput {
+  connectionsData?: WorkplaceConnectionsData;
+  perspectivesData?: WorkplacePerspectivesData;
   workplaceData?: WorkplaceCommunicationData;
   course: string;
   level: number;
@@ -358,6 +362,8 @@ export interface CreateLessonInput {
 }
 
 export interface LessonMaterial {
+  connectionsData?: WorkplaceConnectionsData;
+  perspectivesData?: WorkplacePerspectivesData;
   workplaceData?: WorkplaceCommunicationData;
   id: string;
   course: string;
@@ -417,6 +423,9 @@ export interface StoryData {
 }
 
 export interface UpdateHeaderInput {
+  connectionsData?: WorkplaceConnectionsData;
+  expectedUpdatedAt?: string;
+  perspectivesData?: WorkplacePerspectivesData;
   workplaceData?: WorkplaceCommunicationData;
   backgroundImage?: string;
   overlayColor?: string;

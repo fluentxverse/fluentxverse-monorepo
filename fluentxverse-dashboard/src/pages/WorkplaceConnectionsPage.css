@@ -1,0 +1,4 @@
+#fx-discussion-sample .cn-setting { display: flow-root; }
+#fx-discussion-sample .cn-setting figure { margin-block-start: 0; }
+#fx-discussion-sample .cn-targets { margin-block-start: 14px; }
+#fx-discussion-sample .cn-prompts li + li { margin-block-start: 24px; }

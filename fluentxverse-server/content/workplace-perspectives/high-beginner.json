@@ -1,0 +1,350 @@
+[
+  {
+    "id": "wp-hb-01",
+    "number": 1,
+    "title": "Work Messages After Hours",
+    "goal": "I can give my opinion about work messages after hours and support it with reasons and examples.",
+    "warmup": "When do you usually stop checking work messages?",
+    "vocabulary": [
+      { "term": "after hours", "pronunciation": "[AF-ter-OW-erz]", "meaning": "Outside normal work hours.", "example": "I check work email less often after hours." },
+      { "term": "urgent", "pronunciation": "[UR-juhnt]", "meaning": "Needing attention right away.", "example": "Please call me if it is urgent." },
+      { "term": "reply", "pronunciation": "[rih-PLY]", "meaning": "To answer a message.", "example": "I will reply tomorrow morning." },
+      { "term": "wait until", "pronunciation": "[wayt-uhn-TIL]", "meaning": "To wait for a certain time before doing something.", "example": "The order update can wait until Monday." },
+      { "term": "set a rule", "pronunciation": "[set-uh-ROOL]", "meaning": "To decide what people should do.", "example": "Our team set a rule about weekend calls." }
+    ],
+    "phrase": { "pattern": "One reason is that…", "purpose": "Explain why you think something.", "example": "I think weekend messages are okay in some jobs. One reason is that some teams work on Saturdays and Sundays.", "practice": "Should people check work messages during dinner? Give one reason." },
+    "reading": {
+      "intro": "Some teams use group chat to share work updates. A manager might send a message after hours about a problem or a change to the next day's schedule. Teams have different ideas about when someone should reply.",
+      "question": "What are two reasons a manager might send a late message?",
+      "answer": "A problem or a change to the next day's schedule.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "Mina once got a message about a report while she was having dinner. She spent the rest of the evening checking her phone. She thinks her team should set a rule. Messages about regular tasks can wait until the next workday.", "question": "What kind of messages does Mina think can wait?", "answer": "Messages about regular tasks." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "One night, Joel found out that a delivery would arrive two hours early. He sent a message to the person opening the store so someone could receive it. He thinks an urgent update can save the team trouble the next morning.", "question": "Why did Joel message the person opening the store?", "answer": "The delivery would arrive two hours early, and someone needed to receive it." }
+      ]
+    },
+    "discussion": [
+      { "question": "Should coworkers send work messages after hours? Why?", "followups": ["If yes, when is it reasonable to expect a reply?", "If no, how should coworkers share urgent news?"] },
+      { "question": "What kinds of work problems are urgent enough for an evening call?", "followups": ["What is an example of something that could wait until morning?", "Who should decide whether a problem is urgent?"] },
+      { "question": "If you could set one rule for your team's group chat, what would it be?", "followups": ["Would your rule work for people on different shifts?", "How would you explain the rule to a new coworker?"] }
+    ]
+  },
+  {
+    "id": "wp-hb-02",
+    "number": 2,
+    "title": "Helping a New Coworker",
+    "goal": "I can explain how a team should help a new coworker and support my opinion with reasons and examples.",
+    "warmup": "Think about your first day at a job, school, or club. Who helped you?",
+    "vocabulary": [
+      { "term": "show someone around", "pronunciation": "[shoh-sum-wun-uh-ROUND]", "meaning": "Help someone become familiar with a place.", "example": "My coworker showed me around the office." },
+      { "term": "instructions", "pronunciation": "[in-STRUK-shuhnz]", "meaning": "Information explaining how to do something.", "example": "The instructions explain how to use the printer." },
+      { "term": "available", "pronunciation": "[uh-VAY-luh-buhl]", "meaning": "Free to help or do something.", "example": "Is anyone available to help me?" },
+      { "term": "on your own", "pronunciation": "[on-yer-OHN]", "meaning": "Without help from another person.", "example": "Can you complete this task on your own?" },
+      { "term": "feel welcome", "pronunciation": "[feel-WEL-kuhm]", "meaning": "Feel that people are happy you are there.", "example": "My team helped me feel welcome." }
+    ],
+    "phrase": { "pattern": "I think ___ would help because ___.", "purpose": "Suggest something and explain its benefit.", "example": "I think a short checklist would help because a new employee could read it again later.", "practice": "What would help someone on their first day at work?" },
+    "reading": {
+      "intro": "Starting a new job means learning many things. New employees need to understand their tasks, find their way around, and meet their coworkers. Some teams ask one person to help each new employee. Other teams share this responsibility.",
+      "question": "What do new employees need to learn?",
+      "answer": "Their tasks, their way around the workplace, and who their coworkers are.",
+      "viewpoints": [
+        { "name": "Hana", "role": "Customer service assistant", "portrait": "hana", "text": "When I started my job, one coworker helped me every morning. She showed me around and explained the instructions for common tasks. I knew who to ask when I had a question. Having one person to help made me feel welcome. I became comfortable asking questions.", "question": "Why did Hana feel comfortable asking questions?", "answer": "She had one person to help her and knew who to ask." },
+        { "name": "Luis", "role": "Team leader", "portrait": "luis", "text": "Our team shares the job of helping new employees. If one person is busy, someone else is usually available. New employees also get to know several coworkers. We give them a short guide so they can try simple tasks on their own. I think this helps them become part of the whole team.", "question": "Why does Luis give new employees a short guide?", "answer": "So they can try simple tasks without help." }
+      ]
+    },
+    "discussion": [
+      { "question": "Should one person help a new coworker, or should the whole team help? Why?", "followups": ["If one person helps, what should happen when that person is busy?", "If everyone helps, how can the team avoid giving different instructions?"] },
+      { "question": "What should a new employee learn on their first day? Why?", "followups": ["What could wait until later in the week?", "What helped you when you were new somewhere?"] },
+      { "question": "Should new employees try a task on their own before asking for help? Why?", "followups": ["What kinds of tasks would be safe to try?", "When would it be better to ask first?"] }
+    ]
+  },
+  {
+    "id": "wp-hb-03",
+    "number": 3,
+    "title": "Choosing How to Share Updates",
+    "goal": "I can compare ways to share work updates and explain which one I prefer.",
+    "warmup": "How do people usually share news in a team you know?",
+    "vocabulary": [
+      { "term": "update", "pronunciation": "[UP-dayt]", "meaning": "New information about something.", "example": "Please send an update about the delivery." },
+      { "term": "in person", "pronunciation": "[in-PUR-suhn]", "meaning": "With someone in the same place.", "example": "We talked in person after lunch." },
+      { "term": "keep a record", "pronunciation": "[keep-uh-REK-erd]", "meaning": "Save information so you can check it later.", "example": "We keep a record of schedule changes." },
+      { "term": "miss", "pronunciation": "[mis]", "meaning": "Fail to notice or receive something.", "example": "I missed your message yesterday." },
+      { "term": "clear", "pronunciation": "[kleer]", "meaning": "Easy to understand.", "example": "Your explanation was clear." }
+    ],
+    "phrase": { "pattern": "I prefer ___ because ___.", "purpose": "Choose between options and explain your choice.", "example": "I prefer a written update because I can check it later.", "practice": "Do you prefer to receive a schedule change by phone or by message?" },
+    "reading": {
+      "intro": "A small service team needs a better way to share updates. Some people work at a desk, while others visit customers. The team is choosing between a short daily meeting and written messages.",
+      "question": "What two ways of sharing updates is the team considering?",
+      "answer": "A short daily meeting and written messages.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "I prefer talking in person. If an update is not clear, we can ask questions immediately. A five-minute meeting helps everyone hear the same news. Yesterday, someone missed a message about a late delivery. We could have checked that everyone understood during a meeting.", "question": "What does Mina think people can do during a meeting?", "answer": "Ask questions immediately and check that everyone understands." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "I prefer written updates because they keep a record. People who are visiting customers can read them later. A meeting also takes time to arrange. If we put the most important update at the top of each message, people can find it quickly.", "question": "Why are written updates useful for people visiting customers?", "answer": "They can read the updates later." }
+      ]
+    },
+    "discussion": [
+      { "question": "Do you prefer short meetings or written updates? Why?", "followups": ["What information would you want to keep a record of?", "When would you choose the other method?"] },
+      { "question": "What makes a work message clear?", "followups": ["Should a message include every detail?", "What could you do if you did not understand an update?"] },
+      { "question": "Should a team use the same method for every update? Why?", "followups": ["How should an urgent update be shared?", "How could the team include people who are away from the office?"] }
+    ]
+  },
+  {
+    "id": "wp-hb-04",
+    "number": 4,
+    "title": "Quiet Time at Work",
+    "goal": "I can give my opinion about quiet time at work and explain when it would be useful.",
+    "warmup": "Do you prefer a quiet place or some background sound when you work or study?",
+    "vocabulary": [
+      { "term": "concentrate", "pronunciation": "[KON-suhn-trayt]", "meaning": "Give your attention to one thing.", "example": "I need a quiet room to concentrate." },
+      { "term": "interrupt", "pronunciation": "[in-ter-UPT]", "meaning": "Stop someone while they are doing something.", "example": "Please knock before you interrupt a meeting." },
+      { "term": "noise", "pronunciation": "[noyz]", "meaning": "Sound that may be loud or unwanted.", "example": "The noise makes it hard to read." },
+      { "term": "quiet time", "pronunciation": "[KWY-uht-tym]", "meaning": "A period with little talking or noise.", "example": "Our team has quiet time before lunch." },
+      { "term": "except", "pronunciation": "[ik-SEPT]", "meaning": "Leaving out one person, thing, or situation.", "example": "Everyone is here except our manager." }
+    ],
+    "phrase": { "pattern": "It would be useful when ___.", "purpose": "Explain when an idea could help.", "example": "Quiet time would be useful when I need to check a long report.", "practice": "When would quiet time help you?" },
+    "reading": {
+      "intro": "An office team wants to try quiet time from ten to eleven each morning. During this hour, coworkers would avoid casual conversations and wait to ask questions, except when something is urgent.",
+      "question": "When would the team have quiet time?",
+      "answer": "From ten to eleven each morning.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "I think quiet time would help me concentrate. When I check reports, noise makes it hard to remember where I stopped. Small questions can interrupt me several times an hour. I would be happy to answer them after eleven.", "question": "What makes it difficult for Mina to check reports?", "answer": "Noise and interruptions from small questions." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "Some questions cannot wait an hour. Our customer team often needs an answer before they can help someone. I support quiet time for some tasks, but each department should choose its own time. We also need a clear way to contact someone about an urgent problem.", "question": "Why does Joel think some questions cannot wait?", "answer": "The customer team needs answers before they can help customers." }
+      ]
+    },
+    "discussion": [
+      { "question": "Would quiet time be useful in a workplace you know? Why?", "followups": ["Which tasks would benefit most?", "What time of day would you choose?"] },
+      { "question": "When is it okay to interrupt a coworker?", "followups": ["How can you check whether someone is busy?", "What could you do if your question can wait?"] },
+      { "question": "Should every department follow the same quiet-time rule?", "followups": ["How could customer service staff take part?", "What other ways could a team reduce noise?"] }
+    ]
+  },
+  {
+    "id": "wp-hb-05",
+    "number": 5,
+    "title": "Learning a New Work Skill",
+    "goal": "I can explain how I prefer to learn a work skill and give reasons for my choice.",
+    "warmup": "What is something useful you learned recently?",
+    "vocabulary": [
+      { "term": "training", "pronunciation": "[TRAY-ning]", "meaning": "Learning the skills needed for a task or job.", "example": "We have training on the new booking system." },
+      { "term": "step by step", "pronunciation": "[step-by-STEP]", "meaning": "One part at a time, in order.", "example": "The video explains the task step by step." },
+      { "term": "practice", "pronunciation": "[PRAK-tis]", "meaning": "Do something repeatedly to improve.", "example": "I practice using the new software every day." },
+      { "term": "at your own pace", "pronunciation": "[at-yer-ohn-PAYS]", "meaning": "At a speed that suits you.", "example": "You can study the guide at your own pace." },
+      { "term": "confidence", "pronunciation": "[KON-fi-duhns]", "meaning": "The feeling that you can do something well.", "example": "More practice gave me confidence." }
+    ],
+    "phrase": { "pattern": "For me, ___ works best because ___.", "purpose": "Explain which approach suits you.", "example": "For me, a short video works best because I can watch it again.", "practice": "How would you prefer to learn a new computer task?" },
+    "reading": {
+      "intro": "A company is introducing a new booking system. Employees can attend a live training session or use short videos and a practice account. Both options cover the same tasks, but employees have different preferences.",
+      "question": "What two training options can employees choose?",
+      "answer": "A live session or short videos with a practice account.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "I like live training because I can ask questions as we go. A trainer can show me a task step by step. If I make a mistake during practice, someone can explain it immediately. That gives me confidence before I use the real system.", "question": "What gives Mina confidence?", "answer": "Getting immediate explanations when she makes mistakes during practice." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "I prefer learning at my own pace. I can stop a video and try each task myself. If I already know one part, I can move on. I would still like someone to be available later for questions that the videos do not answer.", "question": "Why does Joel want someone available later?", "answer": "To answer questions that the videos do not cover." }
+      ]
+    },
+    "discussion": [
+      { "question": "Would you choose live training or videos? Why?", "followups": ["What would help you practice?", "Would your choice change for a difficult task?"] },
+      { "question": "Should people practice a new skill during work hours?", "followups": ["How much time would be reasonable?", "How could the team cover urgent tasks during training?"] },
+      { "question": "How can a manager know that training has helped?", "followups": ["Is finishing a video enough?", "What could employees show or explain after training?"] }
+    ]
+  },
+  {
+    "id": "wp-hb-06",
+    "number": 6,
+    "title": "Asking for Help",
+    "goal": "I can discuss when to ask for help at work and explain my opinion.",
+    "warmup": "Who do you usually ask when you do not understand a task?",
+    "vocabulary": [
+      { "term": "stuck", "pronunciation": "[stuk]", "meaning": "Unable to make progress.", "example": "I am stuck on the final part of the report." },
+      { "term": "figure out", "pronunciation": "[FIG-yer-owt]", "meaning": "Find an answer or understand something.", "example": "I figured out how to change the date." },
+      { "term": "delay", "pronunciation": "[dih-LAY]", "meaning": "Make something happen later than planned.", "example": "A missing document delayed the order." },
+      { "term": "attempt", "pronunciation": "[uh-TEMPT]", "meaning": "An effort to do something.", "example": "My second attempt worked." },
+      { "term": "explain", "pronunciation": "[ik-SPLAYN]", "meaning": "Make something clear by giving information.", "example": "Can you explain this step?" }
+    ],
+    "phrase": { "pattern": "It depends on ___.", "purpose": "Explain that your answer changes with the situation.", "example": "It depends on how urgent the task is.", "practice": "Should someone ask for help as soon as they get stuck?" },
+    "reading": {
+      "intro": "A new employee is stuck while preparing an order. They could try another solution or ask a busy coworker. The order is needed later that afternoon. Their team is discussing when employees should ask for help.",
+      "question": "What two things could the new employee do?",
+      "answer": "Try another solution or ask a coworker for help.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "I think people should ask early if they do not understand an important step. A small question now can prevent a long delay later. They should explain what they are trying to do and which part is confusing. That makes it easier for a coworker to help.", "question": "What should employees explain when they ask for help?", "answer": "What they are trying to do and which part is confusing." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "I like people to make one attempt first when a task is safe to try. They may figure out the answer and remember it next time. But if a mistake could hurt someone or affect a customer, they should ask before continuing. The situation matters.", "question": "When does Joel think people should ask before continuing?", "answer": "When a mistake could hurt someone or affect a customer." }
+      ]
+    },
+    "discussion": [
+      { "question": "Should employees try a solution before asking for help?", "followups": ["When would trying first be useful?", "When could trying first cause a problem?"] },
+      { "question": "What makes a request for help easy to answer?", "followups": ["What details should the person include?", "Should they mention what they already tried?"] },
+      { "question": "How can a team make asking for help easier?", "followups": ["Would a regular question time help?", "What should a busy coworker say if they cannot help immediately?"] }
+    ]
+  },
+  {
+    "id": "wp-hb-07",
+    "number": 7,
+    "title": "Sharing Unpopular Tasks",
+    "goal": "I can suggest a fair way to share unpopular tasks and support it with reasons.",
+    "warmup": "Which small task do people often avoid at work, school, or home?",
+    "vocabulary": [
+      { "term": "take turns", "pronunciation": "[tayk-TURNZ]", "meaning": "Do something one person after another.", "example": "We take turns checking the shared inbox." },
+      { "term": "fair", "pronunciation": "[fair]", "meaning": "Treating people reasonably and equally when appropriate.", "example": "We need a fair way to share the work." },
+      { "term": "volunteer", "pronunciation": "[vol-uhn-TEER]", "meaning": "Offer to do something.", "example": "I volunteered to organize the supplies." },
+      { "term": "task", "pronunciation": "[task]", "meaning": "A piece of work that needs to be done.", "example": "This task takes about ten minutes." },
+      { "term": "extra", "pronunciation": "[EK-struh]", "meaning": "More than the usual amount.", "example": "I have two extra orders today." }
+    ],
+    "phrase": { "pattern": "A fair way would be to ___.", "purpose": "Suggest how to share a responsibility.", "example": "A fair way would be to take turns each week.", "practice": "How should a team share the job of organizing supplies?" },
+    "reading": {
+      "intro": "A team shares a storage room. Someone needs to sort the supplies every Friday. Most employees prefer other tasks, and the same two people often do this job. The team wants a fairer arrangement.",
+      "question": "What problem does the team want to solve?",
+      "answer": "The same two people often sort the supplies because other employees prefer different tasks.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "We should take turns. A simple schedule would let everyone know when it is their task. People could swap weeks if they are away. If we always wait for someone to volunteer, the same helpful people may keep getting extra work.", "question": "What could employees do if they are away during their turn?", "answer": "Swap weeks with someone." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "We should ask which tasks people prefer first. Someone may enjoy sorting supplies but dislike answering the shared inbox. They could choose the storage task while another person handles messages. We should check that the time spent is fair for everyone.", "question": "What does Joel want the team to check?", "answer": "That the time spent on tasks is fair for everyone." }
+      ]
+    },
+    "discussion": [
+      { "question": "Is taking turns the fairest way to share unpopular tasks?", "followups": ["When could choosing tasks work better?", "What should happen when someone is away?"] },
+      { "question": "Should a fast worker receive more tasks?", "followups": ["How could a manager keep the arrangement fair?", "Does every task take the same amount of effort?"] },
+      { "question": "What should a team do if nobody volunteers for a necessary task?", "followups": ["Who should make the final decision?", "Could changing how the task is done make it easier?"] }
+    ]
+  },
+  {
+    "id": "wp-hb-08",
+    "number": 8,
+    "title": "Planning a Team Activity",
+    "goal": "I can give my opinion about a team activity and explain what would help people join.",
+    "warmup": "What activity do you enjoy doing with a group?",
+    "vocabulary": [
+      { "term": "join", "pronunciation": "[joyn]", "meaning": "Take part in an activity.", "example": "Would you like to join our team lunch?" },
+      { "term": "optional", "pronunciation": "[OP-shuh-nuhl]", "meaning": "Something you can choose to do.", "example": "The evening activity is optional." },
+      { "term": "include", "pronunciation": "[in-KLOOD]", "meaning": "Make someone or something part of a group or plan.", "example": "The plan should include people on the late shift." },
+      { "term": "plan ahead", "pronunciation": "[plan-uh-HED]", "meaning": "Make arrangements before something happens.", "example": "We need to plan ahead for a busy week." },
+      { "term": "comfortable", "pronunciation": "[KUHM-fer-tuh-buhl]", "meaning": "Feeling relaxed and at ease.", "example": "I feel comfortable in a small group." }
+    ],
+    "phrase": { "pattern": "More people might join if ___.", "purpose": "Suggest a change that could encourage participation.", "example": "More people might join if the activity were during lunch.", "practice": "What could make a team lunch easier to attend?" },
+    "reading": {
+      "intro": "A team wants to hold an activity to help coworkers get to know each other. They are choosing between a lunch at work and a Saturday outing. The organizer wants to include people with different schedules.",
+      "question": "What two activities is the team considering?",
+      "answer": "A lunch at work and a Saturday outing.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "I prefer lunch at work. People can join without changing their weekend plans. A small activity is enough to help us talk. We should ask about food preferences and include people on different shifts. People may feel more comfortable if they can join for a short time.", "question": "Why does Mina prefer lunch at work?", "answer": "People can join without changing their weekend plans." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "An outing gives us time to talk away from work. We could plan ahead and choose a low-cost activity. It should be optional, since people have other responsibilities. I would also like an activity at work later so coworkers who cannot attend still have a chance to join something.", "question": "Why does Joel want another activity at work later?", "answer": "So coworkers who cannot attend the outing can still join something." }
+      ]
+    },
+    "discussion": [
+      { "question": "Would you choose a team lunch or a weekend outing? Why?", "followups": ["What activity would you suggest?", "Who might find your choice difficult to attend?"] },
+      { "question": "Should team activities be optional?", "followups": ["How can an organizer show that declining is okay?", "Can a short activity still help coworkers get to know each other?"] },
+      { "question": "What should organizers ask before planning an activity?", "followups": ["How much notice should they give?", "How could they include people working different shifts?"] }
+    ]
+  },
+  {
+    "id": "wp-hb-09",
+    "number": 9,
+    "title": "Using Personal Phones at Work",
+    "goal": "I can discuss personal phone use at work and explain a rule I would support.",
+    "warmup": "What useful things can a phone do during a workday?",
+    "vocabulary": [
+      { "term": "personal", "pronunciation": "[PUR-suh-nuhl]", "meaning": "Connected with someone's private life.", "example": "I make personal calls during my break." },
+      { "term": "distract", "pronunciation": "[dih-STRAKT]", "meaning": "Take someone's attention away from something.", "example": "Phone alerts can distract me." },
+      { "term": "break", "pronunciation": "[brayk]", "meaning": "A short period of rest from work.", "example": "We have a short break at three." },
+      { "term": "permission", "pronunciation": "[per-MISH-uhn]", "meaning": "Being allowed to do something.", "example": "Ask for permission before taking a photo." },
+      { "term": "emergency", "pronunciation": "[ih-MUR-juhn-see]", "meaning": "A serious situation needing immediate action.", "example": "My family can call the office in an emergency." }
+    ],
+    "phrase": { "pattern": "I would allow ___ as long as ___.", "purpose": "Support something with a condition.", "example": "I would allow personal calls as long as they are short and do not disturb customers.", "practice": "When would you allow personal phone use at work?" },
+    "reading": {
+      "intro": "A store is reviewing its rules about personal phones. Some staff use phones for schedules and family messages. Others say phone use can distract employees while they help customers. The manager wants a clear rule.",
+      "question": "Why do some employees use phones during the day?",
+      "answer": "To check schedules and family messages.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "I would allow short checks when someone is away from the customer area. A family message may be important. People should ask permission for a longer personal call. In an emergency, they should be able to answer quickly and tell a coworker they need to step away.", "question": "What should someone do before a longer personal call?", "answer": "Ask permission." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "I think personal phone use should normally wait for a break. Even a short alert can distract someone while they are helping a customer. We should explain how families can contact the store in an emergency. Managers also need to follow the same rule.", "question": "Who does Joel say should follow the phone rule?", "answer": "Managers as well as other employees." }
+      ]
+    },
+    "discussion": [
+      { "question": "When should employees be allowed to use personal phones?", "followups": ["Would the rule change in front of customers?", "How could the rule allow for emergencies?"] },
+      { "question": "Should managers follow the same phone rules as other staff?", "followups": ["Could a manager need a phone for work?", "How could the team make different uses clear?"] },
+      { "question": "How should a manager deal with phone use that distracts others?", "followups": ["Should they speak to the employee privately?", "What would make the rule easy to understand?"] }
+    ]
+  },
+  {
+    "id": "wp-hb-10",
+    "number": 10,
+    "title": "Recognizing Good Work",
+    "goal": "I can explain how good work should be recognized and support my preference.",
+    "warmup": "How do you like people to say thank you for your help?",
+    "vocabulary": [
+      { "term": "recognize", "pronunciation": "[REK-uhg-nyz]", "meaning": "Show that someone's effort or achievement is valued.", "example": "Our manager recognized the team's work." },
+      { "term": "effort", "pronunciation": "[EF-ert]", "meaning": "The energy used to do something.", "example": "Thank you for your effort on this task." },
+      { "term": "in public", "pronunciation": "[in-PUB-lik]", "meaning": "Where other people can see or hear.", "example": "She thanked the team in public." },
+      { "term": "privately", "pronunciation": "[PRY-vuht-lee]", "meaning": "Without other people hearing or seeing.", "example": "He thanked me privately after the meeting." },
+      { "term": "specific", "pronunciation": "[spih-SIF-ik]", "meaning": "Clear and exact about a particular thing.", "example": "Give a specific example of what went well." }
+    ],
+    "phrase": { "pattern": "What matters to me is ___.", "purpose": "Explain what you consider important.", "example": "What matters to me is knowing which part of my work helped.", "practice": "What matters to you when someone thanks you for your work?" },
+    "reading": {
+      "intro": "A team finished a difficult project on time. Its manager wants to recognize everyone's effort. She is considering thanking people during a team meeting or speaking to them privately. Different employees may prefer different approaches.",
+      "question": "What two ways of thanking employees is the manager considering?",
+      "answer": "During a team meeting or privately.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "I like being thanked privately. I can ask questions about what went well without feeling nervous in front of everyone. A specific comment means more to me than a general thank-you. For example, I want to know whether my careful checks helped the team avoid mistakes.", "question": "What kind of comment means more to Mina?", "answer": "A specific comment about how her work helped." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "I like recognizing good work in public because other people can learn from it. However, we should mention the people who helped behind the scenes too. If one person solved a problem, we can also thank the coworker who noticed it and asked for help.", "question": "Who else does Joel think should be thanked?", "answer": "People who helped behind the scenes, such as the coworker who noticed a problem." }
+      ]
+    },
+    "discussion": [
+      { "question": "Would you prefer to be thanked privately or in public?", "followups": ["Would your choice depend on the achievement?", "What kind of comment would be useful to you?"] },
+      { "question": "Should managers recognize effort when the result is unsuccessful?", "followups": ["What could they say about work that helped?", "How could they also explain what needs improvement?"] },
+      { "question": "How can a manager notice work that is easy to miss?", "followups": ["What small tasks help a team every day?", "Should coworkers be able to thank each other during meetings?"] }
+    ]
+  },
+  {
+    "id": "wp-hb-11",
+    "number": 11,
+    "title": "Handling a Small Mistake",
+    "goal": "I can discuss how to respond to a small work mistake and explain my reasons.",
+    "warmup": "What helps you notice a small mistake before it causes a problem?",
+    "vocabulary": [
+      { "term": "notice", "pronunciation": "[NOH-tis]", "meaning": "Become aware of something.", "example": "I noticed the wrong date on the form." },
+      { "term": "correct", "pronunciation": "[kuh-REKT]", "meaning": "Change something so it is right.", "example": "Please correct the delivery address." },
+      { "term": "affect", "pronunciation": "[uh-FEKT]", "meaning": "Have an influence on someone or something.", "example": "The change may affect tomorrow's schedule." },
+      { "term": "double-check", "pronunciation": "[duhb-uhl-CHEK]", "meaning": "Check again to make sure something is right.", "example": "I double-check the numbers before sending them." },
+      { "term": "prevent", "pronunciation": "[prih-VENT]", "meaning": "Stop something from happening.", "example": "A checklist can prevent simple mistakes." }
+    ],
+    "phrase": { "pattern": "The first thing I would do is ___.", "purpose": "Explain your first step in responding to a situation.", "example": "The first thing I would do is check who has received the form.", "practice": "What would you do first if you found the wrong date on a shared schedule?" },
+    "reading": {
+      "intro": "An employee notices a wrong room number on an internal meeting notice. The meeting is tomorrow. They can correct the notice, but some coworkers may already have saved it. The team is discussing how to handle the mistake.",
+      "question": "Why might changing the notice alone be a problem?",
+      "answer": "Some coworkers may already have saved the old notice.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "The first thing I would do is correct the notice. Then I would send a short update to everyone who received it. The mistake could affect where people go tomorrow. I would also double-check the time and date before sending the corrected version.", "question": "What would Mina check before sending the corrected notice?", "answer": "The time and date." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "I agree that we should correct it quickly. I would also tell the person who arranges the meeting, so they can check whether signs or room bookings need changing. Later, we could add a final check to our process. That may prevent the same mistake next time.", "question": "Why would Joel tell the person arranging the meeting?", "answer": "So they can check whether signs or room bookings need changing." }
+      ]
+    },
+    "discussion": [
+      { "question": "Should employees tell a manager about every small mistake?", "followups": ["Which mistakes could they correct themselves?", "When might other people need to know?"] },
+      { "question": "What is the best way to tell coworkers about a correction?", "followups": ["How can the message make the changed information clear?", "When would a phone call be useful?"] },
+      { "question": "How can teams prevent the same mistake from happening again?", "followups": ["Would a checklist help with every task?", "How could discussing a mistake help a new employee?"] }
+    ]
+  },
+  {
+    "id": "wp-hb-12",
+    "number": 12,
+    "title": "Choosing One Workplace Improvement",
+    "goal": "I can compare workplace improvements and explain which one should come first.",
+    "warmup": "What small change would make a workday or study day easier?",
+    "vocabulary": [
+      { "term": "improvement", "pronunciation": "[im-PROOV-muhnt]", "meaning": "A change that makes something better.", "example": "A clearer schedule would be an improvement." },
+      { "term": "priority", "pronunciation": "[pry-OR-uh-tee]", "meaning": "Something that should receive attention first.", "example": "Fixing the broken printer is our priority." },
+      { "term": "budget", "pronunciation": "[BUHJ-it]", "meaning": "The money available for a purpose.", "example": "We have a small budget for new equipment." },
+      { "term": "save time", "pronunciation": "[sayv-TYM]", "meaning": "Reduce the time needed to do something.", "example": "A shared checklist could save time." },
+      { "term": "try out", "pronunciation": "[try-OWT]", "meaning": "Use something to see how well it works.", "example": "We will try out the new plan for a week." }
+    ],
+    "phrase": { "pattern": "I would make ___ the priority because ___.", "purpose": "Explain which change should come first.", "example": "I would make clearer instructions the priority because they could help new staff immediately.", "practice": "Which would you improve first, equipment or team communication?" },
+    "reading": {
+      "intro": "A small team has enough budget for one improvement this month. They could buy a faster shared printer or pay for time to rewrite their confusing task guides. Both changes could help, but the team must choose one first.",
+      "question": "What two improvements is the team choosing between?",
+      "answer": "Buying a faster printer and rewriting confusing task guides.",
+      "viewpoints": [
+        { "name": "Mina", "role": "Office assistant", "portrait": "mina", "text": "I would make the task guides the priority. New staff ask the same questions because the instructions are difficult to follow. Clearer guides could save time for several people each day. We could try out one new guide before rewriting all of them.", "question": "What would Mina try before rewriting all the guides?", "answer": "One new guide." },
+        { "name": "Joel", "role": "Store supervisor", "portrait": "joel", "text": "I would choose the printer first. Staff wait for it every morning when they prepare orders. A faster printer would help us finish before customers arrive. The guides need an improvement too, but a coworker can explain a confusing step while we wait for next month's budget.", "question": "Why does Joel think the printer should come first?", "answer": "Staff wait for it each morning, and a faster printer would help finish orders before customers arrive." }
+      ]
+    },
+    "discussion": [
+      { "question": "Which improvement would you choose first? Why?", "followups": ["Who would benefit most from your choice?", "What could the team do about the other problem for now?"] },
+      { "question": "Should a manager ask everyone before choosing an improvement?", "followups": ["How could employees explain which problem affects them?", "What if the most popular choice costs too much?"] },
+      { "question": "How could the team check whether its improvement worked?", "followups": ["What would you compare before and after?", "When should the team review the result?"] }
+    ]
+  }
+]

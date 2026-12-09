@@ -1,0 +1,263 @@
+#fx-discussion-sample {
+    color-scheme: light;
+    --paper: light-dark(#fffdf8, #181c19);
+    --ink: light-dark(#192b24, #e6eee7);
+    --quiet: light-dark(#53625b, #adbdb2);
+    --accent: light-dark(#285e4b, #a8d3b8);
+    --line: light-dark(#d9e1d8, #39473e);
+    --tint: light-dark(#edf3e9, #243329);
+    --rail: light-dark(#f3f3e9, #202923);
+    --night: light-dark(#173a30, #102b23);
+    --on-night: #f5f6e9;
+    --night-muted: #c5dfca;
+    color: var(--ink);
+    background: var(--paper);
+    font: 400 15px/1.55 Inter, system-ui, sans-serif;
+    overflow-wrap: break-word;
+  }
+  #fx-discussion-sample *,
+  #fx-discussion-sample *::before,
+  #fx-discussion-sample *::after { box-sizing: border-box; }
+  #fx-discussion-sample [hidden] { display: none !important; }
+  #fx-discussion-sample :is(h1, h2, h3, p, ul, ol, dl, dd, blockquote) { margin: 0; }
+  #fx-discussion-sample :is(h2, h3, strong, dt) { font-weight: 650; }
+  #fx-discussion-sample :is(ul, ol) { padding-inline-start: 1.3em; }
+  #fx-discussion-sample li + li { margin-block-start: 8px; }
+  #fx-discussion-sample .fx-top {
+    min-height: 62px;
+    padding: 10px clamp(16px, 4vw, 38px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+  }
+  #fx-discussion-sample .fx-brand {
+    color: var(--accent);
+    font-weight: 760;
+    letter-spacing: -.035em;
+    font-size: 19px;
+  }
+#fx-discussion-sample .fx-library {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  padding: 12px clamp(16px, 4vw, 38px) 18px;
+}
+#fx-discussion-sample .fx-lesson-picker {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+#fx-discussion-sample .fx-lesson-picker select {
+  min-width: 0;
+  width: 100%;
+}
+#fx-discussion-sample .fx-draft {
+  font-size: 12px;
+  color: var(--quiet);
+}
+  #fx-discussion-sample .fx-switch {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+    padding: 3px;
+    background: var(--tint);
+    border-radius: 8px;
+  }
+  #fx-discussion-sample .fx-tools {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  #fx-discussion-sample .fx-theme {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    font-size: 13px;
+  }
+  #fx-discussion-sample .fx-theme select {
+    font: inherit;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 7px;
+  }
+  #fx-discussion-sample .fx-switch button {
+    padding: 7px 12px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    color: var(--ink);
+    background: transparent;
+    font: 600 13px/1.3 Inter, system-ui, sans-serif;
+  }
+  #fx-discussion-sample .fx-switch button[aria-pressed="true"] {
+    background: var(--paper);
+    border-color: var(--line);
+    color: var(--accent);
+  }
+  #fx-discussion-sample .fx-hero {
+    background: var(--night);
+    color: var(--on-night);
+    padding: clamp(24px, 4vw, 41px) clamp(16px, 5vw, 50px);
+  }
+  #fx-discussion-sample .fx-kicker {
+    color: var(--night-muted);
+    font-weight: 650;
+    font-size: 12px;
+    letter-spacing: .11em;
+    text-transform: uppercase;
+  }
+  #fx-discussion-sample .fx-hero h1 {
+    max-width: 24ch;
+    margin-block: 10px 16px;
+    font: 400 clamp(34px, 6vw, 61px)/1.04 Georgia, serif;
+    letter-spacing: -.04em;
+    color: inherit;
+  }
+  #fx-discussion-sample .fx-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 15px;
+    align-items: center;
+    color: var(--night-muted);
+    font-size: 13px;
+  }
+  #fx-discussion-sample .fx-meta span + span {
+    padding-inline-start: 15px;
+    border-inline-start: 1px solid var(--night-muted);
+  }
+  #fx-discussion-sample .fx-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px 23px;
+    padding: 12px clamp(16px, 5vw, 50px);
+    border-block-end: 1px solid var(--line);
+  }
+  #fx-discussion-sample .fx-nav a {
+    display: inline-block;
+    padding-block: 3px;
+    font-size: 13px;
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: var(--line);
+  }
+  #fx-discussion-sample .fx-stage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 29%);
+    padding-inline: clamp(16px, 5vw, 50px);
+    column-gap: clamp(20px, 4vw, 44px);
+    padding-block: 4px 20px;
+    border-block-end: 1px solid var(--line);
+  }
+  #fx-discussion-sample[data-view="student"] .fx-stage {
+    grid-template-columns: minmax(0, 650px);
+    justify-content: center;
+  }
+  #fx-discussion-sample .fx-material,
+  #fx-discussion-sample .fx-notes { min-width: 0; padding-block: 23px 8px; }
+  #fx-discussion-sample .fx-section-title {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px 14px;
+    margin-block-end: 12px;
+  }
+  #fx-discussion-sample h2 { font-size: 21px; letter-spacing: -.025em; line-height: 1.25; }
+  #fx-discussion-sample .fx-time { color: var(--quiet); font-size: 13px; flex: none; }
+  #fx-discussion-sample .fx-support { margin-block-start: 10px; }
+  #fx-discussion-sample .fx-notes {
+    align-self: start;
+    margin-block-start: 21px;
+    padding: 13px 15px 15px;
+    background: var(--rail);
+    border-inline-start: 2px solid var(--line);
+    font-size: 14px;
+  }
+  #fx-discussion-sample .fx-notes h3 {
+    margin-block-end: 6px;
+    color: var(--accent);
+    font-size: 13px;
+  }
+  #fx-discussion-sample .fx-note-list { margin-block-start: 7px; }
+  #fx-discussion-sample .fx-vocab { margin-block-start: 12px; }
+  #fx-discussion-sample .fx-word {
+    display: grid;
+    grid-template-columns: minmax(104px, 27%) minmax(0, 1fr);
+    gap: 4px 13px;
+    padding-block: 9px;
+    border-block-start: 1px solid var(--line);
+  }
+  #fx-discussion-sample .fx-example { display: block; color: var(--quiet); margin-block-start: 2px; }
+  #fx-discussion-sample .fx-pronunciation {
+    display: block;
+    margin-block-start: 3px;
+    color: var(--quiet);
+    font-size: 13px;
+    font-weight: 400;
+  }
+  #fx-discussion-sample .fx-phrase {
+    margin-block: 12px;
+    padding: 11px 14px;
+    border-inline-start: 3px solid var(--accent);
+    background: var(--tint);
+  }
+  #fx-discussion-sample .fx-phrase strong { display: block; color: var(--accent); margin-block-end: 3px; }
+  #fx-discussion-sample .fx-reading { margin-block-start: 15px; }
+  #fx-discussion-sample figure {
+    float: inline-start;
+    width: 88px;
+    height: 88px;
+    margin: 16px 16px 10px 0;
+  }
+  #fx-discussion-sample .fx-scene {
+    display: block;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+    background: var(--tint);
+  }
+  #fx-discussion-sample .fx-feedback-topics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 20px;
+    margin-block-start: 12px;
+  }
+  #fx-discussion-sample .fx-feedback-topics div {
+    border-block-start: 1px solid var(--line);
+    padding-block: 12px;
+  }
+  #fx-discussion-sample .fx-feedback-topics h3 {
+    font-size: 16px;
+    margin-block-end: 3px;
+  }
+  #fx-discussion-sample .fx-reading h3 { font-size: 15px; margin-block: 16px 4px; padding-block-start: 2px; }
+  #fx-discussion-sample .fx-reading p { max-width: 65ch; }
+  #fx-discussion-sample .fx-reading .fx-question {
+    clear: both;
+    font-size: 14px;
+    color: var(--accent);
+    margin-block-start: 7px;
+  }
+  #fx-discussion-sample .fx-discuss { background: var(--tint); }
+  #fx-discussion-sample .fx-prompts { margin-block-start: 12px; }
+  #fx-discussion-sample .fx-prompts li + li { margin-block-start: 14px; }
+  #fx-discussion-sample .fx-follow { margin-block-start: 4px; }
+  #fx-discussion-sample .fx-footer-section { border-block-end: 0; padding-block-end: 26px; }
+  @media (max-width: 650px) {
+    #fx-discussion-sample .fx-stage { grid-template-columns: minmax(0, 1fr); }
+    #fx-discussion-sample .fx-notes { margin-block-start: 6px; }
+  }
+  @media (max-width: 380px) {
+    #fx-discussion-sample figure { width: 64px; height: 64px; margin-inline-end: 12px; }
+    #fx-discussion-sample .fx-word { grid-template-columns: minmax(0, 1fr); }
+    #fx-discussion-sample .fx-feedback-topics { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (pointer: coarse) {
+    #fx-discussion-sample .fx-switch button { min-block-size: 44px; }
+  }

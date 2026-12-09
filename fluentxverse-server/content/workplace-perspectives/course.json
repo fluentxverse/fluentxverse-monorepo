@@ -1,0 +1,30 @@
+{
+  "id": "workplace-perspectives",
+  "title": "Workplace Perspectives",
+  "version": 1,
+  "status": "draft",
+  "supportLanguage": "en",
+  "pronunciationStyle": "Simple American English respelling. Capitals indicate stressed syllables.",
+  "sections": [
+    { "id": "goal", "heading": "Goal", "minutes": 2 },
+    { "id": "vocabulary", "heading": "Words at Work", "minutes": 3 },
+    { "id": "phrase", "heading": "Build Your Opinion", "minutes": 2 },
+    { "id": "reading", "heading": "Two Perspectives", "minutes": 5 },
+    { "id": "discussion", "heading": "Share Your View", "minutes": 11 },
+    { "id": "feedback", "heading": "Tutor Feedback", "minutes": 2 }
+  ],
+  "tutorGuidance": {
+    "goal": "Have the student read the goal. Ask the warm-up question and a relevant follow-up.",
+    "vocabulary": "Model the words and examples. Ask the student to repeat. Capital letters show stressed syllables. Check meaning with a brief question.",
+    "phrase": "Explain the purpose of the phrase. Ask the practice question and encourage the student to use it. Accept other natural ways of expressing the same idea.",
+    "reading": "Have the student read each paragraph aloud, then ask its comprehension question. Accept answers in the student's own words. Give brief pronunciation feedback after reading.",
+    "discussion": "Start with the first question and follow the student's answer. Ask for reasons and examples. Use other questions as time allows. Keep notes of actual responses for feedback. A different opinion is a valid answer.",
+    "feedback": "Give feedback directly to the student on vocabulary, grammar, pronunciation, and response relevance. Use examples from what the student actually said. Mention strengths and useful improvements. For relevance, explain whether the student's reasons and examples addressed the question. Invite the student to try one improved sentence or answer."
+  },
+  "feedback": [
+    { "title": "Vocabulary", "description": "Your word choices and useful expressions." },
+    { "title": "Grammar", "description": "How you formed your sentences." },
+    { "title": "Pronunciation", "description": "How clearly you pronounced words and phrases." },
+    { "title": "Response relevance", "description": "How well your answers, reasons, and examples addressed the questions." }
+  ]
+}

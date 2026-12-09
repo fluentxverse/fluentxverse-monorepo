@@ -59,6 +59,8 @@ const ServerHealthPage = lazy(() => import('./pages/ServerHealthPage'));
 const ContainerStatsPage = lazy(() => import('./pages/ContainerStatsPage'));
 const OperationalAlertsPage = lazy(() => import('./pages/OperationalAlertsPage'));
 const WorkplaceCommunicationPage = lazy(() => import('./pages/WorkplaceCommunicationPage'));
+const WorkplacePerspectivesPage = lazy(() => import('./pages/WorkplacePerspectivesPage'));
+const WorkplaceConnectionsPage = lazy(() => import('./pages/WorkplaceConnectionsPage'));
 const FluentKidsPage = lazy(() => import('./pages/FluentKidsPage'));
 
 // Loading spinner component
@@ -299,6 +301,8 @@ const AppContent = () => {
         <Route path="/discussion-questions-editor" component={DiscussionQuestionsEditorPage} />
         <Route path="/business-english-editor" component={BusinessEnglishEditorPage} />
         <Route path="/workplace-communication" component={WorkplaceCommunicationPage} />
+        <Route path="/workplace-perspectives" component={WorkplacePerspectivesPage} />
+        <Route path="/workplace-connections" component={WorkplaceConnectionsPage} />
         <Route path="/business-english-preview/:id" component={BusinessEnglishPreview} />
         <Route path="/lesson-material-view" component={LessonMaterialViewPage} />
         <Route path="/ceo-orientation" component={CeoOrientationPage} />

@@ -91,6 +91,28 @@ const COURSE_TEMPLATES: TemplateInfo[] = [
     lastUpdated: '2026-01-12',
     status: 'draft',
   },
+  {
+    id: 'workplace-perspectives',
+    name: 'Workplace Perspectives',
+    course: 'Workplace Perspectives',
+    category: 'Workplace',
+    icon: 'ri-chat-quote-line',
+    description: '24 opinion-based lessons with vocabulary, two viewpoints, and guided discussion',
+    sections: 6,
+    lastUpdated: '2026-11-27',
+    status: 'draft',
+  },
+  {
+    id: 'workplace-connections',
+    name: 'Workplace Connections',
+    course: 'Workplace Connections',
+    category: 'Workplace',
+    icon: 'ri-team-line',
+    description: '24 professional small-talk lessons with conversation targets and flexible prompts',
+    sections: 4,
+    lastUpdated: '2026-11-27',
+    status: 'draft',
+  },
 ];
 
 // ============================================================================
@@ -138,6 +160,14 @@ export default function LessonMaterialMakerPage() {
     }
     if (template.id === 'workplace-communication') {
       location.route('/workplace-communication');
+      return;
+    }
+    if (template.id === 'workplace-perspectives') {
+      location.route('/workplace-perspectives');
+      return;
+    }
+    if (template.id === 'workplace-connections') {
+      location.route('/workplace-connections');
       return;
     }
     

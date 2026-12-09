@@ -171,18 +171,18 @@
       "approvedPreviewSha256": "67aff8fe1474ad02caa4726ce2e57ba79133b4070d4fa27689079d065b75c718"
     },
     {
-      "lesson": 2,
-      "title": "A Busy Monday",
+      "url": "https://api.fluentxverse.com/lesson/files/lessons/conversational-skills/ja/l3-c3/artwork-corrections-20261206-v2/lesson2-vocabulary-1-photo-v4.webp",
       "key": "vocabulary-1",
-      "kind": "photo",
+      "webpSha256": "1127f1d398607cc875ef02e384e29dba58a006ec7b1c675680fba5bc6c9a9286",
       "label": "usually",
+      "approvedPreviewSha256": "608b9391b31e3f75acb09443dc8248cd1fcbc109221eef87f5a24905f162435c",
+      "webpBytes": 187402,
+      "storagePath": "/lessons/conversational-skills/ja/l3-c3/artwork-corrections-20261206-v2/lesson2-vocabulary-1-photo-v4.webp",
       "sentence": "I usually finish at two.",
-      "url": "https://api.fluentxverse.com/lesson/files/lessons/conversational-skills/ja/l3-c3/artwork-20261117-v1/lesson2-vocabulary-1-photo-v2.webp",
-      "storagePath": "/lessons/conversational-skills/ja/l3-c3/artwork-20261117-v1/lesson2-vocabulary-1-photo-v2.webp",
-      "webpSha256": "fe9699f44b2b6c467588cb5031a59d0c820370a532f0dcfa3591b95aa92d7b13",
-      "webpBytes": 183946,
-      "filename": "lesson2-vocabulary-1-photo-v2.webp",
-      "approvedPreviewSha256": "053ca0a5b1be4292f1fef6fe54de27210fde02f0060fed2ba752f19a186141b3"
+      "lesson": 2,
+      "filename": "lesson2-vocabulary-1-photo-v4.webp",
+      "kind": "photo",
+      "title": "A Busy Monday"
     },
     {
       "lesson": 2,
@@ -227,46 +227,46 @@
       "approvedPreviewSha256": "58095dc4093c8bff9e3c47025970e0f66c7fae3c2e374b6a07cca24f5628f840"
     },
     {
-      "lesson": 2,
-      "title": "A Busy Monday",
+      "url": "https://api.fluentxverse.com/lesson/files/lessons/conversational-skills/ja/l3-c3/artwork-corrections-20261206-v1/lesson2-vocabulary-5-photo-v2.webp",
       "key": "vocabulary-5",
-      "kind": "photo",
+      "webpSha256": "4b4745940e509d4ee9669d408c4e7d768559b48014abab6383388ee0ae26fba7",
       "label": "deadline",
+      "approvedPreviewSha256": "80cc13713b7c6f49675542800e2661620108b32cfd6be7d9f147beee045c9d89",
+      "webpBytes": 308408,
+      "storagePath": "/lessons/conversational-skills/ja/l3-c3/artwork-corrections-20261206-v1/lesson2-vocabulary-5-photo-v2.webp",
       "sentence": "The deadline is Wednesday.",
-      "url": "https://api.fluentxverse.com/lesson/files/lessons/conversational-skills/ja/l3-c3/artwork-20261117-v1/lesson2-vocabulary-5-photo-v1.webp",
-      "storagePath": "/lessons/conversational-skills/ja/l3-c3/artwork-20261117-v1/lesson2-vocabulary-5-photo-v1.webp",
-      "webpSha256": "df6056cd883c07cff22dee0ad71995b343ef6a2248449559d0c77b9c603895b3",
-      "webpBytes": 346602,
-      "filename": "lesson2-vocabulary-5-photo-v1.webp",
-      "approvedPreviewSha256": "04abdc7a5d9b65a26f4b014555a3d727340f934c997ac6f2e91ab761d2408705"
-    },
-    {
       "lesson": 2,
-      "title": "A Busy Monday",
-      "key": "vocabulary-6",
+      "filename": "lesson2-vocabulary-5-photo-v2.webp",
       "kind": "photo",
-      "label": "okay",
-      "sentence": "Six is okay for me.",
-      "url": "https://api.fluentxverse.com/lesson/files/lessons/conversational-skills/ja/l3-c3/artwork-20261117-v1/lesson2-vocabulary-6-photo-v1.webp",
-      "storagePath": "/lessons/conversational-skills/ja/l3-c3/artwork-20261117-v1/lesson2-vocabulary-6-photo-v1.webp",
-      "webpSha256": "082a74f6168cd86a72330af36381e1caebef426c1b14273eb1a5298b2825f535",
-      "webpBytes": 391516,
-      "filename": "lesson2-vocabulary-6-photo-v1.webp",
-      "approvedPreviewSha256": "0a708033b831244135ca0358fd42e7da9bccbc8052829e887e18dffff2ba97ff"
+      "title": "A Busy Monday"
     },
     {
-      "lesson": 3,
-      "title": "Trouble at the Cafe",
+      "url": "https://api.fluentxverse.com/lesson/files/lessons/conversational-skills/ja/l3-c3/artwork-corrections-20261206-v2/lesson2-vocabulary-6-photo-v3.webp",
+      "key": "vocabulary-6",
+      "webpSha256": "4072bfb7b6841ac588cb7ca0a64687b12123f85d3b5348ef64119c9c2f780fcf",
+      "label": "okay",
+      "approvedPreviewSha256": "4392237d770f838b77072fc2c38b557e829af40c2c80c6d1e7ec15226f666031",
+      "webpBytes": 321080,
+      "storagePath": "/lessons/conversational-skills/ja/l3-c3/artwork-corrections-20261206-v2/lesson2-vocabulary-6-photo-v3.webp",
+      "sentence": "Six is okay for me.",
+      "lesson": 2,
+      "filename": "lesson2-vocabulary-6-photo-v3.webp",
+      "kind": "photo",
+      "title": "A Busy Monday"
+    },
+    {
+      "url": "https://api.fluentxverse.com/lesson/files/lessons/conversational-skills/ja/l3-c3/artwork-corrections-20261206-v1/lesson3-introduce-watercolor-v2.webp",
       "key": "introduce",
-      "kind": "watercolor",
+      "webpSha256": "2e7c71348383f73fdbe8f7ec67916b615751b0f54fdd9f1302ef465c21ee850c",
       "label": "Introduce",
+      "approvedPreviewSha256": "ea6103e7ecbfeaf5c25c97d8ef305fa00c86ed603b73b1e96de2eb0a5bc85b73",
+      "webpBytes": 483002,
+      "storagePath": "/lessons/conversational-skills/ja/l3-c3/artwork-corrections-20261206-v1/lesson3-introduce-watercolor-v2.webp",
       "sentence": "",
-      "url": "https://api.fluentxverse.com/lesson/files/lessons/conversational-skills/ja/l3-c3/artwork-20261117-v1/lesson3-introduce-watercolor-v1.webp",
-      "storagePath": "/lessons/conversational-skills/ja/l3-c3/artwork-20261117-v1/lesson3-introduce-watercolor-v1.webp",
-      "webpSha256": "0b8598babb63ba041c19663c04a88e270f0660dec0ebca6e4ed7bd40cccb68d8",
-      "webpBytes": 563666,
-      "filename": "lesson3-introduce-watercolor-v1.webp",
-      "approvedPreviewSha256": "06d548fc49feb20331533726f8da3b9dd8236190c91586110e0e99c26c45cf8e"
+      "lesson": 3,
+      "filename": "lesson3-introduce-watercolor-v2.webp",
+      "kind": "watercolor",
+      "title": "Trouble at the Cafe"
     },
     {
       "lesson": 3,
@@ -395,18 +395,18 @@
       "approvedPreviewSha256": "33929f9c1178d7b29e2e9c2f8079872a66c359a6f16315beacbacc1f1761ed46"
     },
     {
-      "lesson": 4,
-      "title": "Dinner at Kamo House",
+      "url": "https://api.fluentxverse.com/lesson/files/lessons/conversational-skills/ja/l3-c3/artwork-corrections-20261206-v2/lesson4-apply-watercolor-v3.webp",
       "key": "apply",
-      "kind": "watercolor",
+      "webpSha256": "62300c3e76d1e32fa4917549c7d2547eabf5fd41b812886feeaee177d4e1c033",
       "label": "Apply",
+      "approvedPreviewSha256": "cc509c4d9a1967c7700a93a079c9021def9b535a2db67c07a8e07fbeb9e5be63",
+      "webpBytes": 429458,
+      "storagePath": "/lessons/conversational-skills/ja/l3-c3/artwork-corrections-20261206-v2/lesson4-apply-watercolor-v3.webp",
       "sentence": "",
-      "url": "https://api.fluentxverse.com/lesson/files/lessons/conversational-skills/ja/l3-c3/artwork-20261117-v1/lesson4-apply-watercolor-v1.webp",
-      "storagePath": "/lessons/conversational-skills/ja/l3-c3/artwork-20261117-v1/lesson4-apply-watercolor-v1.webp",
-      "webpSha256": "6991b05a8f5069d555e1fd42c935169963b2f12bbd1d6d8533c9b0bfd723d3dd",
-      "webpBytes": 546870,
-      "filename": "lesson4-apply-watercolor-v1.webp",
-      "approvedPreviewSha256": "aed82cdd4a3c678ddcfbfc07efeb957158e101fd8b91b3a8e2ece27f811aeeae"
+      "lesson": 4,
+      "filename": "lesson4-apply-watercolor-v3.webp",
+      "kind": "watercolor",
+      "title": "Dinner at Kamo House"
     },
     {
       "lesson": 4,
@@ -1009,6 +1009,14 @@
       "webpBytes": 456084,
       "filename": "lesson9-vocabulary-6-photo-v1.webp",
       "approvedPreviewSha256": "28a03405026bc60085411a2041af184c52d4545226365ce01c77921116d789e7"
+    }
+  ],
+  "revisionHistory": [
+    {
+      "date": "2026-12-06",
+      "figuresRevised": 5,
+      "approval": "okay that will do, insert it all",
+      "manifest": "output/chapter3-artwork/corrections-2026-12-06/final-assets.json"
     }
   ]
 }

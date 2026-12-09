@@ -8,6 +8,7 @@ import { PASS_CATALOG, type PassAccount, type PassItem, type PassMode } from '..
 import { decryptPassVault, encryptPassVault, emptyPassVault, newPassNote, newPassReference, type PassVault } from '../utils/lessonPassVault';
 import { generatePassProof } from '../utils/lessonPassProof';
 import './PrivatePassWallet.css';
+import MonthlyLessonPlans from '../Components/MonthlyLessonPlans';
 
 const statuses: Record<string, string> = { payment_pending: 'Payment awaiting confirmation', approved: 'Issuance pending', available: 'Available',
   prepared: 'Ownership proof needed', proof_ready: 'Verification queued', submitting_zkverify: 'Verification processing', awaiting_horizen: 'Horizen finality pending',
@@ -129,6 +130,7 @@ export default function PrivatePassWallet(props: { mode: PassMode }) {
   });
   return <><SideBar/><div class="student-tickets"><Header/><main class="lesson-pass-wallet" aria-busy={busy()}>
     <header class="pass-heading"><h1>Lesson passes</h1><button title="Refresh pass status" aria-label="Refresh pass status" disabled={busy()} onClick={() => run(async () => { await refresh(); })}><RefreshCw size={18}/></button></header>
+    <MonthlyLessonPlans/>
     <Show when={error()}><p class="pass-error" role="alert">{error()}</p></Show>
     <Show when={notice()}><p class="pass-notice" role="status">{notice()}</p></Show>
     <Show when={account()} fallback={<p role="status">{auth.isAuthenticated ? 'Loading passes...' : 'Sign in to access lesson passes.'}</p>}>

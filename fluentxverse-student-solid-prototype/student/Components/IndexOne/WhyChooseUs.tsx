@@ -20,8 +20,8 @@ const successFeatures = [
         visual: 'progress'
     },
     {
-        title: TICKETING_VISIBLE ? 'Flexible Payment' : 'Free Trial Lesson',
-        description: TICKETING_VISIBLE ? 'Buy tickets only when you need them. No subscriptions, no hidden fees, and no wasted lessons.' : 'Meet a tutor and try a focused English lesson before committing.',
+        title: TICKETING_VISIBLE ? 'Monthly Learning Plans' : 'Free Trial Lesson',
+        description: TICKETING_VISIBLE ? 'Monthly plans with 8, 15, or 30 lesson tickets are coming soon. Choose the routine that fits your learning goals.' : 'Meet a tutor and try a focused English lesson before committing.',
         visual: TICKETING_VISIBLE ? 'tickets' : 'tutors'
     },
 ];

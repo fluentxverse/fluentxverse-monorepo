@@ -8,6 +8,8 @@ import { createAdminGuard, createAnyAuthGuard, createStudentGuard, createTutorGu
 import { addAvailableCheckpoints, checkpointIdPattern, checkpointLessonService, studentCheckpointLesson } from '../services/checkpointLesson.service';
 import { ScheduleService } from '../services/schedule.services/schedule.service';
 import { parseWorkplaceData } from '../../../shared/workplaceCommunication';
+import { parsePerspectivesData } from '../../../shared/workplacePerspectives';
+import { parseConnectionsData } from '../../../shared/workplaceConnections';
 import { isLessonChapterAllowed } from '../../../shared/conversationalCurriculum';
 
 const scheduleService = new ScheduleService();
@@ -57,6 +59,8 @@ export const lessonMaterialRoutes = new Elysia({ prefix: '/lesson-materials' })
           goalTextEn: body.goalTextEn,
           goalTextJp: body.goalTextJp,
           workplaceData: body.workplaceData === undefined ? undefined : parseWorkplaceData(body.workplaceData),
+          perspectivesData: body.perspectivesData === undefined ? undefined : parsePerspectivesData(body.perspectivesData),
+          connectionsData: body.connectionsData === undefined ? undefined : parseConnectionsData(body.connectionsData),
           createdBy: adminPayload.userId,
           createdByName: adminPayload.firstName || adminPayload.email,
         });
@@ -80,6 +84,8 @@ export const lessonMaterialRoutes = new Elysia({ prefix: '/lesson-materials' })
         goalTextEn: t.String(),
         goalTextJp: t.String(),
         workplaceData: t.Optional(t.Unknown()),
+        perspectivesData: t.Optional(t.Unknown()),
+        connectionsData: t.Optional(t.Unknown()),
       }),
       detail: {
         tags: ['Lesson Materials'],
@@ -441,6 +447,7 @@ export const lessonMaterialRoutes = new Elysia({ prefix: '/lesson-materials' })
       
       try {
         const lesson = await lessonMaterialService.updateHeader(params.id, {
+          expectedUpdatedAt: body.expectedUpdatedAt,
           backgroundImage: body.backgroundImage,
           overlayColor: body.overlayColor,
           chapterName: body.chapterName,
@@ -458,6 +465,8 @@ export const lessonMaterialRoutes = new Elysia({ prefix: '/lesson-materials' })
           feedbackData: body.feedbackData,
           beData: body.beData,
           workplaceData: body.workplaceData === undefined ? undefined : parseWorkplaceData(body.workplaceData),
+          perspectivesData: body.perspectivesData === undefined ? undefined : parsePerspectivesData(body.perspectivesData),
+          connectionsData: body.connectionsData === undefined ? undefined : parseConnectionsData(body.connectionsData),
         });
         
         if (!lesson) {
@@ -466,9 +475,13 @@ export const lessonMaterialRoutes = new Elysia({ prefix: '/lesson-materials' })
         }
         
         return { success: true, lesson };
-      } catch (error) {
+      } catch (error: any) {
         console.error('Error updating header:', error);
-        if (body.workplaceData !== undefined) set.status = 400;
+        if (body.expectedUpdatedAt !== undefined && error?.message?.startsWith('This lesson changed')) {
+          set.status = 409;
+          return { success: false, error: error.message };
+        }
+        if (body.workplaceData !== undefined || body.perspectivesData !== undefined || body.connectionsData !== undefined) set.status = 400;
         return { success: false, error: 'Failed to update header' };
       }
     },
@@ -477,6 +490,7 @@ export const lessonMaterialRoutes = new Elysia({ prefix: '/lesson-materials' })
         id: t.String(),
       }),
       body: t.Object({
+        expectedUpdatedAt: t.Optional(t.String()),
         backgroundImage: t.Optional(t.String()),
         overlayColor: t.Optional(t.String()),
         chapterName: t.Optional(t.String()),
@@ -495,6 +509,8 @@ export const lessonMaterialRoutes = new Elysia({ prefix: '/lesson-materials' })
         discussionQuestionsData: t.Optional(t.Any()),
         beData: t.Optional(t.Any()),
         workplaceData: t.Optional(t.Unknown()),
+        perspectivesData: t.Optional(t.Unknown()),
+        connectionsData: t.Optional(t.Unknown()),
       }),
       detail: {
         tags: ['Lesson Materials'],
