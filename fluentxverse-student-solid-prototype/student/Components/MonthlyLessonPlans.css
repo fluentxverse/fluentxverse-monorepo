@@ -1,0 +1,36 @@
+.monthly-plans { --mp-border: #dfe5ed; --mp-surface: #fff; --mp-text: #202636; --mp-muted: #647184; --mp-accent: #0245ae; --mp-tint: #edf4ff; margin: 0 0 32px; color: var(--mp-text); }
+[data-theme='dark'] .monthly-plans { --mp-border: #454545; --mp-surface: #262626; --mp-text: #f1f3f6; --mp-muted: #b4becb; --mp-accent: #8bbfff; --mp-tint: #293646; }
+.monthly-plans-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.monthly-plans-eyebrow { color: var(--mp-muted); font-size: 12px; }
+.monthly-plans-heading h2 { margin: 4px 0 0; font-size: 24px; line-height: 1.3; color: var(--mp-text); }
+.monthly-plans-status { border: 1px solid var(--mp-border); background: var(--mp-tint); border-radius: 20px; padding: 7px 12px; color: var(--mp-accent); font-size: 12px; font-weight: 700; white-space: nowrap; }
+.monthly-plans-intro { margin: 12px 0 22px; font-size: 14px; line-height: 1.6; color: var(--mp-muted); }
+.monthly-plans-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.monthly-plan { min-width: 0; display: flex; flex-direction: column; padding: 24px; border: 1px solid var(--mp-border); border-radius: 12px; background: var(--mp-surface); }
+.monthly-plan-daily { border: 2px solid var(--mp-accent); padding: 23px; }
+.monthly-plan-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; min-height: 28px; }
+.monthly-plan h3 { font-size: 20px; line-height: 1.4; margin: 0; color: var(--mp-text); }
+.monthly-plan-value { padding: 5px 7px; border-radius: 5px; background: var(--mp-tint); color: var(--mp-accent); font-size: 10px; font-weight: 700; }
+.monthly-plan-art { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 20px 0 16px; color: var(--mp-muted); font-size: 13px; }
+.monthly-plan-art img { width: 88px; height: 50px; object-fit: contain; }
+.monthly-plan-art strong { color: var(--mp-text); font-size: 23px; }
+.monthly-plan-description { min-height: 42px; margin: 0; font-size: 13px; line-height: 1.6; color: var(--mp-muted); }
+.monthly-plan-price { margin: 12px 0 4px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 5px; }
+.monthly-plan-price strong { font-size: 32px; line-height: 1.4; color: var(--mp-text); }
+.monthly-plan-price > span { color: var(--mp-muted); font-size: 12px; }
+.monthly-plan-rate { margin: 0 0 18px; font-size: 12px; color: var(--mp-accent); }
+.monthly-plan ul { list-style: none; display: grid; gap: 10px; margin: 0 0 24px; padding: 18px 0 0; border-top: 1px solid var(--mp-border); }
+.monthly-plan li { display: flex; align-items: flex-start; gap: 8px; font-size: 12px; line-height: 1.6; color: var(--mp-muted); }
+.monthly-plan li svg { flex-shrink: 0; color: var(--mp-accent); margin-top: 2px; }
+.monthly-plan button { margin-top: auto; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px; border: 0; border-radius: 7px; background: var(--mp-tint); color: var(--mp-accent); font: inherit; font-size: 12px; font-weight: 700; line-height: 1.5; cursor: not-allowed; }
+.monthly-plan-daily button { background: #0245ae; color: white; }
+.monthly-plans-terms { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--mp-border); }
+.monthly-plans-terms p { display: flex; align-items: flex-start; gap: 10px; margin: 0; font-size: 13px; color: var(--mp-muted); line-height: 1.7; }
+.monthly-plans-terms svg { margin-top: 3px; flex-shrink: 0; color: var(--mp-accent); }
+.monthly-plans-availability { margin: 16px 0 0; font-size: 12px; line-height: 1.7; color: var(--mp-muted); }
+.ticket-existing-packages { border-top: 1px solid var(--mp-border, #dfe5ed); padding-top: 20px; }
+.ticket-existing-packages summary { cursor: pointer; font-size: 14px; font-weight: 700; color: var(--tk-accent, #0245ae); padding: 8px 0; }
+.ticket-existing-packages summary:focus-visible { outline: 2px solid #4a8ee0; outline-offset: 3px; }
+.ticket-existing-packages[open] > section { margin-top: 20px; }
+@media (max-width: 1050px) { .monthly-plans-grid { gap: 12px; } .monthly-plan { padding: 18px; } .monthly-plan-daily { padding: 17px; } .monthly-plan-price strong { font-size: 28px; } }
+@media (max-width: 760px) { .monthly-plans-grid { grid-template-columns: 1fr; } .monthly-plan-description { min-height: 0; } .monthly-plans-terms { grid-template-columns: 1fr; gap: 12px; } .monthly-plan-art { margin-top: 14px; } .monthly-plans-heading h2 { font-size: 21px; } }
