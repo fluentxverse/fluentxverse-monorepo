@@ -6,8 +6,6 @@ const base = (process.env.SITE_URL || 'http://localhost:3000').replace(/\/$/, ''
 const members = [
   ['Paul Anthony Arriola', 'CEO', 'paul-anthony-arriola-a0436321b'],
   ['Mark Anthony Vibas', 'Head of Operations', 'mark-anthony-vibas-306356b5'],
-  ['Yehna Lee', 'Head of Growth', 'yehna-lee-0b539b26a'],
-  ['Agnes Atwel-Velasco', 'Head of Instructional Design', 'agnes-atwel-161a60340'],
 ];
 
 (async () => {
@@ -23,7 +21,7 @@ const members = [
       const response = await page.goto(`${base}/about`, { waitUntil: 'networkidle' });
       assert.equal(response.status(), 200);
       assert.deepEqual(await page.locator('.team-member h3').allTextContents(), members.map(member => member[0]));
-      assert.equal(await page.locator('.team-member').count(), 4);
+      assert.equal(await page.locator('.team-member').count(), members.length);
       for (const [index, member] of members.entries()) {
         const card = page.locator('.team-member').nth(index);
         await card.scrollIntoViewIfNeeded();
@@ -41,11 +39,9 @@ const members = [
         assert(await card.locator('h3').evaluate(element => element.scrollWidth <= element.clientWidth + 1));
       }
       assert.equal(await page.locator('.team-member').nth(1).locator('.team-portrait img').getAttribute('src'), '/assets/img/team/mark.webp');
-      for (const index of [1, 3]) {
-        assert.equal(await page.locator('.team-member').nth(index).locator('.team-portrait img').evaluate(img => getComputedStyle(img).objectPosition), '50% 0%');
-      }
+      assert.equal(await page.locator('.team-member').nth(1).locator('.team-portrait img').evaluate(img => getComputedStyle(img).objectPosition), '50% 0%');
       const columns = await page.locator('.team-grid').evaluate(element => getComputedStyle(element).gridTemplateColumns.split(' ').length);
-      assert.equal(columns, width > 1100 ? 4 : width > 570 ? 2 : 1);
+      assert.equal(columns, width > 570 ? 2 : 1);
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
       if ([1440, 390].includes(width)) {
         await page.locator('#team').screenshot({ path: `${output}/team-${width}.png` });

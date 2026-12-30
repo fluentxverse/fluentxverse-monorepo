@@ -16,8 +16,8 @@ test('public chapters are unique, complete, self-contained and searchable', () =
 });
 test('search covers prose, tables and caveats; topic and words combine', () => {
   expect(filterOverview('TRANSCRIPT', 'Technology').map(chapter => chapter.id)).toContain('materials-ai');
-  expect(filterOverview('trial wallet', 'Business').map(chapter => chapter.id)).toContain('commercial-model');
-  expect(filterOverview('receipt destination').map(chapter => chapter.id)).toContain('networks-status');
+  expect(filterOverview('trial credits', 'Business').map(chapter => chapter.id)).toContain('commercial-model');
+  expect(filterOverview('interruption started').map(chapter => chapter.id)).toContain('classroom-troubleshooting');
   expect(filterOverview('nothing-matches-this')).toHaveLength(0);
   expect(filterOverview('  ', 'All')).toHaveLength(14);
 });
@@ -26,6 +26,6 @@ test('public version retains claims boundaries without private records or dashbo
   expect(text).toContain('not a live deployment audit');
   expect(text).toContain('not published traction');
   expect(text).toContain('not a claim that automatic earnings and payroll are running');
-  expect(text).toContain('does not prove correct AI execution');
+  expect(text).toContain('Models can make plausible mistakes');
   expect(text).not.toMatch(/(?:BEGIN (?:RSA )?PRIVATE KEY|0x[a-fA-F0-9]{40}|api[_-]?key\s*[:=]|\.env\b)/);
 });

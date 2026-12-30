@@ -1,0 +1,11 @@
+.lesson-start, .sample-choices { margin-top: 26px; }
+.sample-choices { display: flex; gap: 8px; flex-wrap: wrap; }
+.sample-choices button { padding: 11px 16px; border-radius: 5px; border: 1px solid #b7c9df; background: white; color: var(--accent); font-weight: 600; font-size: .94rem; }
+.sample-choices button:hover { border-color: var(--accent); }
+.sample-choices button[aria-pressed=true] { color: white; background: var(--accent); border-color: var(--accent); }
+.sample-dialogue { min-height: 350px; }
+.sample-dialogue h3 { font-size: 1.5rem; margin-bottom: 12px; }
+.sample-dialogue p { display: grid; grid-template-columns: 4rem 1fr; padding-block: 16px; border-bottom: 1px solid #d9e1eb; color: var(--text); line-height: 1.6; }
+.sample-dialogue strong { color: var(--accent); }
+.sample-dialogue aside { margin-top: 22px; padding-left: 19px; border-left: 3px solid #399577; line-height: 1.65; color: #385167; }
+.sample-dialogue aside strong { display: block; color: #207054; margin-bottom: 4px; }

@@ -13,7 +13,7 @@ deployments; earlier history has not been reconstructed.
 2. Append an entry with the next unused `FXV-YYYYMMDD-NNN` ID for that release
    date. The sequence is global across apps, not restarted per app. Never
    recycle or renumber an ID. Its permalink is `/changelog#<ID>`.
-3. Set `apps` to one or more of `student`, `tutor`, `dashboard`, `site`, `backend`, `engine`. A shared fix has
+3. Set `apps` to one or more of `student`, `tutor`, `dashboard`, `site`, `backend`. A shared fix has
    one ID with multiple apps; do not duplicate it under different IDs.
 4. Use `added`, `improved`, `fixed`, `changed`, or `removed`, followed by a
    concise title, summary, and details. Use the deployment date, not the date
@@ -42,8 +42,9 @@ not in the public product feed.
 
 The app filter, change type and search are shareable query parameters. Entry
 permalinks intentionally omit filters so the linked update remains visible.
-Engine's filtered view is `/changelog?app=engine` and uses the same entries as
-the JSON feed. Engine denotes GMR Engine, separately from the FluentXVerse backend.
+The original versions of retired or edited entries are preserved in
+`archived-releases-20261230.json` outside the public feed. Keep future updates
+focused on the learning product and reserve all archived IDs.
 
 ```bash
 bun test tests/changelog.test.ts

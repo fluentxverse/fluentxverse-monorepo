@@ -1,45 +1,44 @@
 import { A } from '@solidjs/router';
 import { For } from 'solid-js';
-import { ArrowDown, ArrowRight, ArrowUpRight, Layers, MoveUpRight } from 'lucide-solid';
+import { ArrowRight, ArrowUpRight, CalendarDays, MessagesSquare, NotebookPen } from 'lucide-solid';
 import { Dynamic } from 'solid-js/web';
 import { projects } from '../data/site';
 import { ContactBand } from '../components/ContactBand';
-import { Web3Ecosystem } from '../components/Web3Ecosystem';
+import './HomePage.css';
 
 export function HomePage() {
   return (
     <>
       <section class="home-hero" aria-labelledby="home-title">
-        <img class="hero-photo" src="/assets/img/office.webp" srcset="/assets/img/office-small.webp 960w, /assets/img/office.webp 1920w" sizes="100vw" alt="A bright, open workspace filled with natural light" width="1920" height="1280" fetchpriority="high" />
+        <picture>
+          <source media="(max-width: 760px)" srcset="/assets/img/esl-platform-overview-mobile.webp" />
+          <img class="hero-photo" src="/assets/img/esl-platform-overview-wide.webp" alt="An English tutor talking with a student on a video call" width="2048" height="683" fetchpriority="high" />
+        </picture>
         <div class="hero-photo-wash" />
         <div class="container hero-content">
-          <span class="eyebrow"><span class="small-line" /> AN ECOSYSTEM FOR ONCHAIN LEARNING.</span>
-          <h1 id="home-title">Fluent<span class="brand-x">X</span>Verse<span class="brand-period">.</span></h1>
-          <p class="hero-statement">Learning, backed by proof.</p>
-          <p class="hero-description">We build onchain learning applications.<br class="desktop-break" /> FluentXVerse ESL is our first chapter, with more ways to learn ahead.</p>
+          <span class="eyebrow"><span class="small-line" /> FLUENTXVERSE ESL</span>
+          <h1 id="home-title">English for your<br /><span class="brand-x">next conversation.</span></h1>
+          <p class="hero-description">Work one-to-one with a Filipino tutor. Practice introducing yourself, leading a meeting, or asking for directions in a new city.</p>
           <div class="hero-actions">
-            <A class="button button-primary" href="/#ecosystem">Explore our ecosystem <ArrowDown size={18} /></A>
-            <A class="text-link" href="/about">The story behind us <ArrowUpRight size={18} /></A>
+            <a class="button button-primary" href={`${projects[0].href}/browse-tutors`}>Find a tutor</a>
+            <A class="text-link" href="/how-it-works">How lessons work</A>
           </div>
         </div>
-        <div class="container hero-footnote"><span>LANGUAGE TODAY. A WIDER WORLD OF LEARNING TOMORROW.</span><span class="hero-index">01 / FLUENTXVERSE <ArrowDown size={16} /></span></div>
       </section>
 
-      <section class="intro-band">
-        <div class="container intro-inner">
-          <div class="intro-label"><Layers size={22} strokeWidth={1.5} /><span>ONCHAIN FOUNDATIONS.<br />REAL LEARNING.</span></div>
-          <p>We connect learning experiences, onchain access, and verifiable credentials. One ecosystem, built to grow across subjects and skills.</p>
-          <A class="circle-link" href="/about" aria-label="Discover our purpose" title="Discover our purpose"><ArrowUpRight size={24} /></A>
+      <section class="lesson-highlights" aria-label="What each lesson offers">
+        <div class="container">
+          <div><CalendarDays /><div><h3>25-minute lessons</h3><p>Choose a time that fits your day.</p></div></div>
+          <div><MessagesSquare /><div><h3>One-to-one practice</h3><p>Take your time and ask questions.</p></div></div>
+          <div><NotebookPen /><div><h3>Personal feedback</h3><p>Review your tutor’s notes after class.</p></div></div>
         </div>
       </section>
-
-      <Web3Ecosystem />
 
       <section id="ecosystem" class="ecosystem-section section-space" aria-labelledby="ecosystem-title">
         <div class="container">
           <div class="section-heading">
-            <div><span class="eyebrow">OUR FIRST LEARNING PLATFORM</span><h2 id="ecosystem-title">FluentXVerse ESL.<br /><span class="muted-heading">Two apps. One classroom.</span></h2></div>
-            <p>Online English learning with onchain foundations.<br />Dedicated apps for students and tutors.</p>
+            <div><span class="eyebrow">OUR APPS</span><h2 id="ecosystem-title">FluentXVerse ESL.<br /><span class="muted-heading">Two apps. One classroom.</span></h2></div>
+            <p>Plan a lesson, meet online, and pick up<br />where you left off next time.</p>
           </div>
           <div class="project-grid">
             <For each={projects}>{(project) => (
@@ -59,31 +58,15 @@ export function HomePage() {
               </article>
             )}</For>
           </div>
-          <div class="next-project">
-            <span class="next-icon"><MoveUpRight size={26} strokeWidth={1.5} /></span>
-            <div><span class="eyebrow">BEYOND LANGUAGE LEARNING</span><h3>More subjects. The same foundation.</h3></div>
-            <p>Our vision extends to new skills and learning formats,<br />with onchain learning at the core.</p>
-            <span class="future-label">MORE TO COME</span>
-          </div>
         </div>
       </section>
-
       <section class="purpose-section section-space" aria-labelledby="purpose-title">
         <div class="container purpose-grid">
-          <div class="purpose-heading"><span class="eyebrow">WHY ONCHAIN LEARNING</span><h2 id="purpose-title">Learning experiences.<br /><span class="muted-heading">Verifiable foundations.</span></h2><A class="text-link" href="/onchain-learning">Read the case for onchain learning <ArrowRight size={18} /></A></div>
+          <div class="purpose-heading"><span class="eyebrow">INSIDE A LESSON</span><h2 id="purpose-title">What would you like<br />to say in English?</h2><A class="text-link" href="/how-it-works#examples">Try a sample conversation</A></div>
           <div class="purpose-list">
-            <article><span>01</span><div><h3>Onchain access to learning</h3><p>Our lesson-ticket design connects digital ownership with a practical use: booking an English lesson. Base Sepolia integration is in testing; contract deployment and ticket validation remain ahead.</p></div></article>
-            <article><span>02</span><div><h3>Credentials that can be checked</h3><p>We're developing proof-based verification for tutor qualifications and lesson participation, with care for learners' and educators' personal information.</p></div></article>
-            <article><span>03</span><div><h3>A foundation beyond ESL</h3><p>Language learning is the starting point. Our wider ambition is to build onchain applications for different subjects, skills, and ways of learning.</p></div></article>
-          </div>
-        </div>
-      </section>
-      <section class="section-space" aria-labelledby="home-tech-title">
-        <div class="container">
-          <div class="section-heading"><div><span class="eyebrow">HOW WE BUILD</span><h2 id="home-tech-title">The technology behind the learning.</h2></div><A class="text-link" href="/technology">Explore our technology <ArrowRight size={18} /></A></div>
-          <div class="research-links">
-            <A href="/technology/ai"><div><span class="eyebrow">AI / LEARNING</span><h3>Better tools for human teaching.</h3><p>Language assistance, lesson drafts, and assessment support, with clear limits.</p></div><ArrowRight size={22} /></A>
-            <A href="/onchain-learning"><div><span class="eyebrow">WEB3 / VERIFICATION</span><h3>Evidence that can be checked.</h3><p>Our case for shared verification, private proofs, and portable learning records.</p></div><ArrowRight size={22} /></A>
+            <article><div><h3>Ask for more time at work</h3><p>Explain a delay to a colleague, suggest a new deadline, and practice responding to a follow-up question.</p></div></article>
+            <article><div><h3>Get around a new city</h3><p>Ask which train to take and check that you understood the directions before you leave.</p></div></article>
+            <article><div><h3>Keep a conversation going</h3><p>Turn a short answer about your weekend into a story, then ask about the other person’s plans.</p></div></article>
           </div>
         </div>
       </section>

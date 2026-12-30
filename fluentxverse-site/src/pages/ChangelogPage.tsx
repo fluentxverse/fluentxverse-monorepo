@@ -45,7 +45,7 @@ export default function ChangelogPage() {
     <header class="changelog-heading">
       <span class="eyebrow">FLUENTXVERSE / PRODUCT UPDATES</span>
       <h1>Changelog</h1>
-      <p>Updates to the student app, tutor app, backend, and GMR Engine.</p>
+      <p>Updates to lessons, scheduling, and the tools students and tutors use.</p>
       <a class="text-link changelog-feed" href="/changelog.json" download="fluentxverse-changelog.json"><ArrowDownToLine size={16} /> Download JSON</a>
     </header>
 

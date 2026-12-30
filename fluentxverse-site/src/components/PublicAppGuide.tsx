@@ -90,7 +90,7 @@ export default function PublicAppGuide(props: { guide: PublicAppGuideContent }) 
     <section class="esl-guide-hero" aria-labelledby="esl-guide-title">
       <picture aria-hidden="true"><source media="(max-width: 760px)" srcset={props.guide.imageMobile}/><img src={props.guide.imageWide} alt="" width={props.guide.imageWidth} height={props.guide.imageHeight} fetchpriority="high"/></picture>
       <div class="container esl-guide-heading">
-        <A class="esl-back" href="/#ecosystem"><ArrowLeft size={14}/>Our ecosystem</A>
+        <A class="esl-back" href="/#ecosystem"><ArrowLeft size={14}/>Our apps</A>
         <p class="eyebrow">{props.guide.eyebrow}</p>
         <h1 id="esl-guide-title">{props.guide.title}</h1>
         <p class="esl-guide-lead">{props.guide.lead}</p>
@@ -102,7 +102,7 @@ export default function PublicAppGuide(props: { guide: PublicAppGuideContent }) 
       <div class="container">
         <div><GraduationCap size={23}/><p><strong>{props.guide.student ? 'Learning with a person' : 'Human-led learning'}</strong><span>One-to-one English lessons and practical feedback.</span></p></div>
         <div><Users size={23}/><p><strong>{props.guide.student ? 'A connected learning journey' : 'Connected operations'}</strong><span>{props.guide.student ? 'Tutor discovery, booking, materials, and follow-up in one place.' : 'Students, tutors, and staff working from shared lesson records.'}</span></p></div>
-        <div><ShieldCheck size={23}/><p><strong>{props.guide.student ? 'Clear choices and safeguards' : 'Evidence with boundaries'}</strong><span>{props.guide.student ? 'Consent, access rules, and honest limits on private verification.' : 'Private verification for specific claims, not blanket guarantees.'}</span></p></div>
+        <div><ShieldCheck size={23}/><p><strong>Privacy in the classroom</strong><span>Who can join, how recording consent works, and where to get help.</span></p></div>
       </div>
     </section>
     <div class="container esl-guide-body">
@@ -126,12 +126,12 @@ export default function PublicAppGuide(props: { guide: PublicAppGuideContent }) 
           </section>}</For>
           <Show when={!filtering()}>
             <section class="esl-chapter" id="glossary" tabindex="-1" aria-labelledby="esl-glossary-title"><header><span class="eyebrow">REFERENCE</span><h2 id="esl-glossary-title">Plain-language glossary</h2></header><dl class="esl-glossary"><For each={props.guide.glossary}>{([term, meaning]) => <div><dt>{term}</dt><dd>{meaning}</dd></div>}</For></dl></section>
-            <section class="esl-chapter" id="further-reading" tabindex="-1" aria-labelledby="esl-further-title"><header><span class="eyebrow">CONTINUE EXPLORING</span><h2 id="esl-further-title">The thinking behind the platform</h2></header><div class="esl-further-links"><A href={props.guide.relatedHref}>{props.guide.relatedLabel} <ArrowRight size={17}/></A><A href="/technology">Our technology <ArrowRight size={17}/></A><A href="/technology/ai">AI in learning <ArrowRight size={17}/></A><A href="/onchain-learning">Why onchain learning <ArrowRight size={17}/></A></div><p class="esl-source-note">{props.guide.sourceNote}</p></section>
+            <section class="esl-chapter" id="further-reading" tabindex="-1" aria-labelledby="esl-further-title"><header><span class="eyebrow">CONTINUE EXPLORING</span><h2 id="esl-further-title">The thinking behind the platform</h2></header><div class="esl-further-links"><A href={props.guide.relatedHref}>{props.guide.relatedLabel} <ArrowRight size={17}/></A><A href="/technology">Our technology <ArrowRight size={17}/></A><A href="/technology/ai">AI in learning <ArrowRight size={17}/></A><A href="/how-it-works">How it works <ArrowRight size={17}/></A></div><p class="esl-source-note">{props.guide.sourceNote}</p></section>
           </Show>
           <footer class="esl-reading-footer"><span>FluentXVerse / Platform Overview</span><a href="#esl-guide-title" onClick={event => { event.preventDefault(); window.scrollTo({ top: 0, behavior: 'instant' }); }}>Back to top <ArrowUp size={13}/></a></footer>
         </article>
       </div>
     </div>
-    <section class="esl-partner-band"><div class="container"><div><span class="eyebrow">PARTNERSHIPS &amp; DUE DILIGENCE</span><h2>Let's talk about the next chapter.</h2><p>Discuss the implementation, evaluation priorities, and what responsible expansion would require.</p></div><a class="button button-primary" href={`mailto:${contactEmail}?subject=FluentXVerse%20ESL%20partnership`}>Contact the team <ArrowUpRight size={18}/></a></div></section>
+    <section class="esl-partner-band"><div class="container"><div><span class="eyebrow">QUESTIONS ABOUT LESSONS?</span><h2>Talk to our team.</h2><p>For help with an appointment, include the date and time of your lesson.</p></div><a class="button button-primary" href={`mailto:${contactEmail}?subject=FluentXVerse%20ESL%20support`}>Contact the team <ArrowUpRight size={18}/></a></div></section>
   </div>;
 }

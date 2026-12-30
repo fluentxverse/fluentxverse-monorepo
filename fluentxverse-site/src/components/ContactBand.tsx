@@ -5,8 +5,8 @@ export function ContactBand() {
   return (
     <section class="contact-band">
       <div class="container contact-inner">
-        <div><span class="eyebrow">FOR EDUCATORS, BUILDERS, AND PARTNERS</span><h2>Bring learning<br />onchain with us.</h2></div>
-        <div class="contact-copy"><p>Developing a learning project or exploring onchain learning?<br />Let's talk about what we can build together.</p><a class="button button-primary" href={`mailto:${contactEmail}`}>Let's connect <ArrowUpRight size={18} /></a></div>
+        <div><span class="eyebrow">GET IN TOUCH</span><h2>How can we help?</h2></div>
+        <div class="contact-copy"><p>Have a question about lessons, teaching, or working with FluentXVerse? Send our team a message.</p><a class="button button-primary" href={`mailto:${contactEmail}`}>Email our team <ArrowUpRight size={18} /></a></div>
       </div>
     </section>
   );

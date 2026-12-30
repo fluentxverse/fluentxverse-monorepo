@@ -10,7 +10,7 @@ export function Footer() {
         <div class="footer-main">
           <div class="footer-brand">
             <Brand />
-            <p>Learning, backed by proof.<br />An ecosystem for onchain learning.</p>
+            <p>One-to-one English lessons<br />with Filipino tutors.</p>
           </div>
           <div class="footer-column">
             <h2>Discover</h2>
@@ -18,8 +18,8 @@ export function Footer() {
             <A href="/about">About us</A>
             <A href="/technology">Technology</A>
             <A href="/technology/ai">AI in learning</A>
-            <A href="/onchain-learning">Why onchain</A>
-            <A href="/#ecosystem">Our ecosystem</A>
+            <A href="/how-it-works">How it works</A>
+            <A href="/#ecosystem">Our apps</A>
             <A href="/changelog">Changelog</A>
           </div>
           <div class="footer-column">
@@ -37,7 +37,7 @@ export function Footer() {
         </div>
         <div class="footer-bottom">
           <span>&copy; {new Date().getFullYear()} FluentXVerse. All rights reserved.</span>
-          <span>Learning, connected onchain.</span>
+          <span>Learn English together.</span>
         </div>
       </div>
     </footer>

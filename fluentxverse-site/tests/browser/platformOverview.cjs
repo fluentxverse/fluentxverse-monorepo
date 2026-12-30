@@ -47,7 +47,7 @@ const widths = (process.env.SITE_WIDTHS || '1920,1440,1024,900,768,390,320').spl
       await search.fill('transcript');
       await expect(page.locator('.esl-reading > .esl-chapter')).toHaveCount(2);
       await page.getByRole('button', { name: 'Clear search', exact: true }).click();
-      await page.locator('#verification').screenshot({ path: `${output}/${width}-verification.png` });
+      await page.locator('#lesson-privacy').screenshot({ path: `${output}/${width}-privacy.png` });
       await page.emulateMedia({ media: 'print' });
       assert.equal(await page.locator('.esl-chapter-nav').isVisible(), false);
       assert.equal(await page.locator('.esl-reading-toolbar').isVisible(), false);
@@ -55,8 +55,8 @@ const widths = (process.env.SITE_WIDTHS || '1920,1440,1024,900,768,390,320').spl
       await page.emulateMedia({ media: 'screen' });
       await page.reload();
       await expect(page.getByRole('heading', { level: 1 })).toHaveText('FluentXVerse ESL');
-      await page.goto(base + '/esl-tutor-app#networks-status');
-      await expect(page.locator('#networks-status')).toBeFocused();
+      await page.goto(base + '/esl-tutor-app#classroom-troubleshooting');
+      await expect(page.locator('#classroom-troubleshooting')).toBeFocused();
       assert.deepEqual(protectedRequests, []); assert.deepEqual(errors, []);
       await context.close();
       console.log(`PASS public overview ${width}: discovery, chapters, search/topic filters, copy/deep link, print, no auth/API calls, layout`);

@@ -9,7 +9,7 @@ import { AboutPage } from './pages/AboutPage';
 
 const TechnologyPage = lazy(() => import('./pages/TechnologyPage'));
 const AiPage = lazy(() => import('./pages/AiPage'));
-const OnchainPage = lazy(() => import('./pages/OnchainPage'));
+const HowItWorksPage = lazy(() => import('./pages/HowItWorksPage'));
 const EslTutorAppPage = lazy(() => import('./pages/EslTutorAppPage'));
 const EslStudentAppPage = lazy(() => import('./pages/EslStudentAppPage'));
 const ChangelogPage = lazy(() => import('./pages/ChangelogPage'));
@@ -17,7 +17,7 @@ const ChangelogPage = lazy(() => import('./pages/ChangelogPage'));
 const metadata: Record<string, { title: string; description: string }> = {
   '/changelog': {
     title: 'Changelog | FluentXVerse',
-    description: 'Release notes for the FluentXVerse student app, tutor app, backend, and GMR Engine, with permanent update IDs and app-specific filters.',
+    description: 'Product updates for students, tutors, and the teams who support their lessons.',
   },
   '/esl-student-app': {
     title: 'ESL Student App Guide | FluentXVerse',
@@ -25,36 +25,35 @@ const metadata: Record<string, { title: string; description: string }> = {
   },
   '/esl-tutor-app': {
     title: 'ESL Tutor App & Platform Overview | FluentXVerse',
-    description: 'A public guide to FluentXVerse ESL: tutor screening, lessons, scheduling, business operations, AI assistance, privacy proofs, and rollout boundaries for partners and funders.',
+    description: 'How to apply as a tutor, prepare for a lesson, manage your schedule and give useful feedback.',
   },
   '/': {
-    title: 'FluentXVerse | Learning, backed by proof.',
-    description: 'Learning, backed by proof. FluentXVerse builds onchain learning applications, starting with ESL and growing across subjects and skills.',
+    title: 'FluentXVerse | One-to-one English lessons',
+    description: 'Practice English with a Filipino tutor in a live, 25-minute lesson. Choose a time, work on a conversation that matters to you, and review your tutor’s notes.',
   },
   '/about': {
     title: 'About | FluentXVerse',
-    description: 'Meet the team building FluentXVerse\'s onchain learning ecosystem, starting with online ESL and expanding to new subjects, skills, and learning formats.',
+    description: 'Meet the teachers and operators behind FluentXVerse, an English learning platform built in the Philippines.',
   },
   '/technology': {
     title: 'Technology | FluentXVerse',
-    description: 'Why FluentXVerse uses AI, Web3 technology, and zero-knowledge proofs to support learning, build trust, and protect private information.',
+    description: 'Explore how scheduling, the live classroom, and tutor notes work together across FluentXVerse.',
   },
   '/technology/ai': {
     title: 'AI in Learning | FluentXVerse',
-    description: 'How FluentXVerse uses AI for language assistance, lesson authoring, and assessment support, with human judgment and clear limitations.',
+    description: 'See how tutors use AI to explain English and why human review matters.',
   },
-  '/onchain-learning': {
-    title: 'Why Onchain Learning | FluentXVerse',
-    description: 'Five reasons to bring online learning onchain: verifiable credentials, learner-held records, learning incentives, educator payments, and community governance, with privacy and rollout boundaries.',
+  '/how-it-works': {
+    title: 'How lessons work | FluentXVerse',
+    description: 'See what happens in a one-to-one English lesson and try examples for everyday conversation, work and travel.',
   },
 };
 
 function Layout(props: ParentProps) {
   const location = useLocation();
   createEffect(() => {
-    const requestedPath = location.pathname.replace(/\/$/, '') || '/';
-    const pathname = requestedPath === '/onchain-education' ? '/onchain-learning' : requestedPath;
-    const page = metadata[pathname] ?? { title: 'Page Not Found | FluentXVerse', description: 'Explore FluentXVerse, an ecosystem for onchain learning.' };
+    const pathname = location.pathname.replace(/\/$/, '') || '/';
+    const page = metadata[pathname] ?? { title: 'Page Not Found | FluentXVerse', description: 'Find a tutor or explore how English lessons work.' };
     document.title = page.title;
     const description = page.description;
     document.querySelector('meta[name="description"]')?.setAttribute('content', description);
@@ -79,14 +78,14 @@ function NotFound() {
     <section class="container not-found">
       <span class="eyebrow">404 / PAGE NOT FOUND</span>
       <h1>A different direction.</h1>
-      <p>This page is no longer here. Our ecosystem is a good place to start.</p>
+      <p>This page has moved. Explore our English lessons from the homepage.</p>
       <A class="button button-primary" href="/"><ArrowLeft size={18} /> Back to home</A>
     </section>
   );
 }
 
-function LegacyOnchainPage() {
-  return <Navigate href={({ location }) => `/onchain-learning${location.search}${location.hash}`} />;
+function LegacyPage() {
+  return <Navigate href="/how-it-works" />;
 }
 
 export default function App() {
@@ -96,8 +95,9 @@ export default function App() {
       <Route path="/about" component={AboutPage} />
       <Route path="/technology" component={TechnologyPage} />
       <Route path="/technology/ai" component={AiPage} />
-      <Route path="/onchain-learning" component={OnchainPage} />
-      <Route path="/onchain-education" component={LegacyOnchainPage} />
+      <Route path="/how-it-works" component={HowItWorksPage} />
+      <Route path="/onchain-learning" component={LegacyPage} />
+      <Route path="/onchain-education" component={LegacyPage} />
       <Route path="/esl-tutor-app" component={EslTutorAppPage} />
       <Route path="/esl-student-app" component={EslStudentAppPage} />
       <Route path="/changelog" component={ChangelogPage} />

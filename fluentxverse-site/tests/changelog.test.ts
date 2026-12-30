@@ -47,39 +47,15 @@ test('permalinks do not inherit filters and release dates cannot shift with view
   expect(changeDate('2026-10-24')).toBe('October 24, 2026');
 });
 
-test('Engine has its own filter, searchable label and permanent released updates', () => {
-  expect(appLabels.engine).toBe('Engine');
-  const entries = filterChangelog(changelog, 'engine');
-  expect(entries.length).toBeGreaterThanOrEqual(3);
-  expect(entries.every(entry => entry.apps.includes('engine'))).toBe(true);
-  expect(entries.some(entry => entry.type === 'added')).toBe(true);
-  expect(filterChangelog(changelog, 'engine', 'fixed', 'mainnet account')).toHaveLength(1);
-  expect(filterChangelog(changelog, 'backend').every(entry => entry.apps.includes('backend'))).toBe(true);
-  expect(filterChangelog(changelog, 'backend').some(entry => entry.id === 'FXV-20261025-001')).toBe(false);
-  expect(filterChangelog(changelog, '', '', 'Engine').length).toBeGreaterThanOrEqual(entries.length);
-  expect(changelog.filter(entry => entry.id.startsWith('FXV-20261024-'))).toHaveLength(3);
-});
-
-test('website and dashboard updates have distinct searchable filters', () => {
+test('public releases cover the learning apps and preserve product links', () => {
   expect(appLabels.site).toBe('Website');
   expect(appLabels.dashboard).toBe('Dashboard');
-  expect(filterChangelog(changelog, 'site', '', 'ecosystem').some(entry => entry.id === 'FXV-20261105-002')).toBe(true);
-  expect(filterChangelog(changelog, 'dashboard', '', 'monthly tutor reward').some(entry => entry.id === 'FXV-20261104-004')).toBe(true);
-  expect(filterChangelog(changelog, 'site').every(entry => entry.apps.includes('site'))).toBe(true);
-  expect(filterChangelog(changelog, 'dashboard').every(entry => entry.apps.includes('dashboard'))).toBe(true);
-});
-
-test('November Engine releases retain stable links and explicit rollout limits', () => {
-  const ids = ['FXV-20261110-001', 'FXV-20261109-003', 'FXV-20261109-002', 'FXV-20261109-001'];
-  for (const id of ids) {
-    const entry = changelog.find(value => value.id === id)!;
-    expect(entry).toBeDefined();
-    expect(entry.apps).toEqual(['engine']);
-    expect(changelogUrl(id)).toBe(`https://fluentxverse.com/changelog#${id}`);
-    expect(filterChangelog(changelog, 'engine', '', id)).toEqual([entry]);
+  expect(filterChangelog(changelog, 'site', '', 'introduction').some(entry => entry.id === 'FXV-20261105-002')).toBe(true);
+  expect(filterChangelog(changelog, 'dashboard', '', 'dispute').some(entry => entry.id === 'FXV-20261103-008')).toBe(true);
+  for (const app of Object.keys(appLabels)) {
+    expect(filterChangelog(changelog, app).every(entry => entry.apps.includes(app as keyof typeof appLabels))).toBe(true);
   }
-  expect(changelog.find(e => e.id === 'FXV-20261110-001')!.details.join(' ')).toContain('does not enable mainnet checkout');
-  expect(changelog.find(e => e.id === 'FXV-20261109-002')!.details.join(' ')).toContain('not a zero-knowledge proof');
+  expect(JSON.stringify(changelog)).not.toMatch(/web3|onchain|wallet|blockchain|mainnet|testnet|zkverify|arbitrum|zero-knowledge|\bengine\b/i);
 });
 
 test('listening language-support fix is shared across apps without announcing draft curricula', () => {

@@ -11,8 +11,8 @@ const chapters: OverviewChapter[] = [
   { id: 'account-access', title: 'Explore first. Sign in when it becomes personal.', topic: 'Operations', summary: 'Public discovery and protected student records have different access requirements.', blocks: [
     { kind: 'paragraph', text: 'The public homepage, tutor browsing, and tutor profiles help visitors understand the service. A visitor can inspect a tutor\'s schedule; proceeding with a booking requires sign-in or registration. Personal schedules, profiles, inbox messages, and assigned classrooms are protected account workflows.' },
     { kind: 'paragraph', text: 'Supported sign-in routes establish a student session. The application still checks the account and its role on the server; successful sign-in through an outside identity provider does not authorize access to another learner\'s booking or classroom.' },
-    { kind: 'list', items: ['Use your own account for bookings, notes, preferences, and support requests.', 'Review sign-in and recovery prompts carefully. Do not share passwords, wallet recovery secrets, or private review backups with a tutor.', 'If a session expires, reauthenticate through the app rather than assuming a previously open page still grants access.'] },
-    { kind: 'note', title: 'An account is not proof of a unique person', text: 'Identity checks and booking ownership remain important. Account creation alone does not independently establish age, guardianship, or that someone has only one account.' },
+    { kind: 'list', items: ['Use your own account for bookings, notes, preferences, and support requests.', 'Review sign-in and recovery prompts carefully. Do not share passwords or sign-in codes with a tutor.', 'If a session expires, reauthenticate through the app rather than assuming a previously open page still grants access.'] },
+    { kind: 'note', title: 'Keep your account personal', text: 'Identity checks and booking ownership remain important. Account creation alone does not independently establish age, guardianship, or that someone has only one account.' },
   ] },
   { id: 'find-a-tutor', title: 'Find a tutor who fits your next step', topic: 'Operations', summary: 'Profiles and availability help learners choose a person and an actual bookable time.', blocks: [
     { kind: 'paragraph', text: 'Browse Tutors supports a tutor-name search, a day selection, and time filters. The reviewed page uses Japan Standard Time (JST) labels while its availability requests use Philippine operational dates and times. A timezone label describes the same actual appointment, not a separate schedule.' },
@@ -23,16 +23,14 @@ const chapters: OverviewChapter[] = [
   { id: 'booking-a-lesson', title: 'From an open slot to a confirmed lesson', topic: 'Operations', summary: 'Selecting a time, holding it, and confirming a booking are separate steps.', blocks: [
     { kind: 'steps', items: ['Open a tutor\'s schedule and choose an offered lesson time.', 'Sign in if needed. Review the tutor, date, timezone, and applicable lesson-access requirements.', 'The server checks eligibility, availability, and conflicting bookings. A temporary reservation protects checkout but is not itself a completed booking.', 'Complete the enabled access flow and wait for the booking confirmation.', 'Find the confirmed appointment in your schedule and open its lesson page when you are ready to prepare.'] },
     { kind: 'paragraph', text: 'A standard lesson is 25 minutes inside a 30-minute calendar slot. The remaining calendar time separates appointments. A displayed slot can become unavailable before checkout finishes; server-side validation prevents competing requests from legitimately owning the same slot.' },
-    { kind: 'note', title: 'Confirm the booking, not just a payment step', text: 'A ticket transfer, temporary hold, or waiting indicator is not the same as an assigned lesson. If the result is uncertain, check the original appointment and transaction status before starting another paid attempt.' },
+    { kind: 'note', title: 'Confirm the booking, not just a payment step', text: 'A temporary hold or waiting indicator is not the same as an assigned lesson. If the result is uncertain, check the original appointment and transaction status before starting another paid attempt.' },
   ] },
-  { id: 'lesson-access', title: 'Trial allowances, tickets, and private passes', topic: 'Business', summary: 'Access modes are configuration-dependent and should not be confused with learning outcomes.', blocks: [
-    { kind: 'table', headings: ['Access model', 'What a learner needs to know'], rows: [
-      ['Eligible trial', 'A limited account allowance where trial booking is enabled. The trial flow does not require a wallet, ticket transfer, or private pass.'],
-      ['Ticket-based access', 'An enabled ticket flow can require an applicable balance and confirmation steps. The reviewed source includes ticket and purchase-history pages behind a launch setting.'],
-      ['Private lesson pass', 'A proof-backed, single-use entitlement in a gated design. Its implementation does not establish general availability or private payment processing.'],
+  { id: 'lesson-access', title: 'Trial lessons and booking options', topic: 'Business', summary: 'Check what is available to your account before you book.', blocks: [
+    { kind: 'table', headings: ['Option', 'What to check'], rows: [
+      ['Trial lesson', 'If your account is eligible, the booking window shows the available trial allowance.'],
+      ['Lesson tickets', 'Check the ticket balance and the number required for the time you selected.'],
     ] },
-    { kind: 'paragraph', text: 'The booking dialog checks the enabled access mode. Visible pages, account eligibility, and payment requirements can differ across deployments. Review the actual offer and confirmation rather than inferring an entitlement from this public guide.' },
-    { kind: 'note', title: 'No invented prices or commercial promises', text: 'This guide does not set package prices, token values, trial quotas, refund amounts, or investment returns. Applicable terms, deployed rules, and the actual account record take precedence.' },
+    { kind: 'note', title: 'Before you confirm', text: 'Review the time zone, applicable price, and cancellation terms. If you are unsure whether a booking went through, look in your schedule before trying again.' },
   ] },
   { id: 'manage-your-schedule', title: 'Keep track of upcoming and past lessons', topic: 'Operations', summary: 'The schedule and lesson page are the learner\'s appointment record.', blocks: [
     { kind: 'paragraph', text: 'The schedule organizes appointments so students can review upcoming and past lessons, identify the tutor and time, and open lesson details. Classroom availability is time-bound; seeing an appointment is not permission to join any room at any time.' },
@@ -58,29 +56,27 @@ const chapters: OverviewChapter[] = [
   { id: 'profile-and-notes', title: 'Preferences, lesson history, and follow-up', topic: 'Operations', summary: 'Useful context helps the next lesson build on the last one.', blocks: [
     { kind: 'paragraph', text: 'The student profile brings together personal learning information, history, and materials-related views. Lesson preferences include a camera preference, an error-correction preference, and other requests. These communicate needs to the service; they do not override safety, consent, or classroom policy.' },
     { kind: 'paragraph', text: 'History & Notes shows past appointments and links to lesson details. The reviewed history view uses five entries per page rather than showing an unbounded list. Available tutor notes give learners something concrete to revisit between lessons.' },
-    { kind: 'list', items: ['Review the previous lesson before choosing what to practise next.', 'Update requests when your needs change rather than expecting a tutor to infer them.', 'Treat missing or delayed notes as a record to check, not proof of a particular learning result.', 'A learner history is a service record, not an accredited qualification or an independently validated proficiency score.'] },
+    { kind: 'list', items: ['Review the previous lesson before choosing what to practise next.', 'Update requests when your needs change rather than expecting a tutor to infer them.', 'Ask support if you cannot find notes for a completed appointment.', 'A learner history is a service record, not an accredited qualification or an independently validated proficiency score.'] },
   ] },
   { id: 'messages-and-support', title: 'Messages, notifications, and lesson concerns', topic: 'Operations', summary: 'Communication and issue handling are part of the service, not separate from it.', blocks: [
     { kind: 'paragraph', text: 'The app includes account messages and notifications for relevant platform and lesson events. Notifications can direct a learner back to the appropriate lesson or record. A stale notification should not override the current booking state.' },
     { kind: 'paragraph', text: 'Eligible lesson issue reports let learners raise concerns such as lateness, connection trouble, or another service problem. Operations reviews the report and its evidence. A report is not an automatic finding against a tutor, cancellation, or payment adjustment.' },
-    { kind: 'steps', items: ['Identify the exact appointment, tutor, date, and reported concern.', 'Describe what happened without sharing passwords, private keys, or another person\'s private information.', 'Use the eligible in-app reporting route or the published support contact.', 'Check the recorded resolution and any separate booking or financial outcome.'] },
+    { kind: 'steps', items: ['Identify the exact appointment, tutor, date, and reported concern.', 'Describe what happened without sharing passwords, sign-in codes, or another person\'s private information.', 'Use the eligible in-app reporting route or the published support contact.', 'Check the recorded resolution and any separate booking or financial outcome.'] },
   ] },
   { id: 'consent-and-privacy', title: 'Your lesson is not public content', topic: 'Privacy', summary: 'Personal records, live calls, and recordings require different safeguards.', blocks: [
     { kind: 'paragraph', text: 'Schedules, lesson notes, and assigned classrooms depend on the signed-in account and server-side permission checks. A visitor reading this guide does not gain access to learner records. Neither a tutor nor an ordinary user should receive another student\'s private history.' },
     { kind: 'paragraph', text: 'Where recording is supported, the reviewed classroom controls require versioned permission from both assigned participants, declared authority, actual media presence, and the authorized lesson window. A tutor\'s standing agreement does not authorize recording a student who declines or withdraws required consent.' },
     { kind: 'paragraph', text: 'Quality-review recordings are not intended as public marketing media. A restricted encrypted archive is different from end-to-end encryption against the media provider. Provider handling, backups, retention, and authorized access remain part of the privacy picture.' },
-    { kind: 'note', title: 'Consent and identity are not interchangeable', text: 'A recorded adult or guardian declaration is not independent proof of guardianship. Do not assume blanket anonymity, zero retention, unrestricted playback, or that a preference setting replaces a required recording permission.' },
+    { kind: 'note', title: 'Consent and identity are not interchangeable', text: 'Follow the current consent process if guardian permission is required. Do not assume blanket anonymity, zero retention, unrestricted playback, or that a preference setting replaces a required recording permission.' },
   ] },
-  { id: 'feedback-and-proof', title: 'Feedback and private verification', topic: 'Privacy', summary: 'Eligibility, anonymity, and verified learning are different claims.', blocks: [
-    { kind: 'paragraph', text: 'The source includes eligibility-dependent anonymous-review components and a student review workspace. Enrollment follows qualifying completed-lesson rules. Structured ratings and topics avoid free-form identifying comments; the interface describes one review per tutor per month and publication only in a batch of at least five reviews.' },
-    { kind: 'paragraph', text: 'A private review identity or backup can be needed to submit feedback. Enrollment can remain associated with the account even when a later submission avoids a direct identifier. Small groups and outside information can still reveal who gave feedback.' },
-    { kind: 'list', items: ['A review entitlement is not proof of call duration or teaching quality.', 'A provable tally can check selected commitments and arithmetic without proving honest sentiment or complete inclusion.', 'Private passes reduce some public entitlement traces; they do not make payments or bookings invisible to the platform.', 'Pilot code, a verification badge, and a generally available production feature are different milestones.'] },
-    { kind: 'note', title: 'Eligibility and rollout limits still apply', text: 'This guide does not activate a review window, publish a cohort, or promise a private pass. Feature settings, sufficient participation, required receipts, and approved operational rules must be satisfied.' },
+  { id: 'lesson-feedback', title: 'Sharing feedback privately', topic: 'Privacy', summary: 'Use the right channel for a suggestion or a problem with a class.', blocks: [
+    { kind: 'paragraph', text: 'For a change to your next lesson, tell your tutor what helps you. For example, ask for corrections at the end of a conversation so you have time to finish a thought.' },
+    { kind: 'list', items: ['Use feedback options when they are available for your completed lesson.', 'Leave names, contact details, and other identifying information out of reviews.', 'For a missed class or a connection problem, use the issue report for that appointment.'] },
+    { kind: 'note', title: 'Protect your privacy', text: 'Small groups and outside information can make it possible to recognize a reviewer. Use the support channel for sensitive concerns.' },
   ] },
-  { id: 'technology-and-limits', title: 'What software and AI do behind the scenes', topic: 'Technology', summary: 'The interface coordinates learning; protected services enforce the rules.', blocks: [
-    { kind: 'paragraph', text: 'The student app is a SolidJS interface delivered separately from the application API. The API checks identity, booking ownership, availability, deadlines, and permitted classroom actions. Storage, authentication, live media, and any enabled transaction or verification service can fail independently.' },
-    { kind: 'paragraph', text: 'AI supports selected content preparation, language explanations, and assessment-related workflows across the platform. That is not a claim of an autonomous tutor, an always-available student AI assistant, independently verified AI execution, or a validated proficiency assessment.' },
-    { kind: 'note', title: 'A source review is not a live audit', text: 'This guide was prepared from the shipped student-interface source and associated policy descriptions reviewed on October 24, 2026. UI routes, deployment flags, account eligibility, agreements, and actual records determine what is available. It does not report live infrastructure health or establish a universal mainnet launch.' },
+  { id: 'technology-and-limits', title: 'Getting help with a phrase', topic: 'Technology', summary: 'Use the classroom chat and your tutor’s examples to understand unfamiliar language.', blocks: [
+    { kind: 'paragraph', text: 'If a phrase goes by too quickly, ask your tutor to type it in chat. Try reading it back and using it in a different sentence.' },
+    { kind: 'paragraph', text: 'Your tutor may use AI to suggest definitions, translations, or grammar explanations. A suggestion can miss the meaning or tone. Share the full sentence and ask which wording sounds natural for your situation.' },
   ] },
   { id: 'student-outcomes', title: 'What progress should mean', topic: 'Business', summary: 'Participation and useful follow-up matter more than unqualified activity counts.', blocks: [
     { kind: 'paragraph', text: 'A meaningful learner journey moves from finding a suitable tutor to attending, practising, receiving feedback, and choosing the next step. More bookings alone do not establish learning gains; a completed lesson, an optional review, and a proficiency improvement are different measures.' },
@@ -94,7 +90,7 @@ export const studentOverview: PublicAppGuideContent = {
   title: 'ESL Student App',
   eyebrow: 'FLUENTXVERSE ESL / THE LEARNER EXPERIENCE',
   lead: 'From finding your tutor to finding your voice.',
-  description: 'A public guide for learners, partners, and funders: discovery, booking, live lessons, materials, follow-up, and the safeguards around them.',
+  description: 'Find the right tutor, book a time, get ready for class, and review your feedback.',
   chapters,
   glossary: [
     ['Bookable slot', 'An offered time that still satisfies the tutor\'s availability and the server\'s booking rules.'],
@@ -102,7 +98,7 @@ export const studentOverview: PublicAppGuideContent = {
     ['Lesson access', 'The eligible trial allowance, ticket, or other enabled entitlement required by the current booking mode.'],
     ['JST / PHT', 'Japan Standard Time / Philippine Time. JST is one hour ahead; the appointment still represents one actual moment.'],
     ['Consent', 'A specific required permission, not blanket authorization to use or publish a recording.'],
-    ['Review cohort', 'A group of eligible participants used by a scoped feedback workflow. A small group can limit privacy.'],
+    ['Lesson notes', 'Feedback from your tutor that you can revisit after class.'],
   ],
   sourceDate: '2026-10-24',
   sourceDateLabel: 'October 24, 2026',

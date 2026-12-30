@@ -1,0 +1,65 @@
+.home-hero { min-height: 0; justify-content: center; }
+.home-hero .hero-photo { left: 6%; object-position: 55% 30%; }
+.home-hero .hero-photo-wash { background: linear-gradient(90deg, #fff 0%, #fffffff5 22%, #ffffffd9 37%, transparent 56%); }
+.home-hero .hero-content { padding-block: 84px 94px; }
+.home-hero .eyebrow, .ecosystem-section .eyebrow { font-size: .8rem; }
+.home-hero h1 { font-size: 3.625rem; line-height: 1.12; margin-top: 18px; }
+.home-hero .hero-description { font-size: 1.125rem; max-width: 455px; line-height: 1.65; color: #36465a; }
+.home-hero .hero-actions { margin-top: 32px; }
+.home-hero .hero-actions a { font-size: .97rem; }
+.home-hero .button { padding-inline: 30px; }
+.home-hero .text-link { border-bottom: 1px solid currentColor; }
+.lesson-highlights { border-block: 1px solid var(--border); }
+.lesson-highlights .container { display: grid; grid-template-columns: repeat(3,1fr); padding-block: 32px; }
+.lesson-highlights .container > div { display: flex; gap: 18px; justify-content: center; padding-inline: 16px; }
+.lesson-highlights .container > div + div { border-left: 1px solid var(--border); }
+.lesson-highlights svg { color: var(--accent); width: 27px; height: 27px; stroke-width: 1.6; }
+.lesson-highlights h3 { font-size: 1.1rem; font-weight: 700; }
+.lesson-highlights p { margin-top: 4px; font-size: .94rem; line-height: 1.5; }
+.ecosystem-section.section-space { padding-block: 72px; }
+.ecosystem-section .section-heading > p, .project-body p, .purpose-list p { font-size: 1rem; }
+.project-details li, .project-guide-link .text-link { font-size: .875rem; }
+@media (min-width: 1650px) {
+  .home-hero .hero-content { padding-block: 116px; }
+  .home-hero h1 { font-size: 4.15rem; }
+}
+@media (max-width: 1240px) {
+  .home-hero h1 { font-size: 4.6vw; }
+  .home-hero .hero-content { padding-block: 66px; }
+  .home-hero .hero-description { max-width: 44%; font-size: 1.05rem; }
+  .lesson-highlights .container > div { gap: 12px; }
+}
+@media (min-width: 761px) and (max-width: 1000px) {
+  .home-hero .hero-photo { left: 3%; object-position: 59% 30%; }
+  .home-hero .hero-photo-wash { background: linear-gradient(90deg, #fff 20%, #ffffffe6 46%, transparent 61%); }
+  .home-hero .hero-content { padding-block: 48px; }
+  .home-hero .hero-description { max-width: 46%; font-size: 1rem; }
+  .home-hero .hero-actions { gap: 15px; }
+  .home-hero .hero-actions a { font-size: .875rem; }
+  .lesson-highlights .container > div { flex-direction: column; justify-content: flex-start; }
+}
+@media (max-width: 760px) {
+  .home-hero { background: white; }
+  .home-hero picture { order: 2; }
+  .home-hero .hero-photo { position: static; width: 100%; height: auto; aspect-ratio: 1.8; opacity: 1; object-position: 50% 36%; }
+  .home-hero .hero-photo-wash { display: none; }
+  .home-hero .hero-content { padding-block: 36px; }
+  .home-hero h1 { font-size: 2.65rem; }
+  .home-hero .hero-description { max-width: 490px; font-size: 1rem; margin-top: 16px; }
+  .home-hero .hero-actions { flex-direction: row; align-items: center; margin-top: 22px; gap: 18px; }
+  .home-hero .hero-actions a { font-size: .875rem; }
+  .lesson-highlights .container { grid-template-columns: 1fr; gap: 22px; padding-block: 28px; }
+  .lesson-highlights .container > div { padding: 0; gap: 18px; justify-content: flex-start; }
+  .lesson-highlights .container > div + div { border: 0; }
+  .lesson-highlights p { margin-top: 2px; }
+  .ecosystem-section.section-space { padding-block: 44px; }
+}
+@media (max-width: 480px) {
+  .home-hero h1 { font-size: 2.15rem; }
+  .home-hero .hero-actions .button { padding-inline: 18px; }
+}
+@media (max-width: 364px) {
+  .home-hero h1 { font-size: 1.8rem; }
+  .home-hero .hero-actions { gap: 14px; }
+  .home-hero .hero-actions a { font-size: .825rem; }
+}

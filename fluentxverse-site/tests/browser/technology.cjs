@@ -7,11 +7,11 @@ const base = (process.env.SITE_URL || 'http://localhost:3000').replace(/\/$/, ''
 const widths = process.env.SITE_WIDTHS ? process.env.SITE_WIDTHS.split(',').map(Number) : [1920, 1440, 1000, 820, 768, 390, 320];
 assert(widths.length && widths.every(width => Number.isInteger(width) && width > 0));
 const routes = [
-  { path: '/', title: /Learning, backed by proof/ },
+  { path: '/', title: /One-to-one English lessons/ },
   { path: '/about', title: /About/ },
   { path: '/technology', title: /^Technology/ },
   { path: '/technology/ai', title: /^AI in Learning/ },
-  { path: '/onchain-learning', title: /^Why Onchain Learning/ },
+  { path: '/how-it-works', title: /^How lessons work/ },
 ];
 
 (async () => {
@@ -44,17 +44,25 @@ const routes = [
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
         if (route.path === '/technology') {
           assert.deepEqual(await page.locator('.technology-layer h3').allTextContents(), [
-            'AI: more useful learning support.',
-            'Web3: learning beyond one platform.',
-            'ZK: trust without oversharing.',
+            'Scheduling across time zones',
+            'A shared classroom',
+            'Language support for tutors',
           ]);
           assert.equal(await page.locator('.layer-purpose').count(), 3);
           assert.doesNotMatch(await page.locator('main').innerText(), /\b(WebRTC|TURN|RealtimeKit|Groth16|Circom|snarkjs|Sepolia|Volta|PostgreSQL|Memgraph)\b/);
           assert.equal(await page.locator('.status-list, .architecture-flow').count(), 0);
         }
-        if (route.path.startsWith('/technology') || route.path === '/onchain-learning') {
+        if (route.path.startsWith('/technology')) {
           assert.equal(await page.locator('.technology-nav .topic-active').count(), 1);
           assert.equal(await page.locator('.technology-nav .topic-active').getAttribute('href'), route.path);
+        }
+        if (route.path === '/how-it-works') {
+          for (const [label, phrase] of [['Travel', 'Central Station'], ['Everyday life', 'bakery'], ['At work', 'report']]) {
+            await page.getByRole('button', { name: label, exact: true }).click();
+            assert((await page.locator('.sample-dialogue').innerText()).includes(phrase));
+          }
+        }
+        if (route.path === '/how-it-works' || route.path === '/technology/ai') {
           for (const detail of await page.locator('.research-faq details').all()) {
             await detail.locator('summary').click();
             assert(await detail.evaluate(element => element.open));
@@ -85,10 +93,12 @@ const routes = [
       assert.match(await page.title(), /^AI in Learning/);
       await page.goBack({ waitUntil: 'networkidle' });
       await page.getByRole('heading', { level: 1, name: 'Technology for real learning.' }).waitFor();
-      await page.goto(`${base}/onchain-education?source=legacy#educator-payments`, { waitUntil: 'networkidle' });
-      await page.waitForURL(`${base}/onchain-learning?source=legacy#educator-payments`);
-      assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), 'https://fluentxverse.com/onchain-learning');
-      await page.locator('#educator-payments').waitFor();
+      for (const old of ['/onchain-education', '/onchain-learning']) {
+        await page.goto(base + old);
+        await page.waitForURL(base + '/how-it-works');
+        await page.locator('#sample-title').waitFor();
+        assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), 'https://fluentxverse.com/how-it-works');
+      }
       await page.goto(`${base}/does-not-exist`, { waitUntil: 'networkidle' });
       assert.match(await page.title(), /Page Not Found/);
       assert.equal(await page.locator('main h1').textContent(), 'A different direction.');

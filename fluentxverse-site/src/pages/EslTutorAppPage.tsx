@@ -6,7 +6,7 @@ const guide: PublicAppGuideContent = {
   title: 'FluentXVerse ESL',
   eyebrow: 'ESL TUTOR APP / PLATFORM OVERVIEW',
   lead: 'The lesson, the people, and the technology behind it.',
-  description: 'A public guide for partners and funders: how the tutor app connects to learning, service delivery, and carefully scoped verification.',
+  description: 'Learn how tutors apply, open their schedules, teach live classes and follow up with each student.',
   chapters: overviewChapters,
   glossary: overviewGlossary,
   sourceDate: overviewSourceDate,

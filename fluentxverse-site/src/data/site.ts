@@ -6,8 +6,8 @@ export const projects = [
     number: '01',
     name: 'ESL student app',
     category: 'FOR LEARNERS',
-    description: 'The learner side of FluentXVerse ESL. Book one-to-one English lessons, study with learning materials, and follow your progress.',
-    details: ['Ticket-based booking', 'One-to-one lessons', 'Progress & feedback'],
+    description: 'Watch tutor introductions, find a time that works for you, and revisit your notes after class.',
+    details: ['Tutor search', 'One-to-one lessons', 'Progress & feedback'],
     href: 'https://student.fluentxverse.com',
     cta: 'Explore the ESL student app',
     image: '/assets/img/esl-japanese-student-v2.webp',
@@ -19,11 +19,11 @@ export const projects = [
     number: '02',
     name: 'ESL tutor app',
     category: 'FOR EDUCATORS',
-    description: 'The educator side of FluentXVerse ESL. Teach English, manage your lesson schedule, and give learners feedback that helps them improve.',
+    description: 'Open your schedule, prepare for each student, and leave feedback they can use between lessons.',
     details: ['Lesson scheduling', 'Teaching resources', 'Student feedback'],
     href: 'https://tutor.fluentxverse.com',
     cta: 'Explore the ESL tutor app',
-    image: '/assets/img/esl-tutor-tailored.webp',
+    image: '/assets/img/esl-filipino-tutor.webp',
     alt: 'An English tutor wearing a headset and teaching from a laptop in a home workspace',
     icon: GraduationCap,
   },
@@ -44,29 +44,14 @@ export const teamMembers: {
   imagePosition?: string;
   linkedin?: string;
 }[] = [
-  { ...founder, bio: "Leading FluentXVerse's onchain learning ecosystem." },
+  { ...founder, bio: "Paul teaches English and leads development of the classroom, lesson materials and progress tools." },
   {
     name: 'Mark Anthony Vibas',
     role: 'Head of Operations',
-    bio: "Leading operations across FluentXVerse's learning ecosystem.",
+    bio: "Mark coordinates tutor onboarding, scheduling and support for learners and tutors.",
     image: '/assets/img/team/mark.webp',
     imagePosition: 'center top',
     linkedin: 'https://www.linkedin.com/in/mark-anthony-vibas-306356b5/',
-  },
-  {
-    name: 'Yehna Lee',
-    role: 'Head of Growth',
-    bio: "Leading growth for FluentXVerse's learning ecosystem.",
-    image: '/assets/img/team/yehna-v2.webp',
-    linkedin: 'https://www.linkedin.com/in/yehna-lee-0b539b26a/',
-  },
-  {
-    name: 'Agnes Atwel-Velasco',
-    role: 'Head of Instructional Design',
-    bio: 'Agnes leads instructional design at FluentXVerse, shaping the curriculum, lesson materials, and learning experiences behind our apps.',
-    image: '/assets/img/team/agnes-headshot-v2.webp',
-    imagePosition: 'center top',
-    linkedin: 'https://www.linkedin.com/in/agnes-atwel-161a60340/',
   },
 ];
 

@@ -48,18 +48,17 @@ describe('learning terminology', () => {
     }
   });
 
-  test('website metadata and internal links use the canonical learning route', () => {
-    const app = readFileSync(path.join(root, 'fluentxverse-site/src/App.tsx'), 'utf8');
-    expect(app).toContain('Why Onchain Learning | FluentXVerse');
-    expect(app).toContain('<Route path="/onchain-learning" component={OnchainPage} />');
-    expect(app).toContain('<Route path="/onchain-education" component={LegacyOnchainPage} />');
-    const redirects = readFileSync(path.join(root, 'fluentxverse-site/public/_redirects'), 'utf8');
-    expect(redirects).toContain('/onchain-education /onchain-learning 301');
-    expect(redirects).toContain('/onchain-education/ /onchain-learning 301');
-    for (const file of sourceFiles(path.join(root, 'fluentxverse-site/src'))) {
-      if (file.endsWith('/App.tsx')) continue;
-      expect(readFileSync(file, 'utf8')).not.toContain('href="/onchain-education');
+  test('the website only uses retired topic URLs for redirects', () => {
+    const site = path.join(root, 'fluentxverse-site');
+    const redirects = readFileSync(path.join(site, 'public/_redirects'), 'utf8');
+    for (const route of ['/onchain-learning', '/onchain-education']) {
+      expect(redirects).toContain(route + ' /how-it-works 301');
+      expect(redirects).toContain(route + '/ /how-it-works 301');
     }
-    expect(readFileSync(path.join(root, 'fluentxverse-site/index.html'), 'utf8')).toContain('onchain learning applications');
+    const files = [...sourceFiles(path.join(site, 'src')), path.join(site, 'index.html'), path.join(site, 'src/data/changelogEntries.json')];
+    for (const file of files) {
+      const content = readFileSync(file, 'utf8').replace(/<Route path="\/onchain-(?:learning|education)" component=\{LegacyPage\} \/>/g, '');
+      expect(content).not.toMatch(/onchain|offchain|web3|blockchain|zero-knowledge|zkverify|arbitrum|mainnet|wallet|backed by proof/i);
+    }
   });
 });

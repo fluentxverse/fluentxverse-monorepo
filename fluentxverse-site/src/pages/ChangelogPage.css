@@ -37,7 +37,6 @@
 .changelog-app-labels span::before { display: inline-block; content: ''; width: 6px; height: 6px; border-radius: 50%; margin-right: 6px; background: #4484db; vertical-align: middle; }
 .changelog-app-labels .app-tutor::before { background: #259275; }
 .changelog-app-labels .app-backend::before { background: #a47b3b; }
-.changelog-app-labels .app-engine::before { background: #334e68; }
 .changelog-permalink { display: inline-flex; align-items: center; gap: 5px; }
 .changelog-permalink a { font-family: ui-monospace, monospace; font-size: 11px; color: #5d6d80; overflow-wrap: anywhere; }
 .changelog-permalink a:hover { color: var(--accent); text-decoration: underline; }
